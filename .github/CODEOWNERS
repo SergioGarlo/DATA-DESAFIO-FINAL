@@ -1,0 +1,14 @@
+# Ciberseguridad es Code Owner de todo el código: cada PR necesita la
+# aprobación de uno de estos usuarios. La protección de rama pide 2 aprobaciones:
+# una de ciber (la que exige este fichero) y otra de alguien de la vertical.
+# Es el mismo fichero en todos los repos.
+# IMPORTANTE: estos usuarios deben ser colaboradores del repo con permiso
+# Write (Settings > Collaborators), o GitHub los ignora.
+#
+# Equipo de Ciberseguridad:
+#   papaya1477, cyberSchnecke, SalvaGasco, spaniart, martinmuherr, yvaldivia-creator
+
+*          @papaya1477 @cyberSchnecke @SalvaGasco @spaniart @martinmuherr @yvaldivia-creator
+
+# Los ficheros de seguridad (pipeline, CODEOWNERS, plantillas) solo los toca ciber
+/.github/  @papaya1477 @cyberSchnecke @SalvaGasco @spaniart @martinmuherr @yvaldivia-creator
