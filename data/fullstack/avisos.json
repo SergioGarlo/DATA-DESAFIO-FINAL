@@ -1,0 +1,1001 @@
+[
+ {
+  "id": 1,
+  "dominio": "empresa-0008.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 2,
+  "dominio": "empresa-0012.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 3,
+  "dominio": "empresa-0021.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 4,
+  "dominio": "empresa-0027.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 5,
+  "dominio": "empresa-0055.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 6,
+  "dominio": "empresa-0070.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 7,
+  "dominio": "empresa-0077.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 8,
+  "dominio": "empresa-0088.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 9,
+  "dominio": "empresa-0103.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 10,
+  "dominio": "empresa-0103.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa KnowBe4: Security Awareness sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 11,
+  "dominio": "empresa-0116.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 12,
+  "dominio": "empresa-0138.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 13,
+  "dominio": "empresa-0144.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 14,
+  "dominio": "empresa-0162.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 15,
+  "dominio": "empresa-0164.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 16,
+  "dominio": "empresa-0172.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 17,
+  "dominio": "empresa-0175.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 18,
+  "dominio": "empresa-0197.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 19,
+  "dominio": "empresa-0199.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 20,
+  "dominio": "empresa-0206.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 21,
+  "dominio": "empresa-0236.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 22,
+  "dominio": "empresa-0255.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 23,
+  "dominio": "empresa-0258.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 24,
+  "dominio": "empresa-0263.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 25,
+  "dominio": "empresa-0265.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 26,
+  "dominio": "empresa-0282.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 27,
+  "dominio": "empresa-0290.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 28,
+  "dominio": "empresa-0293.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 29,
+  "dominio": "empresa-0309.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 30,
+  "dominio": "empresa-0310.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa KnowBe4: Security Awareness sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 31,
+  "dominio": "empresa-0313.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 32,
+  "dominio": "empresa-0315.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa KnowBe4: Security Awareness sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 33,
+  "dominio": "empresa-0319.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 34,
+  "dominio": "empresa-0320.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 35,
+  "dominio": "empresa-0331.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 36,
+  "dominio": "empresa-0331.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa KnowBe4: Security Awareness sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 37,
+  "dominio": "empresa-0338.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 38,
+  "dominio": "empresa-0341.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 39,
+  "dominio": "empresa-0342.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 40,
+  "dominio": "empresa-0350.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 41,
+  "dominio": "empresa-0352.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 42,
+  "dominio": "empresa-0385.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 43,
+  "dominio": "empresa-0389.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 44,
+  "dominio": "empresa-0394.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 45,
+  "dominio": "empresa-0407.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 46,
+  "dominio": "empresa-0409.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 47,
+  "dominio": "empresa-0445.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 48,
+  "dominio": "empresa-0456.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 49,
+  "dominio": "empresa-0470.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa KnowBe4: Security Awareness sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 50,
+  "dominio": "empresa-0491.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 51,
+  "dominio": "empresa-0506.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 52,
+  "dominio": "empresa-0534.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 53,
+  "dominio": "empresa-0534.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa KnowBe4: Security Awareness sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 54,
+  "dominio": "empresa-0543.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 55,
+  "dominio": "empresa-0551.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 56,
+  "dominio": "empresa-0554.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 57,
+  "dominio": "empresa-0555.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 58,
+  "dominio": "empresa-0558.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 59,
+  "dominio": "empresa-0582.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 60,
+  "dominio": "empresa-0584.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa KnowBe4: Security Awareness sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 61,
+  "dominio": "empresa-0601.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 62,
+  "dominio": "empresa-0635.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 63,
+  "dominio": "empresa-0639.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 64,
+  "dominio": "empresa-0651.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 65,
+  "dominio": "empresa-0662.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 66,
+  "dominio": "empresa-0667.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 67,
+  "dominio": "empresa-0684.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 68,
+  "dominio": "empresa-0701.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa KnowBe4: Security Awareness sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 69,
+  "dominio": "empresa-0707.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 70,
+  "dominio": "empresa-0715.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 71,
+  "dominio": "empresa-0719.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 72,
+  "dominio": "empresa-0721.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 73,
+  "dominio": "empresa-0731.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 74,
+  "dominio": "empresa-0733.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 75,
+  "dominio": "empresa-0740.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 76,
+  "dominio": "empresa-0752.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 77,
+  "dominio": "empresa-0760.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 78,
+  "dominio": "empresa-0769.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 79,
+  "dominio": "empresa-0771.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 80,
+  "dominio": "empresa-0774.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 81,
+  "dominio": "empresa-0779.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 82,
+  "dominio": "empresa-0796.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 83,
+  "dominio": "empresa-0800.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 84,
+  "dominio": "empresa-0809.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 85,
+  "dominio": "empresa-0823.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 86,
+  "dominio": "empresa-0826.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 87,
+  "dominio": "empresa-0829.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 88,
+  "dominio": "empresa-0838.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 89,
+  "dominio": "empresa-0842.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 90,
+  "dominio": "empresa-0856.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 91,
+  "dominio": "empresa-0876.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 92,
+  "dominio": "empresa-0878.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 93,
+  "dominio": "empresa-0895.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 94,
+  "dominio": "empresa-0897.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 95,
+  "dominio": "empresa-0904.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (solo en el SPF): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 96,
+  "dominio": "empresa-0910.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 97,
+  "dominio": "empresa-0912.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 98,
+  "dominio": "empresa-0935.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 99,
+  "dominio": "empresa-0937.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 100,
+  "dominio": "empresa-0942.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 101,
+  "dominio": "empresa-0946.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 102,
+  "dominio": "empresa-0968.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 103,
+  "dominio": "empresa-0970.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa otro gestor de DMARC: DMARC Manager sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 104,
+  "dominio": "empresa-0973.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 105,
+  "dominio": "empresa-0976.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 106,
+  "dominio": "empresa-0976.example",
+  "fecha": "2026-12-14",
+  "tipo": "competidor_detectado",
+  "detalle": "Usa KnowBe4: Security Awareness sería desplazamiento de un competidor",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 107,
+  "dominio": "empresa-0979.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 108,
+  "dominio": "empresa-0981.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 109,
+  "dominio": "empresa-0982.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 110,
+  "dominio": "empresa-0983.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ },
+ {
+  "id": 111,
+  "dominio": "empresa-0999.example",
+  "fecha": "2026-12-14",
+  "tipo": "cliente_grupo",
+  "detalle": "Ya usa Hornetsecurity o Proofpoint (MX): no es lead; posible venta cruzada",
+  "nota_antes": null,
+  "nota_despues": null
+ }
+]

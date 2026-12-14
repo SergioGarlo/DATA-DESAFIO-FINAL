@@ -1,0 +1,530 @@
+{
+  "version": "1.2",
+  "fecha": "2026-12-14",
+  "cambios_v1_2": [
+    "resultados_llamadas: el valor resultado = compro pasa a reunion_conseguida (desde una llamada en frío no se compra; los indicadores de Hornet son un embudo)",
+    "resultados_llamadas: cuatro columnas nuevas al final para el embudo: oportunidad, estado_oportunidad, importe_eur, fecha_cierre",
+    "empresas: facturacion_eur admite null (eInforma no tiene ventas de un 11 % de las empresas)",
+    "recomendaciones: lead_score y segmento son null cuando estado no es llamar; prob_venta = P(reunión) × P(oportunidad) × P(ganar); columna nueva al final: escenario",
+    "universo de la demo: 904 empresas sintéticas (segmento piloto 250-300 empleados, con web, sin CNAE 62, 63 ni 84)"
+  ],
+  "regla_de_cambios": "Lo que cambiará son los datos, no la estructura. Si hace falta algo nuevo se añade un campo al final; nunca se renombra ni se quita ninguno. Las listas de valores de producto y de pasarela son abiertas: puede aparecer un valor nuevo.",
+  "formato": {
+    "entrega": "JSON: un archivo por tabla, con una lista de objetos (una fila = un objeto)",
+    "fechas": "texto AAAA-MM-DD",
+    "booleanos": "true / false",
+    "vacios": "null",
+    "listas": "array JSON, por ejemplo [\"total_backup\", \"security_awareness\"]; vacía = []",
+    "valores": "nuestras categorías en español, minúsculas y con guion bajo; los términos de un estándar o de un fabricante, tal cual pero en minúsculas (none, quarantine, reject, managed, federated)"
+  },
+  "dato_actual": "senales, puntuaciones y recomendaciones guardan histórico. El dato actual de una empresa es la fila con la fecha más reciente de ese dominio (escaneado_en en senales; calculado_en en puntuaciones y recomendaciones). calculado_en suele coincidir con escaneado_en, pero puede ser posterior si se recalcula con reglas o modelo nuevos sin volver a escanear; por eso puntuaciones y recomendaciones llevan también escaneado_en.",
+  "tablas": {
+    "empresas": {
+      "clave": [
+        "dominio"
+      ],
+      "quien_escribe": "Data (refresco mensual del universo)",
+      "columnas": {
+        "dominio": {
+          "tipo": "texto",
+          "descripcion": "Dominio de la empresa, en minúsculas, sin www"
+        },
+        "razon_social": {
+          "tipo": "texto",
+          "descripcion": "Nombre legal",
+          "nulo": true
+        },
+        "provincia": {
+          "tipo": "texto",
+          "descripcion": "Provincia de la sede (nombres del INE)"
+        },
+        "sector": {
+          "tipo": "texto",
+          "descripcion": "Sección CNAE; el comercio se divide en G45, G46 y G47",
+          "valores": [
+            "B",
+            "C",
+            "D",
+            "E",
+            "G45",
+            "G46",
+            "G47",
+            "H",
+            "I",
+            "J",
+            "L",
+            "M",
+            "N",
+            "P",
+            "Q",
+            "R",
+            "S"
+          ]
+        },
+        "cnae": {
+          "tipo": "texto",
+          "descripcion": "Código CNAE de 4 cifras, como texto"
+        },
+        "forma_juridica": {
+          "tipo": "texto",
+          "descripcion": "Forma jurídica",
+          "valores": [
+            "Agrupación de interés económico",
+            "Asociación no definida",
+            "Sociedad anónima",
+            "Sociedad anónima profesional",
+            "Sociedad anónima unipersonal",
+            "Sociedad cooperativa",
+            "Sociedad cooperativa andaluza",
+            "Sociedad limitada",
+            "Sociedad limitada profesional",
+            "Sociedad limitada unipersonal"
+          ]
+        },
+        "empleados": {
+          "tipo": "entero",
+          "descripcion": "Número de empleados; solo con datos de pago",
+          "nulo": true
+        },
+        "facturacion_eur": {
+          "tipo": "entero",
+          "descripcion": "Ventas anuales en euros. Null si la fuente no tiene el dato",
+          "nulo": true
+        },
+        "fuente_facturacion": {
+          "tipo": "texto",
+          "descripcion": "De dónde sale la facturación",
+          "valores": [
+            "importe_publicado",
+            "estimada_por_puesto",
+            "einforma"
+          ]
+        },
+        "crecimiento_ventas": {
+          "tipo": "decimal",
+          "descripcion": "Variación de ventas del último año, en %",
+          "nulo": true
+        },
+        "resultado_eur": {
+          "tipo": "entero",
+          "descripcion": "Resultado del ejercicio en euros",
+          "nulo": true
+        },
+        "origen": {
+          "tipo": "texto",
+          "descripcion": "Tipo de registro",
+          "valores": [
+            "real",
+            "sintetico"
+          ]
+        },
+        "actualizado_en": {
+          "tipo": "fecha",
+          "descripcion": "Última actualización de los datos de empresa"
+        }
+      }
+    },
+    "senales": {
+      "clave": [
+        "dominio",
+        "escaneado_en"
+      ],
+      "quien_escribe": "Data (escaneo semanal; una fila por empresa y escaneo, para tener histórico)",
+      "columnas": {
+        "dominio": {
+          "tipo": "texto",
+          "descripcion": "Referencia a empresas.dominio"
+        },
+        "escaneado_en": {
+          "tipo": "fecha",
+          "descripcion": "Fecha del escaneo"
+        },
+        "proveedor_correo": {
+          "tipo": "texto",
+          "descripcion": "Quién recibe el correo (MX)",
+          "valores": [
+            "m365",
+            "google",
+            "pasarela",
+            "otro",
+            "sin_mx",
+            "desconocido"
+          ]
+        },
+        "pasarela": {
+          "tipo": "texto",
+          "descripcion": "Pasarela de seguridad delante del correo",
+          "nulo": true,
+          "valores": [
+            "barracuda",
+            "cisco",
+            "hornetsecurity",
+            "mimecast",
+            "proofpoint",
+            "sophos",
+            "spamexperts",
+            "trendmicro"
+          ]
+        },
+        "mx_principal": {
+          "tipo": "texto",
+          "descripcion": "Servidor de correo preferente",
+          "nulo": true
+        },
+        "grupo_hornet": {
+          "tipo": "booleano",
+          "descripcion": "Usa Hornetsecurity o Proofpoint según el MX"
+        },
+        "grupo_hornet_spf": {
+          "tipo": "booleano",
+          "descripcion": "Hornetsecurity o Proofpoint aparecen en el SPF"
+        },
+        "spf_existe": {
+          "tipo": "booleano",
+          "descripcion": "Tiene registro SPF"
+        },
+        "spf_estricto": {
+          "tipo": "booleano",
+          "descripcion": "El SPF termina en -all"
+        },
+        "spf_incluye_m365": {
+          "tipo": "booleano",
+          "descripcion": "El SPF autoriza a Microsoft 365"
+        },
+        "spf_incluye_google": {
+          "tipo": "booleano",
+          "descripcion": "El SPF autoriza a Google"
+        },
+        "spf_n_servicios": {
+          "tipo": "entero",
+          "descripcion": "Servicios autorizados a enviar correo"
+        },
+        "spf_servicios_seguridad": {
+          "tipo": "lista de texto",
+          "descripcion": "Proveedores de seguridad vistos en el SPF"
+        },
+        "dmarc_politica": {
+          "tipo": "texto",
+          "descripcion": "Política DMARC; sin_dmarc = no tiene registro",
+          "valores": [
+            "sin_dmarc",
+            "none",
+            "quarantine",
+            "reject"
+          ]
+        },
+        "dmarc_pct": {
+          "tipo": "entero",
+          "descripcion": "% del correo al que se aplica DMARC",
+          "nulo": true
+        },
+        "m365_verificado": {
+          "tipo": "booleano",
+          "descripcion": "Registro MS= de verificación de Microsoft 365"
+        },
+        "tenant_tipo": {
+          "tipo": "texto",
+          "descripcion": "Tipo de tenant de Microsoft (términos de Microsoft)",
+          "valores": [
+            "managed",
+            "federated",
+            "unknown"
+          ]
+        },
+        "autodiscover": {
+          "tipo": "texto",
+          "descripcion": "A dónde apunta autodiscover",
+          "valores": [
+            "m365",
+            "propio",
+            "no_existe"
+          ]
+        },
+        "intune": {
+          "tipo": "booleano",
+          "descripcion": "Usa Intune"
+        },
+        "teams": {
+          "tipo": "booleano",
+          "descripcion": "Usa Teams"
+        },
+        "adfs": {
+          "tipo": "booleano",
+          "descripcion": "Tiene ADFS (servidores propios)"
+        },
+        "competidor_awareness": {
+          "tipo": "booleano",
+          "descripcion": "Usa KnowBe4"
+        },
+        "competidor_dmarc": {
+          "tipo": "booleano",
+          "descripcion": "Usa Valimail u OnDMARC"
+        }
+      }
+    },
+    "puntuaciones": {
+      "clave": [
+        "dominio",
+        "calculado_en",
+        "producto"
+      ],
+      "quien_escribe": "Data (en cada escaneo)",
+      "columnas": {
+        "dominio": {
+          "tipo": "texto",
+          "descripcion": "Referencia a empresas.dominio"
+        },
+        "calculado_en": {
+          "tipo": "fecha",
+          "descripcion": "Fecha del cálculo"
+        },
+        "escaneado_en": {
+          "tipo": "fecha",
+          "descripcion": "Fecha del escaneo de senales que se usó"
+        },
+        "producto": {
+          "tipo": "texto",
+          "descripcion": "Código de producto (lista abierta)",
+          "valores": [
+            "total_protection",
+            "total_backup",
+            "dmarc_manager",
+            "security_awareness",
+            "permission_manager",
+            "vm_backup"
+          ]
+        },
+        "nota": {
+          "tipo": "entero",
+          "descripcion": "Encaje técnico y urgencia, 0-100 (reglas acordadas con Ciber)"
+        },
+        "motivos": {
+          "tipo": "lista de texto",
+          "descripcion": "Frases que explican cada punto de la nota"
+        },
+        "version_reglas": {
+          "tipo": "texto",
+          "descripcion": "Versión de las reglas"
+        }
+      }
+    },
+    "recomendaciones": {
+      "clave": [
+        "dominio",
+        "calculado_en"
+      ],
+      "quien_escribe": "Data (en cada escaneo)",
+      "columnas": {
+        "dominio": {
+          "tipo": "texto",
+          "descripcion": "Referencia a empresas.dominio"
+        },
+        "calculado_en": {
+          "tipo": "fecha",
+          "descripcion": "Fecha del cálculo"
+        },
+        "escaneado_en": {
+          "tipo": "fecha",
+          "descripcion": "Fecha del escaneo de senales que se usó"
+        },
+        "estado": {
+          "tipo": "texto",
+          "descripcion": "Qué hacer con la empresa. llamar = algún producto llega a 50 (aparece en el mapa de calor y en potenciales); nutrir = ninguno llega a 50 (campañas de contenido, sin llamada); excluir_grupo = ya usa Hornetsecurity o Proofpoint (fuera de potenciales; lista de venta cruzada); sin_datos = sin servidor de correo ni señales (revisión manual)",
+          "valores": [
+            "llamar",
+            "nutrir",
+            "excluir_grupo",
+            "sin_datos"
+          ]
+        },
+        "nba": {
+          "tipo": "texto",
+          "descripcion": "Producto con la nota más alta (50 o más); nulo si el estado no es llamar. Desempate acordado con Ciber: total_protection > total_backup > dmarc_manager > security_awareness > permission_manager > vm_backup",
+          "nulo": true,
+          "valores": [
+            "total_protection",
+            "total_backup",
+            "dmarc_manager",
+            "security_awareness",
+            "permission_manager",
+            "vm_backup"
+          ]
+        },
+        "siguientes_productos": {
+          "tipo": "lista de texto",
+          "descripcion": "Otros productos con nota de 50 o más"
+        },
+        "plan_recomendado": {
+          "tipo": "texto",
+          "descripcion": "Plan de 365 Total Protection que encaja",
+          "nulo": true,
+          "valores": [
+            "plan_1_business",
+            "plan_2_enterprise",
+            "plan_3_enterprise_backup",
+            "plan_4_compliance_awareness"
+          ]
+        },
+        "prob_venta": {
+          "tipo": "decimal",
+          "descripcion": "Probabilidad de cerrar una venta si se llama: P(reunión) del modelo × P(oportunidad) × P(ganar) del escenario, 0-1. Null si estado no es llamar",
+          "nulo": true
+        },
+        "lead_score": {
+          "tipo": "entero",
+          "descripcion": "Percentil de la esperanza ajustada al riesgo (prob_venta con la incertidumbre del modelo descontada × importe del plan) entre las empresas llamar, 0-100 (100 = la primera a llamar). Ordena la lista. Null si estado no es llamar",
+          "nulo": true
+        },
+        "segmento": {
+          "tipo": "texto",
+          "descripcion": "Grupo de prioridad según lead_score: alta = 20 % superior, media = 30 % siguiente, baja = 50 % restante. Null si estado no es llamar. Nunca se usa la palabra caliente",
+          "nulo": true,
+          "valores": [
+            "alta",
+            "media",
+            "baja"
+          ]
+        },
+        "version_modelo": {
+          "tipo": "texto",
+          "descripcion": "Versión del modelo",
+          "nulo": true
+        },
+        "escenario": {
+          "tipo": "texto",
+          "descripcion": "Escenario de tasas con el que se calculan prob_venta y lead_score",
+          "nulo": true,
+          "valores": [
+            "pesimista",
+            "central",
+            "optimista"
+          ]
+        }
+      }
+    },
+    "avisos": {
+      "clave": [
+        "id"
+      ],
+      "quien_escribe": "Data (al comparar con el escaneo anterior)",
+      "columnas": {
+        "id": {
+          "tipo": "entero",
+          "descripcion": "Identificador"
+        },
+        "dominio": {
+          "tipo": "texto",
+          "descripcion": "Referencia a empresas.dominio"
+        },
+        "fecha": {
+          "tipo": "fecha",
+          "descripcion": "Fecha del aviso"
+        },
+        "tipo": {
+          "tipo": "texto",
+          "descripcion": "Qué cambió respecto al escaneo anterior. cliente_grupo = en este escaneo se detecta que la empresa ha pasado a usar Hornetsecurity o Proofpoint (su estado pasa a excluir_grupo)",
+          "valores": [
+            "paso_a_m365",
+            "cambio_pasarela",
+            "cambio_dmarc",
+            "cambio_nba",
+            "sube_nota",
+            "competidor_detectado",
+            "cliente_grupo"
+          ]
+        },
+        "detalle": {
+          "tipo": "texto",
+          "descripcion": "Frase para el comercial"
+        },
+        "nota_antes": {
+          "tipo": "entero",
+          "descripcion": "Nota anterior",
+          "nulo": true
+        },
+        "nota_despues": {
+          "tipo": "entero",
+          "descripcion": "Nota nueva",
+          "nulo": true
+        }
+      }
+    },
+    "resultados_llamadas": {
+      "clave": [
+        "id"
+      ],
+      "quien_escribe": "Full Stack (lo registra el comercial en la aplicación). Data la lee directamente de la base de datos para reentrenar prob_venta",
+      "columnas": {
+        "id": {
+          "tipo": "entero",
+          "descripcion": "Identificador"
+        },
+        "dominio": {
+          "tipo": "texto",
+          "descripcion": "Referencia a empresas.dominio"
+        },
+        "fecha": {
+          "tipo": "fecha",
+          "descripcion": "Fecha del contacto"
+        },
+        "producto_ofrecido": {
+          "tipo": "texto",
+          "descripcion": "Producto que se ofreció o se iba a ofrecer. Obligatorio siempre, también con sin_respuesta",
+          "valores": [
+            "total_protection",
+            "total_backup",
+            "dmarc_manager",
+            "security_awareness",
+            "permission_manager",
+            "vm_backup"
+          ]
+        },
+        "resultado": {
+          "tipo": "texto",
+          "descripcion": "Qué pasó",
+          "valores": [
+            "reunion_conseguida",
+            "no_interesa",
+            "ya_tiene_proveedor",
+            "sin_respuesta",
+            "volver_a_llamar"
+          ]
+        },
+        "comercial": {
+          "tipo": "texto",
+          "descripcion": "Quién llamó"
+        },
+        "notas": {
+          "tipo": "texto",
+          "descripcion": "Comentario libre",
+          "nulo": true
+        },
+        "oportunidad": {
+          "tipo": "booleano",
+          "descripcion": "true si tras la reunión se abre una oportunidad (interés real y seguimiento de negocio). Null hasta saberlo o si no hubo reunión",
+          "nulo": true
+        },
+        "estado_oportunidad": {
+          "tipo": "texto",
+          "descripcion": "Estado de la oportunidad. Null si no hay oportunidad",
+          "nulo": true,
+          "valores": [
+            "abierta",
+            "ganada",
+            "perdida"
+          ]
+        },
+        "importe_eur": {
+          "tipo": "decimal",
+          "descripcion": "Importe de la oportunidad ganada o perdida, en euros. Null si no hay oportunidad",
+          "nulo": true
+        },
+        "fecha_cierre": {
+          "tipo": "fecha",
+          "descripcion": "Fecha en que la oportunidad se gana o se pierde. Null mientras esté abierta",
+          "nulo": true
+        }
+      }
+    }
+  }
+}

@@ -1,3 +1,12 @@
+# Dependabot abre PRs para actualizar dependencias vulnerables o antiguas.
+# Deja solo los bloques que use tu repo:
+#   Full Stack (React / Node) -> npm + github-actions
+#   Data (Python)             -> pip + github-actions
+#   Ciber (recon-api)         -> pip + github-actions
+# Si package.json o requirements.txt no están en la raíz, cambia "directory".
+#
+# cooldown: espera 7 días antes de proponer una versión recién publicada.
+# Las versiones nuevas a veces salen maliciosas o rotas y se retiran en pocos días.
 version: 2
 updates:
   - package-ecosystem: pip

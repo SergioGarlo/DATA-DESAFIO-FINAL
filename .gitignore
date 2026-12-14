@@ -62,3 +62,7 @@ Thumbs.db
 # ---------- Logs ----------
 logs/
 *.log
+
+# ---------- Data: salidas intermedias (se regeneran con los scripts) ----------
+salida/
+data/synthetic/generado_*/

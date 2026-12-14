@@ -1,0 +1,132 @@
+{
+  "_nota": "UNICO sitio de tasas y coeficientes. Cada valor lleva su fuente. HIPOTESIS = supuesto del equipo, sin dato real de Hornet.",
+  "version": "params-2026-12-14",
+  "semilla": 42,
+  "universo": {
+    "excluir_cnae_division": [
+      "62",
+      "63",
+      "84"
+    ],
+    "fuente": "Decision del equipo 14/12: sin IT (CNAE 62/63) ni Administracion Publica (CNAE 84). Universo demo real eInforma: N=904 (990 con web - 39 AAPP - 47 IT)",
+    "n_demo": 904,
+    "escenario_para_ordenar": {
+      "valor": "pesimista",
+      "fuente": "Decision del equipo: ordenar por el escenario pesimista (ajustado por riesgo)"
+    }
+  },
+  "reglas_ciber": {
+    "version": "acordadas-ciber-2026-12-11",
+    "umbral": 50,
+    "fuente": "Ciber, 11/12/2026 (pesos = HIPOTESIS)"
+  },
+  "tasas_embudo": {
+    "_nota": "Media de cada etapa entre las empresas en estado 'llamar'. Escenarios: pesimista / central / optimista.",
+    "reunion": {
+      "pesimista": 0.05,
+      "central": 0.1,
+      "optimista": 0.15,
+      "fuente": "HIPOTESIS: estimacion sin fuente"
+    },
+    "oportunidad": {
+      "pesimista": 0.3,
+      "central": 0.4,
+      "optimista": 0.5,
+      "fuente": "Benchmark B2B ciberseguridad SQL->oportunidad 40 % (Prospeo, https://prospeo.io/s/lead-conversion-rate-benchmarks); pesimista/optimista = HIPOTESIS"
+    },
+    "ganada": {
+      "pesimista": 0.2,
+      "central": 0.3,
+      "optimista": 0.39,
+      "fuente": "Benchmark B2B ciberseguridad oportunidad->cierre 39 % (Prospeo, misma URL); central 30 % y pesimista 20 % = HIPOTESIS (win rate medio 21-30 %)"
+    }
+  },
+  "coeficientes_logit": {
+    "_nota": "Efecto sobre el logit de cada etapa; el intercepto se calibra solo para que la media sea la tasa. Todos HIPOTESIS.",
+    "reunion": {
+      "nota_ciber_nba_por_100": {
+        "valor": 1.5,
+        "visible_para_modelo": true,
+        "fuente": "HIPOTESIS: mejor encaje tecnico -> mas facil conseguir reunion"
+      },
+      "log_facturacion_z": {
+        "valor": 0.3,
+        "visible_para_modelo": true,
+        "fuente": "HIPOTESIS: empresas mas grandes atienden mas la llamada"
+      },
+      "sector_sensible": {
+        "valor": 0.4,
+        "visible_para_modelo": true,
+        "fuente": "HIPOTESIS: banca, sanidad, educacion y legal estan mas sensibilizados"
+      },
+      "canal_msp": {
+        "valor": 0.7,
+        "visible_para_modelo": false,
+        "fuente": "HIPOTESIS: oculta; Hornet vende sobre todo via MSP"
+      }
+    },
+    "oportunidad": {
+      "presupuesto_ti": {
+        "valor": 0.6,
+        "visible_para_modelo": false,
+        "fuente": "HIPOTESIS: oculta"
+      },
+      "incidente_reciente": {
+        "valor": 0.8,
+        "visible_para_modelo": false,
+        "fuente": "HIPOTESIS: oculta"
+      },
+      "obligacion_normativa": {
+        "valor": 0.4,
+        "visible_para_modelo": true,
+        "fuente": "HIPOTESIS: NIS2/ENS; se deriva del sector"
+      }
+    },
+    "ganada": {
+      "competidor_en_dns": {
+        "valor": -0.7,
+        "visible_para_modelo": true,
+        "fuente": "HIPOTESIS: ya usa KnowBe4 u otro gestor DMARC (sale del DNS)"
+      },
+      "madurez_seguridad": {
+        "valor": -0.5,
+        "visible_para_modelo": false,
+        "fuente": "HIPOTESIS: oculta; mas madura, menos necesidad"
+      },
+      "canal_msp": {
+        "valor": 0.5,
+        "visible_para_modelo": false,
+        "fuente": "HIPOTESIS: oculta"
+      },
+      "nota_ciber_nba_por_100": {
+        "valor": 0.5,
+        "visible_para_modelo": true,
+        "fuente": "HIPOTESIS"
+      }
+    }
+  },
+  "variables_ocultas_nuevas": {
+    "canal_msp": {
+      "prob": 0.25,
+      "fuente": "HIPOTESIS: 25 % trabaja con un MSP"
+    },
+    "incidente_reciente": {
+      "prob": 0.08,
+      "prob_sector_sensible": 0.12,
+      "fuente": "HIPOTESIS"
+    }
+  },
+  "importe_relativo_plan": {
+    "plan_1": 1.0,
+    "plan_3": 1.8,
+    "plan_4": 2.5,
+    "producto_suelto": 0.5,
+    "fuente": "HIPOTESIS: Hornet no ha dado precios; unidades relativas al plan 1"
+  },
+  "segmentos": {
+    "alta": 0.2,
+    "media": 0.3,
+    "baja": 0.5,
+    "fuente": "Decision del equipo: percentil 20 % superior / 30 % siguiente / 50 % resto"
+  }
+}
