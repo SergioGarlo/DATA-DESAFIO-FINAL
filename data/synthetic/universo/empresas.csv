@@ -1,0 +1,905 @@
+empresa_id,dominio,provincia,sector,cnae,forma_juridica,empleados,facturacion,crecimiento_ventas,resultado_ejercicio,facturacion_por_empleado
+1,empresa-0001.example,Barcelona,P,8532,Sociedad limitada unipersonal,281,13923000.0,4.34,-194000.0,49548.0
+2,empresa-0002.example,Madrid,C,2041,Sociedad limitada,255,108354000.0,19.28,10491000.0,424918.0
+3,empresa-0003.example,Madrid,N,8210,Sociedad limitada,255,17851000.0,117.01,561000.0,70004.0
+5,empresa-0005.example,Ciudad Real,N,7735,Sociedad limitada unipersonal,298,22612000.0,-9.1,1727000.0,75879.0
+6,empresa-0006.example,Navarra,C,2016,Sociedad limitada unipersonal,293,136802000.0,-3.74,5125000.0,466901.0
+7,empresa-0007.example,Teruel,R,9200,Sociedad limitada,288,63763000.0,28.98,6546000.0,221399.0
+8,empresa-0008.example,Barcelona,C,2910,Sociedad limitada,299,149673000.0,6.35,11404000.0,500579.0
+9,empresa-0009.example,Madrid,P,8531,Sociedad limitada unipersonal,279,11204000.0,-3.0,-14000.0,40158.0
+10,empresa-0010.example,Bizkaia,C,1721,Sociedad limitada unipersonal,257,124979000.0,-25.63,-617000.0,486300.0
+11,empresa-0011.example,Valencia/València,N,7911,Sociedad limitada,255,22550000.0,14.95,604000.0,88431.0
+12,empresa-0012.example,Valencia/València,G46,4661,Sociedad anónima,273,164795000.0,46.34,4568000.0,603645.0
+13,empresa-0013.example,Madrid,G47,4730,Sociedad limitada unipersonal,274,39662000.0,3.14,2194000.0,144752.0
+14,empresa-0014.example,Murcia,Q,8621,Sociedad anónima,273,12519000.0,4.66,280000.0,45857.0
+15,empresa-0015.example,Madrid,G47,4730,Sociedad anónima unipersonal,257,44804000.0,1.54,7323000.0,174335.0
+17,empresa-0017.example,León,M,6920,Sociedad anónima,299,43072000.0,9.6,289000.0,144054.0
+18,empresa-0018.example,Castellón/Castelló,C,2059,Sociedad limitada unipersonal,267,114554000.0,-2.03,-1005000.0,429041.0
+19,empresa-0019.example,Bizkaia,N,7911,Sociedad anónima unipersonal,271,19976000.0,12.78,1934000.0,73712.0
+21,empresa-0021.example,Madrid,G47,4771,Sociedad anónima,283,60796000.0,-1.86,5025000.0,214827.0
+22,empresa-0022.example,Guadalajara,P,8559,Sociedad limitada,284,15591000.0,49.24,1793000.0,54898.0
+23,empresa-0023.example,Madrid,C,2444,Sociedad anónima,255,86089000.0,3.27,5090000.0,337604.0
+25,empresa-0025.example,León,E,3600,Sociedad limitada unipersonal,271,61990000.0,16.5,1388000.0,228745.0
+26,empresa-0026.example,Córdoba,C,2630,Sociedad limitada,273,173961000.0,56.29,39017000.0,637220.0
+27,empresa-0027.example,Barcelona,M,7112,Sociedad limitada unipersonal,258,21617000.0,34.74,-2485000.0,83787.0
+28,empresa-0028.example,Madrid,C,2842,Sociedad anónima unipersonal,255,106717000.0,123.66,-12122000.0,418498.0
+30,empresa-0030.example,Bizkaia,N,8123,Sociedad limitada unipersonal,291,21981000.0,19.59,2684000.0,75536.0
+33,empresa-0033.example,"Palmas, Las",C,2016,Sociedad anónima,272,95246000.0,3.21,6282000.0,350169.0
+34,empresa-0034.example,Madrid,M,7311,Sociedad limitada unipersonal,296,30348000.0,5.04,818000.0,102527.0
+35,empresa-0035.example,Castellón/Castelló,P,8559,Sociedad anónima,286,7424000.0,49.2,-719000.0,25958.0
+36,empresa-0036.example,Valencia/València,P,8510,Sociedad anónima unipersonal,261,13052000.0,48.13,-1264000.0,50008.0
+37,empresa-0037.example,Madrid,C,1091,Sociedad anónima unipersonal,254,75824000.0,3.87,21221000.0,298520.0
+38,empresa-0038.example,Guadalajara,C,2030,Sociedad limitada unipersonal,261,111738000.0,0.67,3011000.0,428115.0
+39,empresa-0039.example,Tarragona,M,6920,Sociedad limitada,262,33558000.0,-2.3,2819000.0,128084.0
+40,empresa-0040.example,Cádiz,G46,4685,Sociedad limitada,298,228605000.0,2.63,-11060000.0,767131.0
+41,empresa-0041.example,Madrid,Q,8899,Sociedad limitada,256,15563000.0,0.19,1000.0,60793.0
+42,empresa-0042.example,Cáceres,J,6190,Sociedad limitada unipersonal,263,41536000.0,44.4,-764000.0,157932.0
+44,empresa-0044.example,Madrid,N,7911,Sociedad limitada,288,25555000.0,4.03,7152000.0,88733.0
+45,empresa-0045.example,Barcelona,Q,8610,Sociedad anónima,258,14419000.0,16.87,2686000.0,55888.0
+46,empresa-0046.example,Madrid,H,5210,Sociedad anónima,259,40946000.0,3.87,2090000.0,158093.0
+47,empresa-0047.example,Madrid,J,6110,Sociedad anónima unipersonal,282,63720000.0,21.72,2561000.0,225957.0
+48,empresa-0048.example,Barcelona,C,2311,Sociedad anónima unipersonal,271,162320000.0,-26.38,-6845000.0,598967.0
+49,empresa-0049.example,Málaga,Q,8610,Sociedad anónima unipersonal,273,23468000.0,0.57,273000.0,85963.0
+50,empresa-0050.example,Madrid,Q,8699,Sociedad anónima,286,11783000.0,26.56,-1141000.0,41199.0
+51,empresa-0051.example,Madrid,C,2410,Sociedad limitada unipersonal,279,84239000.0,26.68,23576000.0,301932.0
+53,empresa-0053.example,Girona,Q,8699,Sociedad anónima,281,20447000.0,5.59,943000.0,72765.0
+55,empresa-0055.example,Madrid,G46,4633,Sociedad limitada,267,203130000.0,18.1,13219000.0,760787.0
+56,empresa-0056.example,Madrid,G46,4690,Sociedad limitada,261,212357000.0,17.26,-4631000.0,813628.0
+57,empresa-0057.example,Madrid,M,7112,Sociedad anónima,293,32145000.0,0.21,2701000.0,109710.0
+58,empresa-0058.example,Girona,N,8121,Sociedad anónima,271,19096000.0,10.65,867000.0,70465.0
+59,empresa-0059.example,Albacete,C,2842,Sociedad limitada unipersonal,276,155660000.0,-1.21,6756000.0,563986.0
+60,empresa-0060.example,Ourense,H,5210,Sociedad limitada unipersonal,290,57880000.0,11.69,-9460000.0,199586.0
+61,empresa-0061.example,Madrid,P,8559,Sociedad anónima unipersonal,294,8814000.0,13.23,169000.0,29980.0
+62,empresa-0062.example,Cantabria,P,8531,Sociedad limitada,280,7722000.0,-48.5,307000.0,27579.0
+64,empresa-0064.example,Barcelona,P,8510,Sociedad anónima,253,10069000.0,44.94,411000.0,39798.0
+65,empresa-0065.example,Teruel,N,7810,Sociedad anónima unipersonal,285,16084000.0,-22.51,40000.0,56435.0
+66,empresa-0066.example,Zaragoza,P,8559,Sociedad anónima unipersonal,275,9035000.0,1.9,-1621000.0,32855.0
+67,empresa-0067.example,Asturias,G46,4639,Sociedad limitada,275,92502000.0,21.73,788000.0,336371.0
+68,empresa-0068.example,Córdoba,C,2120,Sociedad limitada unipersonal,297,120455000.0,24.62,21612000.0,405572.0
+69,empresa-0069.example,Málaga,C,2016,Sociedad limitada unipersonal,292,78069000.0,-0.65,2252000.0,267360.0
+70,empresa-0070.example,Cádiz,M,6910,Sociedad anónima unipersonal,259,20724000.0,13.61,612000.0,80015.0
+71,empresa-0071.example,Madrid,C,1712,Sociedad limitada,284,105517000.0,5.94,2843000.0,371539.0
+72,empresa-0072.example,Girona,P,8569,Sociedad limitada,270,12276000.0,-0.47,1031000.0,45467.0
+73,empresa-0073.example,Navarra,C,1083,Sociedad anónima unipersonal,288,119538000.0,9.33,-8335000.0,415062.0
+74,empresa-0074.example,Valencia/València,P,8531,Sociedad anónima,257,12443000.0,2.53,3604000.0,48416.0
+75,empresa-0075.example,Sevilla,G46,4633,Sociedad anónima unipersonal,253,129322000.0,0.46,6257000.0,511154.0
+76,empresa-0076.example,Madrid,C,2592,Sociedad anónima,263,95839000.0,35.88,9879000.0,364407.0
+77,empresa-0077.example,Barcelona,G47,4755,Sociedad anónima,270,42148000.0,4.26,6566000.0,156104.0
+79,empresa-0079.example,Alicante/Alacant,C,1043,Sociedad limitada unipersonal,283,117186000.0,29.78,25566000.0,414085.0
+81,empresa-0081.example,Bizkaia,R,9200,Sociedad limitada unipersonal,253,47143000.0,5.69,532000.0,186336.0
+84,empresa-0084.example,Barcelona,C,1091,Sociedad limitada unipersonal,274,119965000.0,8.8,9388000.0,437828.0
+86,empresa-0086.example,Madrid,M,6920,Sociedad limitada unipersonal,273,22478000.0,1.96,2317000.0,82337.0
+87,empresa-0087.example,Madrid,G46,4633,Sociedad anónima,263,99778000.0,13.49,10244000.0,379384.0
+88,empresa-0088.example,Madrid,G46,4664,Sociedad limitada unipersonal,280,111544000.0,0.15,4318000.0,398371.0
+89,empresa-0089.example,Madrid,C,2020,Sociedad limitada,264,140781000.0,8.83,4288000.0,533261.0
+90,empresa-0090.example,Tarragona,N,7732,Sociedad anónima unipersonal,251,13983000.0,5.13,375000.0,55709.0
+91,empresa-0091.example,Valencia/València,Q,8610,Sociedad limitada,287,21007000.0,24.06,1736000.0,73195.0
+92,empresa-0092.example,Barcelona,G47,4755,Sociedad limitada,272,33760000.0,3.11,2572000.0,124118.0
+93,empresa-0093.example,Valencia/València,G47,4771,Sociedad limitada,254,40205000.0,1.7,1188000.0,158287.0
+94,empresa-0094.example,Navarra,G46,4661,Sociedad cooperativa andaluza,290,114669000.0,1.91,14047000.0,395410.0
+95,empresa-0095.example,Madrid,C,2020,Sociedad limitada,250,124364000.0,1.28,-4688000.0,497456.0
+96,empresa-0096.example,Madrid,G46,4661,Sociedad limitada unipersonal,269,242595000.0,20.49,1038000.0,901840.0
+97,empresa-0097.example,Madrid,P,8569,Sociedad limitada,297,8344000.0,-2.07,1019000.0,28094.0
+98,empresa-0098.example,Valencia/València,C,2630,Sociedad limitada,268,119319000.0,-43.35,26761000.0,445220.0
+99,empresa-0099.example,Barcelona,P,8569,Sociedad limitada,286,9020000.0,21.52,-284000.0,31538.0
+100,empresa-0100.example,Madrid,C,1082,Sociedad limitada unipersonal,285,142734000.0,3.11,6574000.0,500821.0
+102,empresa-0102.example,Barcelona,N,7911,Sociedad anónima,279,16048000.0,7.92,-1464000.0,57520.0
+103,empresa-0103.example,Madrid,G46,4639,Sociedad limitada unipersonal,289,199310000.0,15.13,28109000.0,689654.0
+104,empresa-0104.example,Gipuzkoa,Q,8699,Sociedad anónima,265,15775000.0,3.91,222000.0,59528.0
+105,empresa-0105.example,Murcia,N,8122,Sociedad anónima,263,14319000.0,38.76,-397000.0,54445.0
+106,empresa-0106.example,"Balears, Illes",M,7112,Sociedad anónima unipersonal,257,25780000.0,28.04,-127000.0,100311.0
+107,empresa-0107.example,Madrid,G46,4633,Sociedad anónima,284,205525000.0,24.55,4108000.0,723680.0
+108,empresa-0108.example,Segovia,C,1039,Sociedad limitada,260,120790000.0,-12.37,26353000.0,464577.0
+109,empresa-0109.example,Madrid,M,7311,Sociedad anónima,280,30708000.0,8.5,358000.0,109671.0
+110,empresa-0110.example,Cádiz,C,2599,Sociedad anónima,296,116547000.0,5.34,5368000.0,393740.0
+111,empresa-0111.example,Madrid,Q,8610,Sociedad anónima,265,13749000.0,-2.56,432000.0,51883.0
+112,empresa-0112.example,Castellón/Castelló,Q,8731,Sociedad anónima unipersonal,253,18761000.0,-10.98,2923000.0,74154.0
+113,empresa-0113.example,Madrid,I,5510,Sociedad limitada,264,19325000.0,-2.88,3725000.0,73201.0
+114,empresa-0114.example,Barcelona,N,7911,Sociedad limitada,286,18290000.0,2.53,-5119000.0,63951.0
+115,empresa-0115.example,Bizkaia,N,8220,Sociedad anónima,274,13720000.0,-6.35,952000.0,50073.0
+116,empresa-0116.example,Almería,G46,4633,Sociedad anónima unipersonal,263,153483000.0,-1.33,6661000.0,583586.0
+117,empresa-0117.example,Barcelona,C,2514,Sociedad limitada,254,122123000.0,-4.37,20824000.0,480799.0
+118,empresa-0118.example,Madrid,H,5226,Sociedad limitada unipersonal,258,54495000.0,-19.66,615000.0,211221.0
+119,empresa-0119.example,Barcelona,I,5611,Sociedad anónima unipersonal,286,13465000.0,17.05,1984000.0,47080.0
+120,empresa-0120.example,Madrid,N,8122,Sociedad anónima,271,19743000.0,10.92,2027000.0,72852.0
+121,empresa-0121.example,Madrid,N,8122,Sociedad anónima,296,15625000.0,6.59,19000.0,52787.0
+122,empresa-0122.example,Sevilla,C,2313,Sociedad anónima,253,154290000.0,6.64,6190000.0,609842.0
+124,empresa-0124.example,Cádiz,C,2059,Sociedad anónima unipersonal,258,101173000.0,-7.14,255000.0,392143.0
+125,empresa-0125.example,Cáceres,D,3500,Sociedad anónima,280,769958000.0,0.29,54313000.0,2749850.0
+126,empresa-0126.example,Barcelona,C,2059,Sociedad limitada,291,88928000.0,3.42,5000.0,305595.0
+127,empresa-0127.example,Madrid,I,5611,Sociedad limitada,260,16507000.0,2.58,82000.0,63488.0
+128,empresa-0128.example,"Palmas, Las",Q,8731,Sociedad anónima,268,21400000.0,-14.85,3840000.0,79851.0
+129,empresa-0129.example,Madrid,M,6920,Sociedad anónima,250,27786000.0,11.63,-606000.0,111144.0
+130,empresa-0130.example,Madrid,I,5510,Sociedad limitada unipersonal,280,19244000.0,-10.76,-555000.0,68729.0
+131,empresa-0131.example,Valencia/València,Q,8622,Sociedad anónima unipersonal,277,21326000.0,18.88,261000.0,76989.0
+132,empresa-0132.example,Madrid,R,9121,Sociedad limitada,269,45051000.0,-16.9,-1900000.0,167476.0
+133,empresa-0133.example,Málaga,J,6190,Sociedad limitada,262,51526000.0,17.84,2947000.0,196664.0
+134,empresa-0134.example,Soria,P,8510,Sociedad anónima,252,14451000.0,44.3,647000.0,57345.0
+135,empresa-0135.example,Barcelona,S,9532,Sociedad limitada,264,6526000.0,118.0,296000.0,24720.0
+136,empresa-0136.example,Madrid,C,1072,Sociedad limitada unipersonal,252,100489000.0,-1.06,7674000.0,398766.0
+137,empresa-0137.example,Madrid,L,6800,Sociedad anónima,283,39533000.0,122.94,2756000.0,139693.0
+138,empresa-0138.example,Santa Cruz de Tenerife,N,8210,Sociedad limitada,280,15719000.0,12.94,977000.0,56139.0
+140,empresa-0140.example,Madrid,G46,4633,Sociedad limitada,263,106999000.0,9.2,-8990000.0,406840.0
+141,empresa-0141.example,Madrid,G45,4781,Sociedad limitada unipersonal,280,75915000.0,14.45,3425000.0,271125.0
+142,empresa-0142.example,Girona,Q,8621,Sociedad limitada unipersonal,292,17709000.0,12.74,1018000.0,60647.0
+144,empresa-0144.example,Ciudad Real,C,2932,Sociedad limitada unipersonal,297,84261000.0,8.41,3386000.0,283707.0
+145,empresa-0145.example,Valencia/València,N,7911,Sociedad limitada,251,14186000.0,1.06,121000.0,56518.0
+146,empresa-0146.example,Barcelona,N,7739,Sociedad limitada unipersonal,276,18995000.0,68.51,4260000.0,68822.0
+148,empresa-0148.example,"Coruña, A",G47,4730,Sociedad anónima,253,61081000.0,35.92,3453000.0,241427.0
+149,empresa-0149.example,Barcelona,G46,4639,Sociedad anónima unipersonal,286,148472000.0,27.39,9792000.0,519133.0
+150,empresa-0150.example,Barcelona,N,8299,Sociedad anónima unipersonal,266,18381000.0,6.73,721000.0,69102.0
+151,empresa-0151.example,Valencia/València,H,4941,Sociedad anónima unipersonal,272,28462000.0,8.88,378000.0,104640.0
+152,empresa-0152.example,Cádiz,N,7810,Sociedad limitada unipersonal,257,17565000.0,45.8,1158000.0,68346.0
+153,empresa-0153.example,Madrid,N,7735,Sociedad limitada unipersonal,265,17160000.0,10.82,-374000.0,64755.0
+154,empresa-0154.example,Barcelona,S,9610,Sociedad limitada unipersonal,251,8419000.0,15.44,226000.0,33542.0
+155,empresa-0155.example,Madrid,N,8210,Sociedad anónima unipersonal,257,11923000.0,107.26,541000.0,46393.0
+156,empresa-0156.example,Barcelona,C,2842,Sociedad limitada,264,88051000.0,-11.9,6709000.0,333527.0
+157,empresa-0157.example,Navarra,C,2351,Sociedad anónima unipersonal,298,127758000.0,0.15,11651000.0,428718.0
+158,empresa-0158.example,Granada,M,7210,Sociedad limitada unipersonal,256,30384000.0,4.89,5181000.0,118688.0
+159,empresa-0159.example,Barcelona,C,2351,Sociedad anónima,270,158173000.0,-0.44,10432000.0,585826.0
+161,empresa-0161.example,Madrid,G46,4617,Sociedad cooperativa andaluza,259,117326000.0,0.54,7635000.0,452996.0
+162,empresa-0162.example,Huelva,C,1039,Sociedad limitada,294,144796000.0,28.06,-5909000.0,492503.0
+163,empresa-0163.example,Barcelona,C,2311,Sociedad anónima unipersonal,252,126631000.0,1.06,2603000.0,502504.0
+164,empresa-0164.example,Navarra,C,1092,Sociedad limitada,262,172310000.0,20.44,6495000.0,657672.0
+165,empresa-0165.example,Córdoba,C,1039,Sociedad limitada,261,88323000.0,3.81,12457000.0,338402.0
+166,empresa-0166.example,Araba/Álava,Q,8610,Sociedad anónima,281,20793000.0,-0.85,2539000.0,73996.0
+167,empresa-0167.example,Valencia/València,G46,4664,Sociedad limitada unipersonal,292,177238000.0,21.02,2000000.0,606979.0
+168,empresa-0168.example,Almería,Q,8610,Sociedad limitada unipersonal,278,14545000.0,19.77,326000.0,52320.0
+169,empresa-0169.example,Barcelona,C,2599,Sociedad limitada,259,94146000.0,4.65,1196000.0,363498.0
+170,empresa-0170.example,Madrid,M,7311,Sociedad anónima unipersonal,253,48208000.0,3.41,5906000.0,190545.0
+171,empresa-0171.example,Barcelona,J,5811,Sociedad limitada unipersonal,284,52982000.0,6.84,2704000.0,186556.0
+172,empresa-0172.example,Castellón/Castelló,M,7311,Sociedad anónima unipersonal,300,38943000.0,2.5,-801000.0,129810.0
+173,empresa-0173.example,Madrid,P,8559,Sociedad anónima,296,10143000.0,27.53,272000.0,34267.0
+174,empresa-0174.example,Valencia/València,G47,4771,Sociedad limitada,296,57129000.0,-15.96,2479000.0,193003.0
+175,empresa-0175.example,Valencia/València,M,7491,Sociedad limitada,269,36334000.0,2.05,69000.0,135071.0
+176,empresa-0176.example,"Balears, Illes",C,1091,Sociedad limitada profesional,299,99378000.0,23.23,-33665000.0,332368.0
+177,empresa-0177.example,Santa Cruz de Tenerife,N,7810,Sociedad limitada unipersonal,277,23390000.0,3.21,1397000.0,84440.0
+179,empresa-0179.example,"Palmas, Las",C,1721,Sociedad limitada,257,107874000.0,-4.65,30191000.0,419743.0
+180,empresa-0180.example,Bizkaia,G46,4617,Sociedad anónima unipersonal,264,170304000.0,25.9,8692000.0,645091.0
+181,empresa-0181.example,Madrid,C,2041,Sociedad limitada,261,117062000.0,25.24,-295000.0,448513.0
+182,empresa-0182.example,Madrid,N,8230,Sociedad anónima,278,15166000.0,14.19,987000.0,54554.0
+183,empresa-0183.example,Santa Cruz de Tenerife,G47,4763,Sociedad limitada,269,38593000.0,-14.51,336000.0,143468.0
+185,empresa-0185.example,Bizkaia,M,6920,Sociedad anónima,284,43075000.0,2.39,3289000.0,151673.0
+186,empresa-0186.example,Madrid,G47,4755,Sociedad anónima,269,48472000.0,-9.83,2232000.0,180193.0
+187,empresa-0187.example,Málaga,S,9630,Sociedad anónima unipersonal,274,9152000.0,0.18,-176000.0,33401.0
+188,empresa-0188.example,"Balears, Illes",N,8210,Sociedad anónima unipersonal,290,19561000.0,9.75,564000.0,67452.0
+189,empresa-0189.example,Madrid,M,7112,Sociedad limitada,293,23651000.0,-2.76,1359000.0,80720.0
+190,empresa-0190.example,Cádiz,C,2932,Sociedad limitada,280,157974000.0,6.2,3157000.0,564193.0
+191,empresa-0191.example,Barcelona,G47,4771,Sociedad anónima,288,72931000.0,11.28,9742000.0,253233.0
+192,empresa-0192.example,Madrid,G47,4771,Sociedad limitada unipersonal,295,80106000.0,6.69,3142000.0,271546.0
+193,empresa-0193.example,Madrid,N,7911,Sociedad limitada unipersonal,278,23661000.0,123.98,1481000.0,85112.0
+194,empresa-0194.example,Madrid,C,1052,Sociedad limitada unipersonal,250,85226000.0,13.59,24686000.0,340904.0
+195,empresa-0195.example,Madrid,C,2599,Sociedad anónima unipersonal,272,107748000.0,6.45,4891000.0,396132.0
+196,empresa-0196.example,Madrid,P,8531,Sociedad anónima,299,10655000.0,3.86,218000.0,35635.0
+197,empresa-0197.example,Teruel,G47,4711,Sociedad anónima unipersonal,278,53547000.0,16.93,6538000.0,192615.0
+198,empresa-0198.example,Barcelona,G46,4661,Sociedad limitada unipersonal,296,223096000.0,5.13,8357000.0,753703.0
+199,empresa-0199.example,Bizkaia,C,1712,Sociedad limitada unipersonal,272,130682000.0,11.23,7230000.0,480449.0
+200,empresa-0200.example,Córdoba,C,2222,Sociedad limitada unipersonal,287,131785000.0,10.3,10892000.0,459181.0
+201,empresa-0201.example,Navarra,H,4939,Sociedad limitada unipersonal,273,45198000.0,-4.99,-4144000.0,165560.0
+202,empresa-0202.example,Madrid,H,5226,Sociedad anónima unipersonal,258,43073000.0,9.28,-572000.0,166950.0
+203,empresa-0203.example,Barcelona,R,9200,Sociedad limitada,265,48080000.0,20.08,10784000.0,181434.0
+204,empresa-0204.example,Málaga,M,7311,Sociedad limitada unipersonal,262,22965000.0,1.02,200000.0,87653.0
+205,empresa-0205.example,Murcia,C,3011,Sociedad anónima unipersonal,258,137015000.0,6.13,1180000.0,531066.0
+206,empresa-0206.example,Murcia,N,7911,Sociedad anónima unipersonal,257,18662000.0,17.69,217000.0,72615.0
+207,empresa-0207.example,"Balears, Illes",C,1072,Sociedad limitada unipersonal,299,115923000.0,45.89,9676000.0,387702.0
+208,empresa-0208.example,Barcelona,N,7735,Sociedad cooperativa,283,18917000.0,120.6,772000.0,66845.0
+209,empresa-0209.example,Tarragona,G46,4664,Sociedad limitada unipersonal,252,116309000.0,3.65,3436000.0,461544.0
+210,empresa-0210.example,Sevilla,N,8122,Sociedad limitada,251,17104000.0,4.19,1021000.0,68143.0
+212,empresa-0212.example,Madrid,S,9699,Asociación no definida,261,6813000.0,-38.82,153000.0,26103.0
+213,empresa-0213.example,Barcelona,J,5812,Sociedad limitada,255,41845000.0,3.42,836000.0,164098.0
+214,empresa-0214.example,Girona,C,2041,Sociedad anónima,291,104949000.0,10.42,4063000.0,360649.0
+215,empresa-0215.example,Alicante/Alacant,C,2513,Sociedad limitada,270,109648000.0,8.09,11380000.0,406104.0
+216,empresa-0216.example,Bizkaia,G46,4690,Sociedad limitada,280,134600000.0,-6.76,13875000.0,480714.0
+217,empresa-0217.example,Barcelona,C,2222,Sociedad limitada,275,72532000.0,-15.22,3509000.0,263753.0
+218,empresa-0218.example,Valencia/València,G46,4636,Sociedad anónima,275,162292000.0,5.3,13635000.0,590153.0
+219,empresa-0219.example,Madrid,Q,8610,Sociedad limitada unipersonal,265,22523000.0,-17.39,4317000.0,84992.0
+220,empresa-0220.example,Barcelona,G46,4633,Sociedad limitada,278,119217000.0,4.83,4866000.0,428838.0
+221,empresa-0221.example,Granada,G46,4639,Sociedad limitada,287,155953000.0,3.03,-770000.0,543390.0
+222,empresa-0222.example,Madrid,P,8531,Sociedad anónima,257,8443000.0,16.58,189000.0,32852.0
+223,empresa-0223.example,Madrid,N,8291,Sociedad limitada unipersonal,268,18808000.0,65.9,2136000.0,70179.0
+224,empresa-0224.example,Madrid,G46,4633,Sociedad limitada,284,139173000.0,-15.79,1621000.0,490046.0
+225,empresa-0225.example,Granada,I,5510,Sociedad limitada unipersonal,256,22681000.0,5.71,1728000.0,88598.0
+228,empresa-0228.example,Zamora,C,2110,Sociedad limitada unipersonal,256,86189000.0,1.23,6738000.0,336676.0
+229,empresa-0229.example,Madrid,N,7739,Sociedad limitada,272,15599000.0,-21.08,1100000.0,57349.0
+230,empresa-0230.example,Sevilla,C,2120,Sociedad anónima unipersonal,288,121692000.0,47.03,2340000.0,422542.0
+231,empresa-0231.example,Alicante/Alacant,L,6800,Sociedad anónima,275,26859000.0,24.15,-2000.0,97669.0
+232,empresa-0232.example,Barcelona,Q,8699,Sociedad anónima,262,12597000.0,10.24,-1312000.0,48080.0
+233,empresa-0233.example,Sevilla,C,1071,Sociedad anónima,265,136369000.0,17.89,1733000.0,514600.0
+234,empresa-0234.example,Madrid,N,8122,Sociedad limitada unipersonal,298,16411000.0,13.61,1887000.0,55070.0
+235,empresa-0235.example,Madrid,G47,4763,Sociedad limitada unipersonal,271,32015000.0,34.07,407000.0,118137.0
+236,empresa-0236.example,"Coruña, A",D,3500,Sociedad limitada,269,696673000.0,9.98,48333000.0,2589862.0
+238,empresa-0238.example,Madrid,C,2931,Sociedad anónima unipersonal,295,103680000.0,117.2,-7917000.0,351458.0
+239,empresa-0239.example,Córdoba,H,5226,Sociedad anónima,259,40527000.0,-49.05,7271000.0,156475.0
+240,empresa-0240.example,Huelva,L,6800,Sociedad limitada,292,45533000.0,11.04,1345000.0,155935.0
+241,empresa-0241.example,Navarra,N,8210,Sociedad limitada unipersonal,268,14265000.0,50.4,124000.0,53228.0
+242,empresa-0242.example,Valencia/València,P,8531,Sociedad anónima,276,8818000.0,6.71,-2987000.0,31949.0
+243,empresa-0243.example,Zaragoza,Q,8610,Agrupación de interés económico,282,21172000.0,19.04,474000.0,75078.0
+244,empresa-0244.example,Madrid,I,5611,Sociedad limitada unipersonal,277,23037000.0,-0.77,4781000.0,83166.0
+245,empresa-0245.example,Barcelona,Q,8731,Sociedad limitada,299,21851000.0,2.12,420000.0,73080.0
+246,empresa-0246.example,Alicante/Alacant,Q,8731,Sociedad limitada unipersonal,289,22119000.0,41.79,4590000.0,76536.0
+247,empresa-0247.example,Madrid,I,5611,Sociedad limitada unipersonal,275,22621000.0,22.98,263000.0,82258.0
+248,empresa-0248.example,"Balears, Illes",C,1039,Sociedad limitada,263,149007000.0,28.3,3992000.0,566567.0
+249,empresa-0249.example,Barcelona,G46,4685,Sociedad limitada unipersonal,274,113583000.0,30.5,-4790000.0,414536.0
+250,empresa-0250.example,Barcelona,N,8299,Sociedad limitada,272,19373000.0,6.14,791000.0,71224.0
+252,empresa-0252.example,Barcelona,C,2222,Sociedad anónima unipersonal,261,94776000.0,11.21,9873000.0,363126.0
+253,empresa-0253.example,Barcelona,Q,8731,Sociedad anónima unipersonal,270,17016000.0,3.67,1058000.0,63022.0
+254,empresa-0254.example,Valencia/València,M,7311,Sociedad anónima,283,25049000.0,0.31,-1022000.0,88512.0
+255,empresa-0255.example,Madrid,C,1053,Sociedad limitada unipersonal,295,125332000.0,0.11,27344000.0,424854.0
+256,empresa-0256.example,Málaga,P,8553,Sociedad anónima,271,10305000.0,5.16,276000.0,38026.0
+258,empresa-0258.example,Valencia/València,G46,4687,Sociedad limitada unipersonal,262,227571000.0,13.43,7154000.0,868592.0
+259,empresa-0259.example,Zamora,J,6190,Sociedad limitada,273,36586000.0,-12.0,486000.0,134015.0
+260,empresa-0260.example,Madrid,J,6110,Sociedad limitada,300,74520000.0,18.84,15465000.0,248400.0
+262,empresa-0262.example,Madrid,N,8230,Sociedad limitada,279,18521000.0,6.87,1059000.0,66384.0
+263,empresa-0263.example,Huesca,G46,4636,Sociedad limitada unipersonal,285,170147000.0,-5.65,343000.0,597007.0
+264,empresa-0264.example,Navarra,H,5222,Sociedad anónima unipersonal,260,52273000.0,2.02,3992000.0,201050.0
+265,empresa-0265.example,Madrid,C,1052,Sociedad anónima,281,83356000.0,-2.9,-16069000.0,296641.0
+266,empresa-0266.example,Barcelona,G46,4636,Sociedad anónima,299,119272000.0,2.69,6856000.0,398903.0
+267,empresa-0267.example,Madrid,P,8559,Sociedad limitada,277,10163000.0,-17.24,244000.0,36690.0
+268,empresa-0268.example,Alicante/Alacant,G47,4730,Sociedad limitada,258,40148000.0,19.51,2495000.0,155612.0
+270,empresa-0270.example,Madrid,G46,4690,Sociedad limitada unipersonal,256,197789000.0,15.56,4043000.0,772613.0
+272,empresa-0272.example,Valencia/València,C,2932,Sociedad anónima,287,186099000.0,-14.02,63042000.0,648429.0
+273,empresa-0273.example,Melilla,C,2030,Sociedad anónima profesional,267,89018000.0,3.88,3863000.0,333401.0
+274,empresa-0274.example,Málaga,H,5222,Sociedad limitada unipersonal,269,33400000.0,1.89,802000.0,124164.0
+275,empresa-0275.example,Guadalajara,Q,8610,Sociedad limitada unipersonal,257,27074000.0,11.53,644000.0,105346.0
+276,empresa-0276.example,Madrid,N,7739,Sociedad anónima unipersonal,264,12374000.0,17.56,107000.0,46871.0
+277,empresa-0277.example,Alicante/Alacant,C,2514,Sociedad limitada unipersonal,270,119752000.0,55.97,7898000.0,443526.0
+278,empresa-0278.example,Barcelona,G46,4623,Sociedad limitada,251,120231000.0,-0.93,1357000.0,479008.0
+279,empresa-0279.example,Cantabria,C,2599,Sociedad anónima unipersonal,274,104907000.0,69.99,1475000.0,382872.0
+280,empresa-0280.example,Girona,M,7112,Sociedad limitada,292,22084000.0,34.22,2301000.0,75630.0
+281,empresa-0281.example,Murcia,Q,8899,Sociedad limitada,286,14591000.0,35.76,673000.0,51017.0
+282,empresa-0282.example,Barcelona,M,7210,Sociedad anónima unipersonal,263,50518000.0,18.38,-14139000.0,192084.0
+283,empresa-0283.example,Barcelona,N,8122,Sociedad anónima,280,19557000.0,-4.18,-733000.0,69846.0
+284,empresa-0284.example,Madrid,G47,4763,Sociedad anónima unipersonal,285,74358000.0,21.09,1045000.0,260905.0
+285,empresa-0285.example,Sevilla,N,8210,Sociedad anónima unipersonal,262,14728000.0,21.89,968000.0,56214.0
+286,empresa-0286.example,Sevilla,I,5510,Sociedad limitada unipersonal,267,18322000.0,8.53,78000.0,68622.0
+287,empresa-0287.example,Málaga,N,7911,Sociedad limitada,280,22430000.0,10.23,601000.0,80107.0
+288,empresa-0288.example,Zaragoza,G45,4781,Sociedad limitada unipersonal,263,105470000.0,-9.73,2533000.0,401027.0
+289,empresa-0289.example,Madrid,N,8291,Sociedad limitada unipersonal,275,17488000.0,0.78,222000.0,63593.0
+290,empresa-0290.example,Navarra,D,3500,Sociedad limitada unipersonal,263,1037602000.0,6.59,-176932000.0,3945255.0
+291,empresa-0291.example,Girona,G46,4687,Sociedad anónima unipersonal,271,192049000.0,16.16,15013000.0,708668.0
+292,empresa-0292.example,Ciudad Real,G46,4664,Sociedad limitada,261,149461000.0,-0.07,28647000.0,572648.0
+293,empresa-0293.example,Toledo,H,5226,Sociedad limitada unipersonal,281,26854000.0,18.27,1006000.0,95566.0
+294,empresa-0294.example,Guadalajara,C,2059,Sociedad anónima unipersonal,272,95083000.0,43.35,-4600000.0,349570.0
+295,empresa-0295.example,Murcia,M,7210,Sociedad limitada unipersonal,272,22517000.0,-12.33,1016000.0,82783.0
+296,empresa-0296.example,Madrid,M,7112,Sociedad limitada unipersonal,278,19565000.0,-0.39,2397000.0,70378.0
+297,empresa-0297.example,Barcelona,C,2222,Sociedad anónima unipersonal,283,146294000.0,-21.25,30359000.0,516940.0
+298,empresa-0298.example,Barcelona,N,8001,Sociedad anónima unipersonal,266,23974000.0,-3.25,642000.0,90128.0
+299,empresa-0299.example,Madrid,M,7311,Sociedad anónima,297,26967000.0,-22.1,6048000.0,90798.0
+301,empresa-0301.example,Málaga,Q,8699,Sociedad limitada unipersonal,278,29694000.0,-3.58,1150000.0,106813.0
+302,empresa-0302.example,Castellón/Castelló,Q,8610,Sociedad anónima unipersonal,276,16341000.0,-1.08,81000.0,59207.0
+305,empresa-0305.example,Barcelona,S,9630,Sociedad limitada,264,14171000.0,-52.62,1191000.0,53678.0
+307,empresa-0307.example,Madrid,G46,4687,Sociedad limitada unipersonal,266,187637000.0,5.32,54349000.0,705402.0
+309,empresa-0309.example,Lugo,Q,8610,Sociedad limitada,256,20106000.0,-3.83,411000.0,78539.0
+310,empresa-0310.example,Asturias,G46,4687,Sociedad limitada,262,134362000.0,-0.31,45516000.0,512832.0
+311,empresa-0311.example,Barcelona,Q,8699,Sociedad anónima unipersonal,281,13942000.0,4.66,2501000.0,49616.0
+312,empresa-0312.example,Santa Cruz de Tenerife,S,9630,Sociedad limitada unipersonal,292,12761000.0,-49.43,478000.0,43702.0
+313,empresa-0313.example,Madrid,M,7112,Sociedad anónima,265,22417000.0,8.85,4321000.0,84592.0
+314,empresa-0314.example,Sevilla,G46,4633,Sociedad limitada unipersonal,267,148985000.0,25.59,50469000.0,557996.0
+315,empresa-0315.example,Segovia,M,6920,Sociedad limitada,261,39090000.0,3.47,-2750000.0,149770.0
+316,empresa-0316.example,Barcelona,P,8520,Sociedad limitada,277,10347000.0,-3.91,2896000.0,37354.0
+317,empresa-0317.example,Gipuzkoa,C,1072,Sociedad limitada unipersonal,298,80593000.0,19.84,4557000.0,270446.0
+318,empresa-0318.example,Madrid,Q,8697,Sociedad limitada,270,19472000.0,-19.83,-83000.0,72119.0
+319,empresa-0319.example,Barcelona,N,7911,Sociedad anónima,267,13599000.0,-9.85,327000.0,50933.0
+320,empresa-0320.example,Barcelona,Q,8610,Sociedad limitada unipersonal,296,17259000.0,-1.82,-1984000.0,58307.0
+321,empresa-0321.example,Santa Cruz de Tenerife,G46,4690,Sociedad limitada,263,237748000.0,-4.32,13666000.0,903985.0
+322,empresa-0322.example,Pontevedra,Q,8731,Sociedad limitada,288,10869000.0,-8.0,643000.0,37740.0
+324,empresa-0324.example,Madrid,N,8122,Sociedad limitada unipersonal,276,21403000.0,1.24,593000.0,77547.0
+325,empresa-0325.example,Madrid,Q,8691,Sociedad limitada unipersonal,282,19122000.0,45.09,1081000.0,67809.0
+327,empresa-0327.example,Cádiz,C,3011,Sociedad anónima unipersonal,276,120670000.0,0.81,1039000.0,437210.0
+328,empresa-0328.example,Madrid,R,9200,Sociedad limitada unipersonal,270,31756000.0,22.3,2087000.0,117615.0
+329,empresa-0329.example,Tarragona,L,6800,Sociedad anónima,279,66208000.0,30.63,1784000.0,237305.0
+330,empresa-0330.example,"Palmas, Las",G46,4645,Sociedad limitada unipersonal,266,146386000.0,56.7,9622000.0,550323.0
+331,empresa-0331.example,Burgos,Q,8610,Sociedad limitada,266,23747000.0,6.29,-1675000.0,89274.0
+332,empresa-0332.example,Sevilla,P,8531,Sociedad limitada unipersonal,297,11027000.0,13.5,297000.0,37128.0
+333,empresa-0333.example,Gipuzkoa,Q,8731,Sociedad anónima,298,23516000.0,8.85,1138000.0,78913.0
+334,empresa-0334.example,Madrid,M,6920,Sociedad limitada,299,40818000.0,-3.46,2656000.0,136515.0
+335,empresa-0335.example,Madrid,C,2711,Sociedad anónima unipersonal,266,80609000.0,-1.77,15450000.0,303041.0
+336,empresa-0336.example,Gipuzkoa,M,7112,Sociedad limitada unipersonal,271,47365000.0,11.53,2075000.0,174779.0
+338,empresa-0338.example,Madrid,I,5510,Sociedad limitada unipersonal,254,22668000.0,4.53,277000.0,89244.0
+339,empresa-0339.example,Valencia/València,C,1052,Sociedad limitada unipersonal,280,80330000.0,21.71,7778000.0,286893.0
+340,empresa-0340.example,Valencia/València,G45,4781,Sociedad limitada unipersonal,293,78684000.0,-13.82,-3550000.0,268546.0
+341,empresa-0341.example,Tarragona,G45,4781,Sociedad limitada unipersonal,296,128113000.0,28.11,-8421000.0,432814.0
+342,empresa-0342.example,Toledo,C,2842,Sociedad anónima,294,97731000.0,24.42,-3989000.0,332418.0
+343,empresa-0343.example,Barcelona,G47,4763,Sociedad anónima,259,73216000.0,19.14,2112000.0,282687.0
+344,empresa-0344.example,Madrid,H,4941,Sociedad limitada unipersonal,296,61709000.0,6.57,6428000.0,208476.0
+345,empresa-0345.example,Málaga,N,8299,Sociedad limitada,257,13277000.0,-0.39,599000.0,51661.0
+347,empresa-0347.example,Madrid,H,4941,Sociedad limitada unipersonal,250,32742000.0,-2.0,2500000.0,130968.0
+348,empresa-0348.example,Barcelona,C,2513,Sociedad limitada,292,163734000.0,0.17,7388000.0,560733.0
+349,empresa-0349.example,Barcelona,D,3500,Sociedad limitada,295,1316197000.0,10.08,18502000.0,4461685.0
+350,empresa-0350.example,Navarra,G46,4634,Sociedad anónima unipersonal,263,209358000.0,6.62,39006000.0,796038.0
+351,empresa-0351.example,Barcelona,C,1011,Sociedad limitada,277,96443000.0,4.11,3876000.0,348170.0
+352,empresa-0352.example,Málaga,G45,4781,Sociedad anónima unipersonal,263,92188000.0,-1.17,1884000.0,350525.0
+353,empresa-0353.example,"Balears, Illes",G47,4771,Sociedad anónima unipersonal,288,41005000.0,7.26,985000.0,142378.0
+354,empresa-0354.example,Girona,D,3500,Sociedad limitada unipersonal,282,1040142000.0,24.06,352353000.0,3688447.0
+355,empresa-0355.example,Alicante/Alacant,G45,4781,Sociedad anónima unipersonal,300,93292000.0,5.27,13746000.0,310973.0
+356,empresa-0356.example,Madrid,N,8122,Sociedad anónima,298,18511000.0,33.33,1697000.0,62117.0
+357,empresa-0357.example,Bizkaia,G46,4661,Sociedad limitada,290,179846000.0,7.31,11178000.0,620159.0
+358,empresa-0358.example,Madrid,G47,4711,Agrupación de interés económico,266,40471000.0,1.8,353000.0,152147.0
+359,empresa-0359.example,Bizkaia,N,8299,Sociedad anónima,282,18279000.0,3.19,926000.0,64819.0
+360,empresa-0360.example,Madrid,N,7711,Sociedad anónima,295,15561000.0,46.15,299000.0,52749.0
+361,empresa-0361.example,Madrid,N,8291,Agrupación de interés económico,264,24838000.0,-5.91,1544000.0,94083.0
+363,empresa-0363.example,Navarra,C,1039,Sociedad limitada,254,181470000.0,60.44,26739000.0,714449.0
+364,empresa-0364.example,Navarra,Q,8731,Sociedad limitada unipersonal,280,21826000.0,10.39,373000.0,77950.0
+366,empresa-0366.example,"Coruña, A",Q,8610,Sociedad limitada unipersonal,288,13873000.0,68.27,2879000.0,48170.0
+367,empresa-0367.example,Sevilla,C,1011,Sociedad limitada unipersonal,251,78209000.0,-2.64,3067000.0,311590.0
+368,empresa-0368.example,Barcelona,C,1054,Sociedad anónima,278,113412000.0,-4.03,7381000.0,407957.0
+369,empresa-0369.example,Zaragoza,Q,8699,Sociedad limitada unipersonal,293,12962000.0,26.81,598000.0,44239.0
+370,empresa-0370.example,Barcelona,G46,4617,Sociedad limitada unipersonal,298,194298000.0,13.85,5386000.0,652007.0
+371,empresa-0371.example,"Coruña, A",R,9200,Sociedad anónima unipersonal,288,47420000.0,23.8,4325000.0,164653.0
+372,empresa-0372.example,Barcelona,N,8220,Sociedad limitada,294,13721000.0,3.87,1409000.0,46670.0
+373,empresa-0373.example,"Rioja, La",C,2351,Sociedad anónima,284,111565000.0,-7.83,-6413000.0,392835.0
+374,empresa-0374.example,Madrid,M,7499,Sociedad anónima,296,42391000.0,12.1,3561000.0,143213.0
+376,empresa-0376.example,Barcelona,P,8553,Sociedad limitada,250,10735000.0,-13.49,21000.0,42940.0
+377,empresa-0377.example,Tarragona,M,7499,Sociedad anónima unipersonal,281,38014000.0,-0.48,6820000.0,135281.0
+378,empresa-0378.example,Córdoba,N,8230,Sociedad anónima,263,19496000.0,1.65,1638000.0,74129.0
+380,empresa-0380.example,Madrid,C,2351,Sociedad anónima unipersonal,283,123522000.0,15.61,3883000.0,436473.0
+381,empresa-0381.example,Almería,H,5226,Sociedad anónima unipersonal,253,41354000.0,5.0,177000.0,163455.0
+382,empresa-0382.example,Madrid,N,8299,Sociedad limitada,294,17020000.0,13.79,1957000.0,57891.0
+383,empresa-0383.example,Madrid,Q,8731,Sociedad limitada,300,20127000.0,8.19,2075000.0,67090.0
+384,empresa-0384.example,Asturias,G46,4631,Sociedad limitada unipersonal,292,154300000.0,-12.94,1354000.0,528425.0
+385,empresa-0385.example,Huelva,H,5226,Sociedad limitada unipersonal,259,45474000.0,21.69,5165000.0,175575.0
+386,empresa-0386.example,Burgos,Q,8610,Sociedad limitada unipersonal,276,17367000.0,31.97,1145000.0,62924.0
+387,empresa-0387.example,Barcelona,E,3600,Sociedad limitada,252,45287000.0,67.46,4668000.0,179710.0
+388,empresa-0388.example,Valencia/València,N,8299,Sociedad limitada unipersonal,298,12331000.0,49.0,-802000.0,41379.0
+389,empresa-0389.example,Madrid,Q,8697,Sociedad anónima unipersonal,276,15223000.0,-7.22,172000.0,55156.0
+390,empresa-0390.example,Barcelona,M,7311,Sociedad limitada,298,41403000.0,-38.75,1690000.0,138936.0
+391,empresa-0391.example,Murcia,C,2222,Sociedad limitada,256,121139000.0,30.31,35088000.0,473199.0
+392,empresa-0392.example,"Coruña, A",M,7112,Sociedad limitada unipersonal,250,46255000.0,-10.54,3886000.0,185020.0
+393,empresa-0393.example,Madrid,C,2059,Sociedad anónima,269,148510000.0,-51.04,307000.0,552082.0
+394,empresa-0394.example,"Coruña, A",G46,4639,Sociedad limitada unipersonal,265,160846000.0,5.77,12255000.0,606966.0
+395,empresa-0395.example,Madrid,Q,8731,Sociedad anónima unipersonal,292,21961000.0,-23.65,1531000.0,75209.0
+396,empresa-0396.example,Madrid,N,7911,Sociedad limitada,263,28316000.0,-2.99,634000.0,107665.0
+397,empresa-0397.example,Bizkaia,C,2711,Sociedad anónima,271,122388000.0,-11.85,308000.0,451616.0
+398,empresa-0398.example,"Rioja, La",N,8121,Sociedad limitada unipersonal,298,14015000.0,4.17,3058000.0,47030.0
+400,empresa-0400.example,Madrid,P,8531,Sociedad anónima unipersonal,283,16841000.0,26.18,-1006000.0,59509.0
+401,empresa-0401.example,Barcelona,N,7911,Sociedad limitada,276,17806000.0,-0.41,1352000.0,64514.0
+402,empresa-0402.example,Barcelona,P,8532,Sociedad limitada,266,12551000.0,14.84,607000.0,47184.0
+403,empresa-0403.example,Gipuzkoa,N,8220,Sociedad limitada unipersonal,259,17232000.0,0.02,-1079000.0,66533.0
+404,empresa-0404.example,Almería,C,2599,Sociedad anónima,278,132110000.0,11.99,-19650000.0,475216.0
+406,empresa-0406.example,Madrid,C,1712,Sociedad limitada,277,132414000.0,3.34,3148000.0,478029.0
+407,empresa-0407.example,Cádiz,G46,4690,Sociedad limitada,298,141654000.0,0.11,1800000.0,475349.0
+408,empresa-0408.example,Madrid,G46,4634,Sociedad anónima,254,125354000.0,10.44,4853000.0,493520.0
+409,empresa-0409.example,"Balears, Illes",I,5510,Sociedad limitada unipersonal,261,12082000.0,0.38,2329000.0,46291.0
+410,empresa-0410.example,Málaga,G46,4639,Sociedad limitada,273,145359000.0,5.71,6130000.0,532451.0
+411,empresa-0411.example,Barcelona,D,3500,Sociedad limitada,291,1173405000.0,9.71,-46577000.0,4032320.0
+412,empresa-0412.example,Sevilla,Q,8610,Sociedad anónima unipersonal,263,15803000.0,14.19,2351000.0,60087.0
+413,empresa-0413.example,Toledo,C,2311,Sociedad limitada,297,129711000.0,11.19,8555000.0,436737.0
+414,empresa-0414.example,Madrid,H,4939,Sociedad limitada unipersonal,250,49894000.0,-9.77,7352000.0,199576.0
+415,empresa-0415.example,Gipuzkoa,M,6920,Sociedad anónima unipersonal,300,25371000.0,-24.19,-3098000.0,84570.0
+416,empresa-0416.example,Alicante/Alacant,C,2420,Sociedad limitada,259,102185000.0,10.6,-5653000.0,394537.0
+417,empresa-0417.example,Murcia,H,5222,Sociedad anónima unipersonal,250,43793000.0,12.35,2423000.0,175172.0
+418,empresa-0418.example,Madrid,G46,4687,Sociedad limitada unipersonal,279,158740000.0,26.64,-1065000.0,568961.0
+419,empresa-0419.example,"Balears, Illes",Q,8621,Sociedad limitada,250,11797000.0,-4.54,-241000.0,47188.0
+420,empresa-0420.example,Madrid,C,2016,Sociedad anónima unipersonal,280,167189000.0,8.7,4016000.0,597104.0
+421,empresa-0421.example,Alicante/Alacant,C,1011,Sociedad limitada,256,103590000.0,-10.21,-4163000.0,404648.0
+422,empresa-0422.example,Lleida,I,5510,Sociedad limitada unipersonal,287,29885000.0,15.74,6520000.0,104129.0
+423,empresa-0423.example,Madrid,N,8291,Sociedad limitada,280,22816000.0,-12.21,196000.0,81486.0
+424,empresa-0424.example,"Palmas, Las",Q,8799,Sociedad limitada unipersonal,282,24157000.0,-0.07,1113000.0,85663.0
+425,empresa-0425.example,Bizkaia,I,5510,Sociedad limitada unipersonal,276,21294000.0,7.23,1789000.0,77152.0
+426,empresa-0426.example,Barcelona,R,9200,Sociedad limitada unipersonal,283,38251000.0,39.77,3927000.0,135163.0
+429,empresa-0429.example,Valencia/València,Q,8622,Sociedad anónima unipersonal,253,14266000.0,13.86,723000.0,56387.0
+430,empresa-0430.example,Sevilla,Q,8610,Sociedad anónima unipersonal,293,10802000.0,7.58,-1842000.0,36867.0
+431,empresa-0431.example,Madrid,C,1039,Sociedad limitada unipersonal,273,113502000.0,5.09,-7055000.0,415758.0
+433,empresa-0433.example,Barcelona,M,7112,Sociedad limitada unipersonal,290,37063000.0,10.48,1624000.0,127803.0
+434,empresa-0434.example,Valencia/València,C,2059,Sociedad limitada unipersonal,277,139570000.0,32.32,2789000.0,503863.0
+435,empresa-0435.example,Barcelona,C,3315,Sociedad limitada unipersonal,282,80183000.0,-15.1,1926000.0,284337.0
+436,empresa-0436.example,Barcelona,C,2020,Sociedad limitada unipersonal,279,76759000.0,25.17,3918000.0,275122.0
+437,empresa-0437.example,Navarra,I,5510,Sociedad limitada unipersonal,267,28890000.0,44.67,-367000.0,108202.0
+438,empresa-0438.example,Bizkaia,C,2222,Sociedad anónima unipersonal,268,135659000.0,15.74,-7798000.0,506190.0
+439,empresa-0439.example,Girona,H,5222,Sociedad limitada unipersonal,260,40578000.0,-2.84,965000.0,156069.0
+440,empresa-0440.example,Girona,C,2020,Sociedad anónima unipersonal,291,83245000.0,-1.35,11740000.0,286065.0
+441,empresa-0441.example,Madrid,C,3315,Sociedad anónima,271,114763000.0,1.42,2294000.0,423480.0
+442,empresa-0442.example,Madrid,C,2120,Sociedad limitada unipersonal,265,129753000.0,4.17,5976000.0,489634.0
+443,empresa-0443.example,"Palmas, Las",C,3315,Sociedad anónima unipersonal,257,105414000.0,3.14,8050000.0,410171.0
+444,empresa-0444.example,Madrid,Q,8622,Sociedad anónima unipersonal,292,15924000.0,53.58,3070000.0,54534.0
+445,empresa-0445.example,Bizkaia,M,6910,Sociedad limitada,258,24625000.0,16.71,1118000.0,95446.0
+446,empresa-0446.example,Barcelona,M,7210,Sociedad anónima,268,24237000.0,-2.84,1433000.0,90437.0
+447,empresa-0447.example,Murcia,S,9525,Sociedad anónima,291,13030000.0,8.2,1188000.0,44777.0
+448,empresa-0448.example,Barcelona,J,6110,Sociedad limitada unipersonal,269,57424000.0,13.42,8946000.0,213472.0
+449,empresa-0449.example,Madrid,Q,8622,Sociedad limitada unipersonal,252,20325000.0,18.48,910000.0,80655.0
+451,empresa-0451.example,Valencia/València,H,5222,Sociedad limitada,293,66111000.0,4.02,4652000.0,225635.0
+452,empresa-0452.example,Barcelona,N,8210,Sociedad anónima unipersonal,285,13887000.0,2.54,120000.0,48726.0
+454,empresa-0454.example,Madrid,C,2059,Sociedad limitada,290,164709000.0,3.4,9467000.0,567962.0
+455,empresa-0455.example,Cantabria,C,1072,Sociedad anónima,258,74155000.0,5.4,5000.0,287422.0
+456,empresa-0456.example,Barcelona,Q,8731,Sociedad anónima unipersonal,298,22617000.0,-4.36,3364000.0,75896.0
+457,empresa-0457.example,Tarragona,G47,4754,Sociedad limitada unipersonal,254,52120000.0,7.35,2947000.0,205197.0
+458,empresa-0458.example,Málaga,P,8553,Sociedad limitada unipersonal,258,14532000.0,12.42,2141000.0,56326.0
+459,empresa-0459.example,Barcelona,H,5221,Sociedad anónima unipersonal,266,44989000.0,-22.41,10090000.0,169132.0
+460,empresa-0460.example,Barcelona,C,2420,Sociedad anónima,258,102549000.0,-2.18,15975000.0,397477.0
+462,empresa-0462.example,Madrid,C,1052,Sociedad limitada unipersonal,253,104509000.0,19.65,2089000.0,413079.0
+463,empresa-0463.example,Valencia/València,N,8121,Sociedad limitada unipersonal,272,23539000.0,2.42,45000.0,86540.0
+464,empresa-0464.example,Madrid,G47,4755,Sociedad limitada,267,36556000.0,-1.43,74000.0,136914.0
+465,empresa-0465.example,Barcelona,P,8531,Sociedad limitada unipersonal,294,9569000.0,-7.75,41000.0,32548.0
+466,empresa-0466.example,Barcelona,C,2363,Sociedad limitada unipersonal,290,117606000.0,-12.79,7756000.0,405538.0
+467,empresa-0467.example,Girona,C,1039,Sociedad limitada unipersonal,282,106333000.0,6.76,5427000.0,377067.0
+468,empresa-0468.example,Madrid,C,2041,Sociedad anónima,296,149785000.0,71.7,3561000.0,506030.0
+469,empresa-0469.example,Albacete,Q,8610,Sociedad limitada unipersonal,268,13069000.0,3.34,2036000.0,48765.0
+470,empresa-0470.example,Gipuzkoa,G46,4649,Sociedad limitada,277,130714000.0,-3.18,10218000.0,471892.0
+471,empresa-0471.example,Gipuzkoa,M,7499,Sociedad anónima unipersonal,272,27579000.0,0.49,2279000.0,101393.0
+472,empresa-0472.example,Madrid,G47,4771,Sociedad anónima,258,36302000.0,-1.5,1675000.0,140705.0
+473,empresa-0473.example,Barcelona,C,1107,Sociedad limitada unipersonal,261,126020000.0,13.11,-27494000.0,482835.0
+474,empresa-0474.example,Sevilla,C,1039,Sociedad limitada unipersonal,285,109088000.0,2.13,1270000.0,382765.0
+475,empresa-0475.example,Cádiz,M,7120,Sociedad limitada,285,27938000.0,20.32,558000.0,98028.0
+476,empresa-0476.example,Pontevedra,H,5222,Sociedad limitada,253,32639000.0,14.98,2478000.0,129008.0
+477,empresa-0477.example,Pontevedra,R,9121,Sociedad anónima,276,38658000.0,16.76,843000.0,140065.0
+478,empresa-0478.example,Sevilla,P,8569,Sociedad limitada,281,17198000.0,22.2,1210000.0,61203.0
+480,empresa-0480.example,Salamanca,C,1052,Sociedad anónima unipersonal,264,91055000.0,-16.42,-1820000.0,344905.0
+481,empresa-0481.example,Barcelona,H,5226,Sociedad anónima unipersonal,251,40283000.0,0.5,-3058000.0,160490.0
+482,empresa-0482.example,Gipuzkoa,C,2110,Sociedad limitada unipersonal,259,133577000.0,10.05,3946000.0,515741.0
+484,empresa-0484.example,Madrid,G45,4781,Sociedad anónima,273,103196000.0,-7.4,208000.0,378007.0
+485,empresa-0485.example,"Balears, Illes",H,4912,Sociedad anónima unipersonal,295,54782000.0,-16.31,1126000.0,185702.0
+486,empresa-0486.example,Valencia/València,D,3500,Sociedad anónima unipersonal,256,1222393000.0,57.17,15530000.0,4774973.0
+487,empresa-0487.example,Alicante/Alacant,C,1091,Sociedad anónima,286,125964000.0,11.87,14308000.0,440434.0
+488,empresa-0488.example,Madrid,R,9200,Sociedad limitada unipersonal,276,28725000.0,8.63,2026000.0,104076.0
+489,empresa-0489.example,Salamanca,J,6110,Sociedad anónima,254,44775000.0,20.65,4664000.0,176280.0
+490,empresa-0490.example,Barcelona,H,4912,Sociedad limitada,280,36496000.0,5.37,3762000.0,130343.0
+491,empresa-0491.example,Madrid,N,8121,Sociedad anónima,267,21904000.0,-0.17,1259000.0,82037.0
+492,empresa-0492.example,Madrid,I,5510,Sociedad limitada,273,25749000.0,13.13,4620000.0,94319.0
+493,empresa-0493.example,Murcia,P,8531,Sociedad limitada unipersonal,263,9505000.0,14.67,47000.0,36141.0
+494,empresa-0494.example,Madrid,P,8559,Sociedad limitada,256,12579000.0,0.26,1306000.0,49137.0
+495,empresa-0495.example,Pontevedra,C,1043,Sociedad limitada unipersonal,271,124307000.0,6.7,12036000.0,458697.0
+498,empresa-0498.example,Castellón/Castelló,G47,4711,Sociedad anónima,289,43912000.0,37.91,3000.0,151945.0
+499,empresa-0499.example,Barcelona,G47,4763,Sociedad anónima,261,37267000.0,7.54,3882000.0,142785.0
+500,empresa-0500.example,Barcelona,P,8532,Sociedad anónima,266,8383000.0,59.48,584000.0,31515.0
+501,empresa-0501.example,Sevilla,C,2363,Sociedad anónima unipersonal,272,150352000.0,3.63,43550000.0,552765.0
+502,empresa-0502.example,Barcelona,L,6800,Sociedad anónima,253,31755000.0,-12.44,635000.0,125514.0
+503,empresa-0503.example,Tarragona,I,5510,Sociedad anónima unipersonal,294,15789000.0,6.7,-5349000.0,53704.0
+504,empresa-0504.example,Burgos,P,8542,Sociedad limitada unipersonal,271,14572000.0,-6.89,280000.0,53771.0
+505,empresa-0505.example,Asturias,P,8559,Sociedad anónima,292,12874000.0,11.45,564000.0,44089.0
+506,empresa-0506.example,Bizkaia,C,1091,Sociedad limitada unipersonal,264,104471000.0,8.76,1179000.0,395723.0
+507,empresa-0507.example,"Coruña, A",P,8531,Sociedad limitada unipersonal,283,8953000.0,1.24,1606000.0,31636.0
+508,empresa-0508.example,Barcelona,C,3316,Sociedad limitada,256,112774000.0,7.04,-12810000.0,440523.0
+509,empresa-0509.example,Granada,M,7491,Sociedad limitada unipersonal,251,21016000.0,3.28,-279000.0,83729.0
+510,empresa-0510.example,"Palmas, Las",C,2932,Sociedad limitada unipersonal,261,113717000.0,-3.78,-17715000.0,435697.0
+511,empresa-0511.example,Girona,C,2420,Sociedad anónima,275,118209000.0,15.36,13427000.0,429851.0
+512,empresa-0512.example,Madrid,Q,8622,Sociedad limitada,273,16521000.0,48.48,674000.0,60516.0
+513,empresa-0513.example,Ceuta,Q,8610,Sociedad limitada unipersonal,297,19312000.0,-4.04,588000.0,65024.0
+514,empresa-0514.example,Barcelona,H,5221,Sociedad limitada unipersonal,266,48979000.0,1.5,5631000.0,184132.0
+515,empresa-0515.example,Madrid,C,2110,Sociedad anónima,262,133875000.0,27.52,-45351000.0,510973.0
+516,empresa-0516.example,Zaragoza,C,1072,Sociedad limitada,286,88555000.0,-0.85,-2555000.0,309633.0
+517,empresa-0517.example,Madrid,G46,4623,Sociedad anónima unipersonal,251,160281000.0,28.7,15519000.0,638570.0
+518,empresa-0518.example,Madrid,G46,4634,Sociedad limitada unipersonal,293,147022000.0,-53.45,7113000.0,501782.0
+519,empresa-0519.example,Madrid,C,1052,Sociedad limitada,266,138671000.0,7.19,26732000.0,521320.0
+520,empresa-0520.example,Barcelona,G46,4687,Sociedad limitada unipersonal,265,221069000.0,-5.8,48230000.0,834223.0
+521,empresa-0521.example,Madrid,C,2513,Sociedad limitada unipersonal,272,172097000.0,4.38,-7813000.0,632710.0
+522,empresa-0522.example,Toledo,C,1107,Sociedad anónima,261,141461000.0,13.28,3085000.0,541996.0
+523,empresa-0523.example,Valencia/València,Q,8699,Sociedad anónima unipersonal,298,18927000.0,-21.22,455000.0,63513.0
+524,empresa-0524.example,Madrid,N,8121,Sociedad anónima unipersonal,257,23848000.0,8.27,639000.0,92794.0
+525,empresa-0525.example,Ciudad Real,N,8220,Sociedad limitada,300,17064000.0,-36.47,2789000.0,56880.0
+526,empresa-0526.example,Madrid,N,8299,Sociedad anónima,274,19397000.0,-38.76,1346000.0,70792.0
+527,empresa-0527.example,Valencia/València,G46,4682,Sociedad limitada,254,124154000.0,2.65,7100000.0,488795.0
+528,empresa-0528.example,Zaragoza,M,7112,Sociedad anónima,264,26097000.0,51.28,2719000.0,98852.0
+529,empresa-0529.example,Bizkaia,Q,8610,Sociedad anónima,281,14199000.0,22.57,1739000.0,50530.0
+530,empresa-0530.example,Valencia/València,Q,8731,Sociedad anónima unipersonal,296,20579000.0,0.65,3944000.0,69524.0
+532,empresa-0532.example,Sevilla,Q,8731,Agrupación de interés económico,264,19860000.0,18.03,433000.0,75227.0
+533,empresa-0533.example,Barcelona,N,8121,Sociedad anónima unipersonal,285,25147000.0,37.77,1217000.0,88235.0
+534,empresa-0534.example,Zamora,C,1011,Sociedad anónima unipersonal,267,123514000.0,13.99,12732000.0,462599.0
+535,empresa-0535.example,Murcia,J,6110,Sociedad limitada unipersonal,295,67318000.0,-15.51,760000.0,228197.0
+536,empresa-0536.example,Barcelona,G46,4687,Sociedad anónima unipersonal,253,128384000.0,7.86,2566000.0,507447.0
+537,empresa-0537.example,Madrid,C,2363,Sociedad limitada unipersonal,288,135618000.0,3.59,5535000.0,470896.0
+538,empresa-0538.example,Barcelona,I,5510,Sociedad limitada,277,16022000.0,0.88,1663000.0,57841.0
+539,empresa-0539.example,Madrid,M,7210,Sociedad limitada unipersonal,273,26587000.0,17.85,5517000.0,97388.0
+540,empresa-0540.example,Madrid,C,2041,Sociedad limitada,260,79134000.0,18.87,1618000.0,304362.0
+541,empresa-0541.example,Madrid,G46,4661,Sociedad anónima unipersonal,251,214942000.0,-0.07,36652000.0,856343.0
+543,empresa-0543.example,Murcia,C,2120,Sociedad anónima,297,188906000.0,16.24,-63993000.0,636047.0
+544,empresa-0544.example,Barcelona,N,7911,Sociedad anónima unipersonal,278,13377000.0,1.75,941000.0,48119.0
+545,empresa-0545.example,Murcia,C,2513,Sociedad limitada unipersonal,297,95854000.0,-19.99,-5419000.0,322741.0
+546,empresa-0546.example,Madrid,M,7112,Sociedad limitada,269,42187000.0,1.11,2641000.0,156829.0
+547,empresa-0547.example,Barcelona,P,8569,Sociedad limitada unipersonal,282,13235000.0,21.27,1005000.0,46933.0
+548,empresa-0548.example,Castellón/Castelló,Q,8610,Sociedad limitada,251,17365000.0,6.47,-2319000.0,69183.0
+549,empresa-0549.example,Madrid,C,1039,Sociedad anónima,295,94573000.0,24.3,26469000.0,320586.0
+551,empresa-0551.example,Sevilla,G46,4631,Sociedad anónima,266,110086000.0,0.94,19752000.0,413857.0
+552,empresa-0552.example,Barcelona,G46,4634,Sociedad anónima,259,147415000.0,14.45,-28255000.0,569170.0
+553,empresa-0553.example,Jaén,G46,4685,Sociedad limitada unipersonal,267,114801000.0,2.29,3182000.0,429966.0
+554,empresa-0554.example,Santa Cruz de Tenerife,N,8122,Sociedad anónima unipersonal,270,27642000.0,19.08,-7736000.0,102378.0
+555,empresa-0555.example,Madrid,I,5611,Sociedad limitada unipersonal,299,22058000.0,-1.91,987000.0,73773.0
+556,empresa-0556.example,Santa Cruz de Tenerife,C,2222,Sociedad anónima unipersonal,282,168424000.0,9.55,1468000.0,597248.0
+558,empresa-0558.example,Barcelona,E,3821,Sociedad limitada,266,38842000.0,-14.19,6348000.0,146023.0
+559,empresa-0559.example,Madrid,N,8210,Sociedad anónima,273,12574000.0,-7.18,371000.0,46059.0
+560,empresa-0560.example,Madrid,C,1107,Sociedad limitada unipersonal,292,129339000.0,0.71,22055000.0,442942.0
+561,empresa-0561.example,Tarragona,C,2410,Sociedad limitada,266,152385000.0,0.99,3115000.0,572876.0
+562,empresa-0562.example,Córdoba,M,7210,Sociedad anónima,282,36638000.0,118.83,1152000.0,129922.0
+563,empresa-0563.example,Barcelona,C,1054,Sociedad anónima unipersonal,261,88761000.0,3.8,3743000.0,340080.0
+564,empresa-0564.example,Murcia,N,7732,Sociedad anónima unipersonal,251,14866000.0,9.57,37000.0,59227.0
+565,empresa-0565.example,Girona,C,2030,Sociedad anónima unipersonal,272,99393000.0,1.29,12135000.0,365415.0
+566,empresa-0566.example,Madrid,M,7311,Sociedad limitada unipersonal,258,28721000.0,2.43,-5351000.0,111322.0
+567,empresa-0567.example,Zaragoza,G46,4632,Sociedad limitada,288,182506000.0,5.29,20731000.0,633701.0
+568,empresa-0568.example,Madrid,C,2120,Sociedad anónima,281,120607000.0,-1.89,6672000.0,429206.0
+569,empresa-0569.example,Madrid,N,8123,Sociedad limitada unipersonal,287,23371000.0,2.75,-2655000.0,81432.0
+570,empresa-0570.example,Valencia/València,C,2020,Sociedad limitada unipersonal,279,130142000.0,9.3,5648000.0,466459.0
+571,empresa-0571.example,Madrid,N,7739,Sociedad anónima unipersonal,252,12774000.0,27.86,647000.0,50690.0
+572,empresa-0572.example,Valencia/València,Q,8731,Sociedad anónima,294,18629000.0,8.61,1314000.0,63364.0
+573,empresa-0573.example,Madrid,C,2041,Sociedad anónima,266,83520000.0,-11.51,-7658000.0,313985.0
+574,empresa-0574.example,Madrid,I,5621,Sociedad limitada,290,19681000.0,36.38,1175000.0,67866.0
+575,empresa-0575.example,Bizkaia,N,8122,Sociedad limitada unipersonal,291,21968000.0,5.23,492000.0,75491.0
+576,empresa-0576.example,Barcelona,G46,4631,Sociedad anónima unipersonal,274,115911000.0,13.1,-1308000.0,423033.0
+577,empresa-0577.example,Madrid,M,7120,Sociedad anónima,292,22819000.0,27.42,-7730000.0,78147.0
+578,empresa-0578.example,Asturias,C,1092,Sociedad limitada,267,116947000.0,-13.22,-12007000.0,438004.0
+579,empresa-0579.example,Barcelona,G46,4661,Sociedad limitada unipersonal,266,134877000.0,6.0,8444000.0,507056.0
+580,empresa-0580.example,Madrid,G46,4633,Sociedad limitada unipersonal,259,186694000.0,11.15,5175000.0,720826.0
+581,empresa-0581.example,Madrid,M,7112,Sociedad anónima unipersonal,290,27205000.0,13.8,-2481000.0,93810.0
+582,empresa-0582.example,Almería,M,7311,Sociedad limitada,267,46950000.0,-37.36,3312000.0,175843.0
+583,empresa-0583.example,Barcelona,N,8299,Sociedad limitada unipersonal,286,22951000.0,17.71,1509000.0,80248.0
+584,empresa-0584.example,Madrid,Q,8799,Sociedad limitada,268,10949000.0,-1.3,134000.0,40854.0
+585,empresa-0585.example,Girona,Q,8691,Sociedad limitada unipersonal,267,13717000.0,3.97,17000.0,51375.0
+586,empresa-0586.example,Madrid,C,1011,Sociedad anónima unipersonal,258,107536000.0,-11.64,2981000.0,416806.0
+587,empresa-0587.example,Barcelona,M,7112,Sociedad anónima profesional,277,30101000.0,11.28,62000.0,108668.0
+588,empresa-0588.example,Sevilla,G46,4633,Sociedad limitada unipersonal,272,111701000.0,-4.1,-11468000.0,410665.0
+589,empresa-0589.example,Barcelona,G46,4617,Sociedad anónima unipersonal,258,99993000.0,9.92,5912000.0,387570.0
+590,empresa-0590.example,"Coruña, A",P,8559,Sociedad anónima,283,10408000.0,-21.66,121000.0,36777.0
+591,empresa-0591.example,León,J,6190,Sociedad limitada,251,42922000.0,-17.52,877000.0,171004.0
+592,empresa-0592.example,Madrid,H,4941,Sociedad anónima unipersonal,272,49603000.0,-3.67,1082000.0,182364.0
+593,empresa-0593.example,Zaragoza,C,2041,Sociedad limitada unipersonal,261,113685000.0,1.2,217000.0,435575.0
+594,empresa-0594.example,Barcelona,N,8001,Sociedad limitada unipersonal,255,12721000.0,7.52,536000.0,49886.0
+595,empresa-0595.example,Barcelona,Q,8731,Sociedad anónima,279,21326000.0,18.64,-3973000.0,76437.0
+596,empresa-0596.example,Barcelona,M,7112,Sociedad anónima unipersonal,250,23847000.0,35.86,-958000.0,95388.0
+597,empresa-0597.example,Navarra,N,8001,Sociedad limitada unipersonal,289,25172000.0,57.16,2000.0,87100.0
+598,empresa-0598.example,"Coruña, A",C,1071,Sociedad limitada,264,95950000.0,-3.87,5425000.0,363447.0
+599,empresa-0599.example,Valencia/València,G46,4617,Sociedad limitada unipersonal,296,133369000.0,3.3,269000.0,450571.0
+600,empresa-0600.example,Badajoz,I,5510,Sociedad limitada,256,16893000.0,21.76,1741000.0,65988.0
+601,empresa-0601.example,Madrid,N,7911,Sociedad limitada unipersonal,295,24407000.0,40.95,969000.0,82736.0
+602,empresa-0602.example,Murcia,C,2059,Sociedad limitada unipersonal,286,126959000.0,33.82,-5102000.0,443913.0
+603,empresa-0603.example,Madrid,C,2020,Sociedad limitada,252,72929000.0,110.43,8284000.0,289401.0
+604,empresa-0604.example,Girona,R,9200,Sociedad limitada unipersonal,266,52861000.0,-21.42,5486000.0,198726.0
+605,empresa-0605.example,"Palmas, Las",C,1054,Sociedad limitada unipersonal,293,100770000.0,13.44,15698000.0,343925.0
+606,empresa-0606.example,Madrid,N,8210,Sociedad limitada unipersonal,262,11811000.0,1.33,138000.0,45080.0
+607,empresa-0607.example,Toledo,H,4941,Sociedad limitada,255,47877000.0,11.35,3147000.0,187753.0
+608,empresa-0608.example,Barcelona,Q,8610,Sociedad limitada unipersonal,285,25162000.0,6.46,3361000.0,88288.0
+609,empresa-0609.example,Madrid,C,2120,Sociedad anónima,254,159390000.0,122.15,11243000.0,627520.0
+610,empresa-0610.example,Madrid,N,7810,Sociedad limitada,278,16035000.0,4.69,1821000.0,57680.0
+611,empresa-0611.example,Toledo,R,9200,Sociedad limitada,265,37237000.0,-4.76,1690000.0,140517.0
+612,empresa-0612.example,Barcelona,N,7732,Sociedad anónima unipersonal,267,17617000.0,4.31,1615000.0,65981.0
+613,empresa-0613.example,"Palmas, Las",G46,4664,Sociedad anónima,264,97825000.0,-3.78,11943000.0,370549.0
+614,empresa-0614.example,Madrid,R,9200,Sociedad anónima unipersonal,261,41196000.0,19.53,3224000.0,157839.0
+615,empresa-0615.example,Sevilla,P,8559,Sociedad limitada unipersonal,293,13636000.0,3.67,305000.0,46539.0
+616,empresa-0616.example,Madrid,N,7711,Sociedad limitada unipersonal,259,15436000.0,117.87,2976000.0,59598.0
+617,empresa-0617.example,Lleida,G45,4781,Sociedad anónima,269,96661000.0,-11.23,4195000.0,359335.0
+618,empresa-0618.example,"Palmas, Las",N,8122,Sociedad limitada,251,14993000.0,29.81,308000.0,59733.0
+619,empresa-0619.example,Bizkaia,Q,8731,Sociedad anónima unipersonal,264,21566000.0,4.07,3677000.0,81689.0
+620,empresa-0620.example,Asturias,M,7210,Sociedad anónima,275,23962000.0,-50.97,1417000.0,87135.0
+621,empresa-0621.example,Murcia,G47,4730,Sociedad anónima unipersonal,277,41920000.0,5.62,6235000.0,151336.0
+622,empresa-0622.example,"Palmas, Las",S,9522,Sociedad anónima,292,16172000.0,-5.97,436000.0,55384.0
+623,empresa-0623.example,Pontevedra,C,2020,Sociedad anónima unipersonal,298,129400000.0,2.71,1460000.0,434228.0
+625,empresa-0625.example,Málaga,R,9200,Sociedad limitada,264,49243000.0,27.98,3760000.0,186527.0
+626,empresa-0626.example,Madrid,M,6920,Sociedad anónima,268,41404000.0,1.92,994000.0,154493.0
+627,empresa-0627.example,Bizkaia,C,2120,Sociedad anónima,292,144181000.0,11.48,6455000.0,493771.0
+629,empresa-0629.example,Valencia/València,S,9699,Sociedad cooperativa andaluza,287,13887000.0,26.71,567000.0,48387.0
+631,empresa-0631.example,Bizkaia,G46,4645,Sociedad limitada,273,90948000.0,35.81,1818000.0,333143.0
+632,empresa-0632.example,Madrid,E,3600,Sociedad limitada,286,56476000.0,9.96,10522000.0,197469.0
+633,empresa-0633.example,Sevilla,G45,4781,Sociedad anónima,287,127120000.0,2.64,-9686000.0,442927.0
+634,empresa-0634.example,Madrid,C,1722,Sociedad anónima,292,169634000.0,7.34,2253000.0,580938.0
+635,empresa-0635.example,Valladolid,C,2521,Sociedad anónima unipersonal,275,127271000.0,-33.01,3429000.0,462804.0
+636,empresa-0636.example,Valencia/València,G46,4639,Sociedad limitada,276,141681000.0,-0.36,6855000.0,513337.0
+637,empresa-0637.example,Madrid,N,8123,Sociedad anónima unipersonal,285,18373000.0,15.29,1914000.0,64467.0
+639,empresa-0639.example,Barcelona,C,2599,Sociedad anónima,268,145907000.0,23.29,12258000.0,544429.0
+640,empresa-0640.example,Castellón/Castelló,P,8531,Sociedad limitada unipersonal,262,10553000.0,1.99,535000.0,40279.0
+643,empresa-0643.example,Barcelona,M,7499,Sociedad limitada unipersonal,260,40609000.0,-47.81,812000.0,156188.0
+644,empresa-0644.example,Badajoz,C,2599,Sociedad anónima unipersonal,270,153803000.0,29.05,4437000.0,569641.0
+645,empresa-0645.example,Barcelona,C,2521,Sociedad anónima unipersonal,266,138332000.0,-1.33,15905000.0,520045.0
+647,empresa-0647.example,Valencia/València,G46,4685,Sociedad anónima,300,123205000.0,-1.18,17376000.0,410683.0
+648,empresa-0648.example,Gipuzkoa,M,7311,Sociedad anónima unipersonal,256,45629000.0,-0.41,3484000.0,178238.0
+649,empresa-0649.example,Navarra,H,4939,Sociedad limitada unipersonal,280,44502000.0,45.96,3483000.0,158936.0
+650,empresa-0650.example,Barcelona,S,9522,Sociedad anónima unipersonal,259,10538000.0,17.01,444000.0,40687.0
+651,empresa-0651.example,Pontevedra,C,2313,Sociedad limitada unipersonal,281,120107000.0,11.86,22377000.0,427427.0
+652,empresa-0652.example,Valencia/València,S,9699,Sociedad anónima unipersonal,258,10539000.0,23.69,871000.0,40849.0
+653,empresa-0653.example,Madrid,N,8299,Sociedad anónima,266,12374000.0,118.95,53000.0,46519.0
+654,empresa-0654.example,Lleida,S,9699,Sociedad anónima unipersonal,299,11266000.0,4.28,425000.0,37679.0
+655,empresa-0655.example,Toledo,C,2513,Sociedad limitada unipersonal,281,95050000.0,-12.22,1208000.0,338256.0
+656,empresa-0656.example,Barcelona,G46,4617,Sociedad limitada,264,220836000.0,1.19,13056000.0,836500.0
+657,empresa-0657.example,Valencia/València,C,1107,Sociedad anónima,263,101082000.0,0.52,4865000.0,384342.0
+658,empresa-0658.example,Valencia/València,S,9699,Sociedad limitada unipersonal,273,10189000.0,18.67,2951000.0,37322.0
+659,empresa-0659.example,Valencia/València,G46,4639,Sociedad limitada,269,183300000.0,34.86,21075000.0,681413.0
+662,empresa-0662.example,Madrid,Q,8610,Sociedad limitada,259,17623000.0,36.85,1103000.0,68042.0
+664,empresa-0664.example,Bizkaia,C,2311,Sociedad anónima,291,149771000.0,0.87,2105000.0,514677.0
+665,empresa-0665.example,Zaragoza,G46,4633,Sociedad limitada unipersonal,272,126269000.0,5.55,5325000.0,464224.0
+666,empresa-0666.example,Alicante/Alacant,M,7311,Sociedad limitada unipersonal,264,35435000.0,-1.56,1079000.0,134223.0
+667,empresa-0667.example,Barcelona,I,5510,Sociedad anónima unipersonal,278,20092000.0,30.29,1572000.0,72273.0
+668,empresa-0668.example,Valencia/València,C,2444,Sociedad limitada unipersonal,252,103540000.0,-4.83,2116000.0,410873.0
+670,empresa-0670.example,Bizkaia,H,4941,Sociedad limitada,283,35367000.0,-4.94,493000.0,124972.0
+671,empresa-0671.example,Melilla,C,1043,Sociedad anónima unipersonal,285,94596000.0,4.58,-4828000.0,331916.0
+672,empresa-0672.example,"Palmas, Las",M,6920,Sociedad anónima unipersonal,250,24088000.0,11.53,956000.0,96352.0
+673,empresa-0673.example,Navarra,Q,8699,Sociedad limitada,264,20161000.0,15.56,177000.0,76367.0
+674,empresa-0674.example,Madrid,C,1091,Sociedad limitada unipersonal,254,139726000.0,31.79,6304000.0,550102.0
+675,empresa-0675.example,Gipuzkoa,P,8531,Sociedad anónima unipersonal,292,10606000.0,-2.63,181000.0,36322.0
+676,empresa-0676.example,Alicante/Alacant,G47,4754,Sociedad limitada,271,39927000.0,16.41,530000.0,147332.0
+677,empresa-0677.example,Córdoba,G45,4781,Sociedad limitada unipersonal,298,60869000.0,-3.33,2484000.0,204258.0
+678,empresa-0678.example,"Coruña, A",J,6190,Sociedad anónima,274,69105000.0,-15.33,3183000.0,252208.0
+679,empresa-0679.example,"Balears, Illes",C,1052,Sociedad limitada unipersonal,284,103433000.0,3.38,7176000.0,364201.0
+681,empresa-0681.example,Barcelona,P,8531,Sociedad anónima,260,8120000.0,1.44,177000.0,31231.0
+682,empresa-0682.example,Madrid,H,4941,Sociedad anónima,300,41794000.0,-13.35,2496000.0,139313.0
+683,empresa-0683.example,Navarra,R,9200,Sociedad limitada unipersonal,272,46368000.0,16.02,407000.0,170471.0
+684,empresa-0684.example,Madrid,G46,4631,Sociedad limitada unipersonal,255,120021000.0,10.62,2853000.0,470671.0
+685,empresa-0685.example,Madrid,E,3821,Sociedad limitada,264,67881000.0,12.26,10097000.0,257125.0
+686,empresa-0686.example,"Palmas, Las",J,6190,Sociedad anónima unipersonal,252,54694000.0,-23.26,726000.0,217040.0
+687,empresa-0687.example,Santa Cruz de Tenerife,P,8531,Sociedad anónima,268,11851000.0,-13.89,1746000.0,44220.0
+688,empresa-0688.example,Huesca,P,8559,Sociedad limitada,260,14848000.0,26.63,684000.0,57108.0
+689,empresa-0689.example,Madrid,E,3821,Sociedad limitada unipersonal,258,32782000.0,61.02,2052000.0,127062.0
+690,empresa-0690.example,Valencia/València,C,1011,Sociedad anónima unipersonal,278,119223000.0,-2.65,33368000.0,428860.0
+692,empresa-0692.example,Madrid,G47,4730,Sociedad anónima,298,64235000.0,23.51,2963000.0,215554.0
+693,empresa-0693.example,Navarra,C,2059,Sociedad anónima unipersonal,266,97630000.0,17.9,4946000.0,367030.0
+694,empresa-0694.example,Granada,C,1039,Sociedad limitada unipersonal,258,76464000.0,20.81,1837000.0,296372.0
+695,empresa-0695.example,Murcia,N,7911,Sociedad limitada unipersonal,258,20087000.0,-2.01,2461000.0,77857.0
+696,empresa-0696.example,Salamanca,G46,4634,Sociedad anónima unipersonal,263,157663000.0,14.04,-23231000.0,599479.0
+697,empresa-0697.example,Murcia,Q,8610,Sociedad limitada unipersonal,297,17899000.0,22.85,861000.0,60266.0
+698,empresa-0698.example,Madrid,J,6190,Sociedad limitada unipersonal,276,47772000.0,-0.66,2200000.0,173087.0
+699,empresa-0699.example,Madrid,C,1107,Sociedad limitada,251,108790000.0,11.96,4588000.0,433426.0
+700,empresa-0700.example,Madrid,N,8122,Sociedad limitada unipersonal,270,17821000.0,48.82,120000.0,66004.0
+701,empresa-0701.example,"Coruña, A",C,2513,Sociedad anónima,300,107693000.0,-4.65,1500000.0,358977.0
+702,empresa-0702.example,Alicante/Alacant,H,4941,Sociedad anónima,272,52038000.0,3.53,4072000.0,191316.0
+703,empresa-0703.example,Valencia/València,H,5221,Sociedad limitada,255,27375000.0,-0.0,4072000.0,107353.0
+704,empresa-0704.example,Madrid,C,2540,Sociedad limitada,256,77560000.0,21.78,3472000.0,302969.0
+705,empresa-0705.example,Bizkaia,Q,8610,Sociedad anónima unipersonal,272,11715000.0,4.66,1998000.0,43070.0
+706,empresa-0706.example,Barcelona,G46,4649,Sociedad anónima,266,126624000.0,-7.65,11610000.0,476030.0
+707,empresa-0707.example,Gipuzkoa,M,7210,Sociedad anónima,274,36483000.0,30.08,5963000.0,133150.0
+708,empresa-0708.example,Madrid,G45,4781,Sociedad limitada unipersonal,282,76839000.0,119.61,5833000.0,272479.0
+709,empresa-0709.example,Madrid,L,6800,Sociedad anónima,287,45962000.0,26.27,7837000.0,160146.0
+710,empresa-0710.example,"Coruña, A",Q,8899,Sociedad limitada unipersonal,282,22537000.0,-0.67,-1122000.0,79918.0
+711,empresa-0711.example,"Balears, Illes",C,1721,Sociedad anónima,296,198991000.0,-21.58,7805000.0,672267.0
+712,empresa-0712.example,Zaragoza,H,4912,Sociedad limitada unipersonal,262,51591000.0,21.88,8432000.0,196912.0
+713,empresa-0713.example,Alicante/Alacant,J,6110,Sociedad limitada unipersonal,269,42611000.0,11.19,-363000.0,158405.0
+714,empresa-0714.example,Valencia/València,C,2120,Sociedad limitada,258,162702000.0,14.17,12424000.0,630628.0
+715,empresa-0715.example,Almería,M,6910,Sociedad limitada,285,36621000.0,-23.2,-2026000.0,128495.0
+716,empresa-0716.example,Madrid,S,9522,Sociedad limitada,262,8354000.0,5.57,2420000.0,31885.0
+717,empresa-0717.example,Navarra,P,8559,Sociedad limitada,251,10371000.0,6.03,792000.0,41319.0
+718,empresa-0718.example,Madrid,I,5510,Sociedad limitada,291,17098000.0,-21.24,827000.0,58756.0
+719,empresa-0719.example,Madrid,C,1072,Sociedad anónima,251,177625000.0,-0.33,2359000.0,707669.0
+720,empresa-0720.example,Barcelona,C,2630,Sociedad limitada unipersonal,262,76114000.0,29.59,1565000.0,290511.0
+721,empresa-0721.example,Sevilla,Q,8610,Sociedad limitada,267,13972000.0,-15.4,1000.0,52330.0
+722,empresa-0722.example,Madrid,N,8121,Sociedad anónima,274,15092000.0,-9.82,695000.0,55080.0
+723,empresa-0723.example,Valencia/València,N,8220,Sociedad limitada unipersonal,269,24786000.0,10.18,217000.0,92141.0
+724,empresa-0724.example,Zaragoza,I,5510,Sociedad limitada unipersonal,250,14011000.0,24.28,627000.0,56044.0
+725,empresa-0725.example,Murcia,C,1083,Sociedad anónima unipersonal,269,92989000.0,-9.56,4036000.0,345684.0
+727,empresa-0727.example,Valencia/València,I,5510,Sociedad limitada unipersonal,271,26739000.0,-4.65,636000.0,98668.0
+728,empresa-0728.example,Madrid,C,2514,Sociedad limitada unipersonal,265,188181000.0,9.56,7381000.0,710117.0
+729,empresa-0729.example,Madrid,G47,4730,Sociedad cooperativa,281,45136000.0,4.5,1977000.0,160626.0
+730,empresa-0730.example,Madrid,M,6920,Sociedad limitada unipersonal,290,38615000.0,8.43,3223000.0,133155.0
+731,empresa-0731.example,Madrid,C,1039,Sociedad anónima,261,95818000.0,-12.2,-6681000.0,367119.0
+732,empresa-0732.example,Madrid,G46,4617,Sociedad limitada unipersonal,286,140666000.0,-9.54,602000.0,491839.0
+733,empresa-0733.example,Madrid,C,1072,Sociedad limitada unipersonal,269,96156000.0,-3.01,2929000.0,357457.0
+734,empresa-0734.example,Albacete,N,8299,Sociedad anónima,257,26466000.0,9.89,453000.0,102981.0
+735,empresa-0735.example,Barcelona,G47,4755,Sociedad limitada unipersonal,266,37707000.0,9.08,2229000.0,141756.0
+736,empresa-0736.example,Girona,M,7112,Sociedad limitada unipersonal,276,31818000.0,12.77,61000.0,115283.0
+737,empresa-0737.example,Bizkaia,G47,4763,Sociedad limitada unipersonal,300,37818000.0,-1.43,3925000.0,126060.0
+739,empresa-0739.example,Zaragoza,C,2444,Sociedad anónima unipersonal,258,111568000.0,9.07,979000.0,432434.0
+740,empresa-0740.example,Barcelona,H,5226,Sociedad limitada unipersonal,273,36308000.0,-13.67,-5934000.0,132996.0
+741,empresa-0741.example,"Palmas, Las",S,9699,Sociedad cooperativa andaluza,252,9910000.0,-11.95,775000.0,39325.0
+742,empresa-0742.example,"Coruña, A",N,7911,Sociedad limitada,274,19389000.0,3.21,246000.0,70763.0
+743,empresa-0743.example,Madrid,N,8291,Sociedad limitada unipersonal,259,15622000.0,-34.57,220000.0,60317.0
+744,empresa-0744.example,Barcelona,P,8559,Sociedad limitada,255,12243000.0,12.96,854000.0,48012.0
+745,empresa-0745.example,Madrid,C,1052,Sociedad anónima,286,91385000.0,-6.41,5457000.0,319528.0
+746,empresa-0746.example,Madrid,P,8510,Sociedad limitada,297,8956000.0,15.79,78000.0,30155.0
+747,empresa-0747.example,Pontevedra,P,8510,Sociedad limitada,258,13318000.0,-22.8,2271000.0,51620.0
+748,empresa-0748.example,Barcelona,M,7311,Sociedad limitada,292,33243000.0,9.1,467000.0,113846.0
+749,empresa-0749.example,Madrid,Q,8610,Sociedad limitada unipersonal,280,12319000.0,13.6,332000.0,43996.0
+750,empresa-0750.example,Sevilla,C,2932,Sociedad anónima,274,99830000.0,10.58,1836000.0,364343.0
+751,empresa-0751.example,Madrid,C,2059,Sociedad anónima,284,136277000.0,7.17,2331000.0,479849.0
+752,empresa-0752.example,Barcelona,Q,8610,Sociedad limitada unipersonal,261,24069000.0,-0.37,-1582000.0,92218.0
+753,empresa-0753.example,Santa Cruz de Tenerife,H,5221,Sociedad limitada unipersonal,264,49396000.0,18.48,1186000.0,187106.0
+754,empresa-0754.example,Barcelona,Q,8731,Sociedad anónima,285,19188000.0,8.88,23000.0,67326.0
+755,empresa-0755.example,"Balears, Illes",I,5510,Sociedad anónima unipersonal,292,25551000.0,22.33,1940000.0,87503.0
+756,empresa-0756.example,Barcelona,H,4939,Sociedad limitada unipersonal,260,53304000.0,43.99,1090000.0,205015.0
+757,empresa-0757.example,Navarra,P,8532,Sociedad anónima unipersonal,298,16305000.0,35.98,2665000.0,54715.0
+758,empresa-0758.example,Salamanca,H,5222,Sociedad anónima,289,32867000.0,1.47,6300000.0,113727.0
+759,empresa-0759.example,Sevilla,C,2222,Sociedad anónima,263,105796000.0,-46.57,6000.0,402266.0
+760,empresa-0760.example,Murcia,H,5221,Sociedad limitada unipersonal,285,29255000.0,6.55,-2221000.0,102649.0
+761,empresa-0761.example,Tarragona,C,2932,Sociedad limitada,267,147240000.0,53.95,16929000.0,551461.0
+762,empresa-0762.example,Valencia/València,Q,8621,Sociedad limitada unipersonal,270,13826000.0,17.78,3016000.0,51207.0
+763,empresa-0763.example,Madrid,Q,8610,Sociedad limitada unipersonal,277,12905000.0,28.53,1724000.0,46588.0
+764,empresa-0764.example,Madrid,C,1043,Sociedad limitada,254,171774000.0,0.7,26759000.0,676276.0
+765,empresa-0765.example,Valencia/València,G46,4617,Sociedad limitada unipersonal,267,103532000.0,5.05,10629000.0,387760.0
+766,empresa-0766.example,Madrid,P,8520,Sociedad cooperativa,251,8956000.0,2.83,561000.0,35681.0
+767,empresa-0767.example,Barcelona,C,2513,Sociedad limitada unipersonal,294,120770000.0,4.81,9451000.0,410782.0
+768,empresa-0768.example,Valencia/València,C,2932,Asociación no definida,250,97635000.0,8.83,11960000.0,390540.0
+769,empresa-0769.example,Asturias,C,1039,Sociedad limitada unipersonal,300,168153000.0,13.22,13159000.0,560510.0
+770,empresa-0770.example,Madrid,Q,8610,Sociedad anónima,292,21155000.0,14.09,4055000.0,72449.0
+771,empresa-0771.example,Valencia/València,I,5510,Sociedad limitada unipersonal,274,13694000.0,8.44,1070000.0,49978.0
+772,empresa-0772.example,Málaga,C,1721,Sociedad anónima unipersonal,272,138765000.0,-16.65,7082000.0,510165.0
+773,empresa-0773.example,Madrid,C,2514,Sociedad anónima,285,108164000.0,119.51,4738000.0,379523.0
+774,empresa-0774.example,Madrid,C,1054,Sociedad anónima unipersonal,271,95101000.0,25.68,811000.0,350926.0
+776,empresa-0776.example,Madrid,C,2222,Sociedad limitada unipersonal,266,122629000.0,119.31,26754000.0,461011.0
+777,empresa-0777.example,Málaga,M,7499,Sociedad limitada unipersonal,285,32898000.0,16.21,5377000.0,115432.0
+778,empresa-0778.example,Madrid,S,9522,Sociedad anónima,298,8750000.0,61.01,1677000.0,29362.0
+779,empresa-0779.example,Murcia,M,7112,Sociedad limitada unipersonal,259,29455000.0,2.19,707000.0,113726.0
+780,empresa-0780.example,Valencia/València,D,3500,Sociedad limitada unipersonal,298,819717000.0,0.87,127697000.0,2750728.0
+781,empresa-0781.example,Madrid,C,2630,Sociedad anónima,271,136369000.0,-20.48,2507000.0,503207.0
+782,empresa-0782.example,Madrid,G46,4633,Sociedad anónima unipersonal,252,120597000.0,13.05,4838000.0,478560.0
+786,empresa-0786.example,Ourense,P,8510,Sociedad limitada unipersonal,259,11665000.0,-21.45,561000.0,45039.0
+788,empresa-0788.example,Zaragoza,N,7739,Sociedad limitada unipersonal,277,19784000.0,0.63,380000.0,71422.0
+789,empresa-0789.example,Alicante/Alacant,G47,4754,Sociedad anónima,253,55449000.0,8.75,15519000.0,219166.0
+790,empresa-0790.example,Madrid,C,2222,Sociedad limitada unipersonal,292,71985000.0,9.47,812000.0,246524.0
+791,empresa-0791.example,Asturias,M,7311,Sociedad limitada unipersonal,292,28586000.0,-40.47,871000.0,97897.0
+792,empresa-0792.example,Madrid,H,4941,Sociedad anónima,270,42617000.0,15.84,9298000.0,157841.0
+793,empresa-0793.example,Madrid,G46,4685,Sociedad limitada unipersonal,254,125268000.0,5.05,3701000.0,493181.0
+794,empresa-0794.example,Barcelona,Q,8610,Sociedad limitada,266,18403000.0,-14.15,401000.0,69184.0
+795,empresa-0795.example,Ceuta,R,9200,Sociedad anónima unipersonal,250,51378000.0,-2.0,442000.0,205512.0
+796,empresa-0796.example,Málaga,N,8122,Sociedad limitada unipersonal,251,16998000.0,-21.95,682000.0,67721.0
+797,empresa-0797.example,Cuenca,Q,8610,Sociedad limitada,254,17541000.0,16.68,1237000.0,69059.0
+799,empresa-0799.example,Barcelona,E,3821,Sociedad limitada,286,65779000.0,-3.51,8031000.0,229997.0
+800,empresa-0800.example,Bizkaia,P,8531,Sociedad anónima,282,13691000.0,10.34,182000.0,48550.0
+801,empresa-0801.example,Navarra,N,8210,Sociedad limitada,268,26772000.0,-3.69,-356000.0,99896.0
+802,empresa-0802.example,Madrid,C,1052,Sociedad limitada unipersonal,286,157704000.0,-8.65,4659000.0,551413.0
+803,empresa-0803.example,Navarra,S,9499,Sociedad limitada unipersonal,257,8060000.0,-7.1,1374000.0,31362.0
+804,empresa-0804.example,Gipuzkoa,Q,8731,Sociedad limitada,292,19188000.0,6.03,1612000.0,65712.0
+805,empresa-0805.example,Barcelona,G47,4755,Sociedad anónima,288,64025000.0,10.32,-1434000.0,222309.0
+806,empresa-0806.example,Huelva,H,4939,Sociedad limitada,283,45294000.0,-0.94,6388000.0,160049.0
+807,empresa-0807.example,Málaga,H,4941,Sociedad limitada unipersonal,283,59127000.0,19.63,1011000.0,208929.0
+808,empresa-0808.example,Santa Cruz de Tenerife,I,5510,Sociedad anónima unipersonal,300,28900000.0,2.8,854000.0,96333.0
+809,empresa-0809.example,Tarragona,G45,4781,Sociedad limitada unipersonal,254,95576000.0,-7.81,5940000.0,376283.0
+810,empresa-0810.example,Zaragoza,C,2120,Sociedad anónima unipersonal,289,128206000.0,-3.96,2871000.0,443619.0
+811,empresa-0811.example,Cáceres,Q,8610,Sociedad anónima,279,18679000.0,-14.17,3876000.0,66950.0
+812,empresa-0812.example,Salamanca,M,7311,Sociedad limitada unipersonal,275,24486000.0,0.06,770000.0,89040.0
+813,empresa-0813.example,Ceuta,S,9522,Sociedad limitada unipersonal,273,10200000.0,21.62,2954000.0,37363.0
+814,empresa-0814.example,Bizkaia,N,8122,Sociedad limitada unipersonal,293,17677000.0,9.92,152000.0,60331.0
+815,empresa-0815.example,Alicante/Alacant,G46,4633,Sociedad limitada unipersonal,294,121874000.0,24.74,1419000.0,414537.0
+816,empresa-0816.example,Barcelona,P,8553,Sociedad limitada unipersonal,260,10740000.0,-13.69,1316000.0,41308.0
+818,empresa-0818.example,"Palmas, Las",S,9525,Sociedad anónima,293,14720000.0,3.6,2406000.0,50239.0
+819,empresa-0819.example,Barcelona,G47,4755,Sociedad limitada unipersonal,271,50152000.0,10.95,8552000.0,185063.0
+820,empresa-0820.example,Valencia/València,H,4939,Sociedad limitada unipersonal,263,39220000.0,3.56,3577000.0,149125.0
+821,empresa-0821.example,Barcelona,N,7911,Sociedad anónima,278,21743000.0,4.53,1101000.0,78212.0
+822,empresa-0822.example,Málaga,G46,4664,Sociedad anónima unipersonal,293,204973000.0,-6.2,13339000.0,699567.0
+823,empresa-0823.example,Barcelona,H,4912,Sociedad limitada,270,54906000.0,-4.95,2802000.0,203356.0
+824,empresa-0824.example,Murcia,G46,4685,Sociedad limitada,289,141950000.0,49.47,-6548000.0,491176.0
+825,empresa-0825.example,Asturias,C,1052,Sociedad anónima,260,110028000.0,-0.49,8610000.0,423185.0
+826,empresa-0826.example,Madrid,L,6800,Sociedad anónima,295,41958000.0,4.44,85000.0,142231.0
+827,empresa-0827.example,Castellón/Castelló,J,6110,Sociedad anónima unipersonal,286,44992000.0,-19.4,-55000.0,157315.0
+828,empresa-0828.example,Madrid,G46,4690,Sociedad anónima unipersonal,273,187563000.0,0.33,3749000.0,687044.0
+829,empresa-0829.example,Sevilla,G47,4730,Sociedad anónima unipersonal,284,68472000.0,3.68,954000.0,241099.0
+830,empresa-0830.example,Cádiz,C,2351,Sociedad limitada unipersonal,262,82669000.0,-2.75,-2442000.0,315531.0
+831,empresa-0831.example,Valencia/València,G46,4681,Sociedad anónima unipersonal,254,147428000.0,-10.48,2835000.0,580425.0
+832,empresa-0832.example,Lleida,N,8210,Sociedad limitada unipersonal,250,24654000.0,8.49,2531000.0,98616.0
+833,empresa-0833.example,Gipuzkoa,I,5510,Sociedad limitada,291,13645000.0,3.87,-2011000.0,46890.0
+834,empresa-0834.example,Barcelona,C,2444,Sociedad anónima,286,115281000.0,19.75,5161000.0,403080.0
+835,empresa-0835.example,Asturias,C,3011,Sociedad anónima,296,72325000.0,6.4,1938000.0,244341.0
+836,empresa-0836.example,Asturias,I,5510,Sociedad anónima,299,17170000.0,-0.46,218000.0,57425.0
+837,empresa-0837.example,Santa Cruz de Tenerife,I,5510,Sociedad limitada unipersonal,270,19092000.0,-10.86,167000.0,70711.0
+838,empresa-0838.example,Alicante/Alacant,H,5221,Sociedad limitada unipersonal,259,35189000.0,107.15,2187000.0,135865.0
+840,empresa-0840.example,Madrid,G46,4617,Sociedad limitada,260,122669000.0,0.93,7983000.0,471804.0
+841,empresa-0841.example,Madrid,G47,4730,Sociedad limitada,260,53806000.0,6.27,3502000.0,206946.0
+842,empresa-0842.example,Lugo,G46,4631,Sociedad limitada,300,139008000.0,27.69,3305000.0,463360.0
+843,empresa-0843.example,Badajoz,M,7120,Sociedad limitada,290,44834000.0,9.16,4622000.0,154600.0
+844,empresa-0844.example,Barcelona,C,2932,Sociedad anónima unipersonal,269,93319000.0,11.3,7126000.0,346911.0
+845,empresa-0845.example,Madrid,N,8230,Sociedad limitada unipersonal,260,18253000.0,0.01,2843000.0,70204.0
+846,empresa-0846.example,Tarragona,P,8559,Sociedad anónima,289,8801000.0,3.94,382000.0,30453.0
+847,empresa-0847.example,Madrid,G47,4771,Sociedad anónima,293,53139000.0,22.59,-107000.0,181362.0
+848,empresa-0848.example,Gipuzkoa,C,2630,Sociedad limitada,293,118027000.0,15.34,505000.0,402823.0
+849,empresa-0849.example,"Rioja, La",N,7911,Sociedad limitada,267,12732000.0,14.59,829000.0,47685.0
+850,empresa-0850.example,Araba/Álava,M,6920,Sociedad limitada unipersonal,264,48984000.0,-10.88,1068000.0,185545.0
+852,empresa-0852.example,Valladolid,C,2041,Sociedad limitada unipersonal,262,108687000.0,45.18,-8505000.0,414836.0
+854,empresa-0854.example,Bizkaia,G47,4730,Sociedad limitada unipersonal,265,35320000.0,3.35,2329000.0,133283.0
+855,empresa-0855.example,"Coruña, A",C,2222,Sociedad limitada unipersonal,293,90391000.0,-4.5,11073000.0,308502.0
+856,empresa-0856.example,Madrid,M,7112,Sociedad limitada unipersonal,261,24582000.0,0.95,1255000.0,94184.0
+857,empresa-0857.example,Sevilla,I,5510,Sociedad anónima unipersonal,267,23832000.0,-9.54,118000.0,89258.0
+858,empresa-0858.example,Málaga,P,8531,Sociedad anónima unipersonal,270,8303000.0,25.18,-253000.0,30752.0
+859,empresa-0859.example,Castellón/Castelló,G46,4649,Sociedad limitada,261,109491000.0,34.83,3235000.0,419506.0
+860,empresa-0860.example,"Coruña, A",H,5226,Sociedad anónima unipersonal,272,45587000.0,9.55,932000.0,167599.0
+861,empresa-0861.example,Madrid,G45,4781,Sociedad limitada,284,107001000.0,21.69,-36247000.0,376764.0
+863,empresa-0863.example,Barcelona,I,5510,Sociedad anónima,280,15718000.0,10.42,1522000.0,56136.0
+864,empresa-0864.example,Madrid,C,2842,Sociedad limitada unipersonal,286,118278000.0,11.03,6037000.0,413559.0
+865,empresa-0865.example,Murcia,R,9200,Sociedad limitada unipersonal,292,38022000.0,-8.93,1726000.0,130212.0
+866,empresa-0866.example,Barcelona,P,8542,Sociedad limitada,299,11783000.0,13.45,316000.0,39408.0
+867,empresa-0867.example,Navarra,P,8559,Sociedad limitada unipersonal,281,10650000.0,1.32,880000.0,37900.0
+868,empresa-0868.example,Barcelona,I,5510,Sociedad anónima unipersonal,251,24826000.0,8.84,346000.0,98908.0
+869,empresa-0869.example,Barcelona,G47,4755,Sociedad limitada unipersonal,270,49681000.0,-20.63,103000.0,184004.0
+870,empresa-0870.example,Madrid,N,7911,Sociedad limitada unipersonal,267,18201000.0,-4.08,437000.0,68169.0
+871,empresa-0871.example,Navarra,S,9532,Sociedad anónima,271,9807000.0,4.23,-214000.0,36188.0
+872,empresa-0872.example,Madrid,N,8210,Sociedad limitada,264,14583000.0,2.41,203000.0,55239.0
+873,empresa-0873.example,Madrid,C,3011,Sociedad limitada,265,85831000.0,27.89,5074000.0,323891.0
+874,empresa-0874.example,Barcelona,P,8559,Sociedad limitada,284,10824000.0,21.27,764000.0,38113.0
+875,empresa-0875.example,Madrid,H,5221,Sociedad anónima unipersonal,261,57731000.0,10.17,2529000.0,221192.0
+876,empresa-0876.example,Madrid,C,2592,Sociedad anónima,278,132796000.0,21.11,12175000.0,477683.0
+877,empresa-0877.example,Alicante/Alacant,G45,4781,Sociedad limitada unipersonal,267,76618000.0,65.86,7025000.0,286959.0
+878,empresa-0878.example,Murcia,Q,8699,Sociedad limitada unipersonal,286,14398000.0,9.09,588000.0,50343.0
+879,empresa-0879.example,Barcelona,I,5510,Sociedad limitada unipersonal,285,17496000.0,14.77,-3139000.0,61389.0
+880,empresa-0880.example,Madrid,N,7911,Sociedad anónima unipersonal,299,26791000.0,16.6,1890000.0,89602.0
+881,empresa-0881.example,Lleida,H,5224,Sociedad limitada unipersonal,300,62095000.0,-39.87,4369000.0,206983.0
+882,empresa-0882.example,Madrid,C,2514,Sociedad limitada unipersonal,294,109975000.0,1.15,6835000.0,374065.0
+883,empresa-0883.example,Sevilla,M,7210,Sociedad limitada unipersonal,294,28126000.0,0.98,71000.0,95667.0
+884,empresa-0884.example,Navarra,G46,4632,Sociedad limitada unipersonal,266,160373000.0,-1.19,-27347000.0,602906.0
+885,empresa-0885.example,Barcelona,C,3316,Sociedad limitada,260,87758000.0,4.07,2433000.0,337531.0
+886,empresa-0886.example,Barcelona,N,7911,Sociedad anónima unipersonal,252,15875000.0,-10.14,3294000.0,62996.0
+887,empresa-0887.example,Granada,M,7210,Sociedad limitada unipersonal,290,50826000.0,8.67,9798000.0,175262.0
+888,empresa-0888.example,Córdoba,E,3821,Sociedad anónima unipersonal,300,45021000.0,6.63,524000.0,150070.0
+889,empresa-0889.example,Madrid,C,1054,Sociedad limitada,256,109911000.0,-0.91,-7625000.0,429340.0
+890,empresa-0890.example,Madrid,P,8559,Sociedad limitada,250,10021000.0,9.86,919000.0,40084.0
+891,empresa-0891.example,Lleida,N,7911,Sociedad anónima unipersonal,295,25511000.0,29.98,1586000.0,86478.0
+892,empresa-0892.example,Madrid,C,2932,Sociedad limitada unipersonal,300,133414000.0,12.21,9411000.0,444713.0
+893,empresa-0893.example,"Coruña, A",N,8001,Sociedad anónima unipersonal,263,12042000.0,0.93,451000.0,45787.0
+894,empresa-0894.example,Segovia,G47,4771,Sociedad limitada,252,32766000.0,21.15,908000.0,130024.0
+895,empresa-0895.example,Murcia,N,7911,Sociedad limitada unipersonal,274,21499000.0,11.3,4690000.0,78464.0
+896,empresa-0896.example,Palencia,Q,8691,Sociedad limitada unipersonal,273,16680000.0,14.56,232000.0,61099.0
+897,empresa-0897.example,Zaragoza,C,2222,Sociedad anónima unipersonal,257,93457000.0,26.62,26156000.0,363646.0
+898,empresa-0898.example,Madrid,I,5510,Sociedad anónima,281,12900000.0,-2.6,-4370000.0,45907.0
+899,empresa-0899.example,Madrid,N,8220,Sociedad limitada unipersonal,275,19876000.0,6.37,4336000.0,72276.0
+900,empresa-0900.example,Murcia,R,9200,Sociedad limitada unipersonal,265,35742000.0,6.28,850000.0,134875.0
+901,empresa-0901.example,Madrid,M,7311,Sociedad limitada,298,40616000.0,3.35,-1172000.0,136295.0
+902,empresa-0902.example,Valencia/València,M,7499,Sociedad limitada unipersonal,290,35645000.0,9.03,3660000.0,122914.0
+903,empresa-0903.example,Girona,R,9200,Sociedad anónima,294,35080000.0,6.39,1407000.0,119320.0
+904,empresa-0904.example,"Coruña, A",C,1082,Sociedad limitada,274,80469000.0,12.62,4602000.0,293682.0
+905,empresa-0905.example,Barcelona,M,7210,Sociedad limitada,269,25990000.0,2.3,1128000.0,96617.0
+906,empresa-0906.example,Valencia/València,N,8122,Sociedad anónima,266,19730000.0,-7.94,1226000.0,74173.0
+907,empresa-0907.example,"Balears, Illes",G47,4752,Sociedad limitada unipersonal,254,53049000.0,8.57,356000.0,208854.0
+908,empresa-0908.example,Toledo,L,6800,Sociedad limitada,295,26856000.0,9.58,1202000.0,91037.0
+909,empresa-0909.example,Ciudad Real,H,4941,Sociedad limitada,281,63607000.0,-20.92,5309000.0,226359.0
+910,empresa-0910.example,Zaragoza,C,2592,Sociedad limitada,274,121764000.0,-13.51,6064000.0,444394.0
+911,empresa-0911.example,Barcelona,G47,4730,Sociedad anónima,286,45135000.0,13.36,8651000.0,157815.0
+912,empresa-0912.example,Barcelona,C,2120,Sociedad limitada unipersonal,260,101523000.0,-0.17,5143000.0,390473.0
+913,empresa-0913.example,Navarra,N,7911,Sociedad limitada,296,14955000.0,-1.59,183000.0,50524.0
+914,empresa-0914.example,Gipuzkoa,Q,8699,Sociedad anónima unipersonal,295,25031000.0,23.88,-7006000.0,84851.0
+915,empresa-0915.example,Huesca,C,1071,Sociedad anónima unipersonal,288,121131000.0,-0.19,1609000.0,420594.0
+916,empresa-0916.example,Barcelona,Q,8899,Sociedad anónima unipersonal,257,16291000.0,4.12,1241000.0,63389.0
+917,empresa-0917.example,Barcelona,E,3821,Sociedad limitada unipersonal,295,47679000.0,20.37,3355000.0,161624.0
+918,empresa-0918.example,Sevilla,C,1052,Sociedad anónima unipersonal,265,95567000.0,26.71,17147000.0,360630.0
+919,empresa-0919.example,Madrid,G46,4681,Sociedad anónima unipersonal,287,137142000.0,125.48,8108000.0,477847.0
+920,empresa-0920.example,Navarra,H,4939,Sociedad limitada unipersonal,268,53179000.0,-3.28,909000.0,198429.0
+921,empresa-0921.example,"Coruña, A",P,8559,Sociedad anónima,268,13550000.0,57.75,117000.0,50560.0
+923,empresa-0923.example,Valencia/València,C,2041,Sociedad anónima unipersonal,299,115831000.0,5.32,1417000.0,387395.0
+924,empresa-0924.example,Teruel,C,2313,Sociedad limitada unipersonal,275,126847000.0,67.65,255000.0,461262.0
+925,empresa-0925.example,Madrid,N,7911,Sociedad anónima unipersonal,264,27107000.0,16.59,5196000.0,102678.0
+926,empresa-0926.example,Madrid,I,5510,Sociedad limitada unipersonal,299,25156000.0,2.68,1211000.0,84134.0
+927,empresa-0927.example,"Balears, Illes",M,6920,Sociedad limitada unipersonal,273,44558000.0,0.33,220000.0,163216.0
+928,empresa-0928.example,Castellón/Castelló,C,1092,Sociedad limitada,281,79766000.0,17.18,6078000.0,283865.0
+930,empresa-0930.example,Jaén,G46,4690,Sociedad anónima unipersonal,292,191582000.0,21.29,2434000.0,656103.0
+931,empresa-0931.example,Burgos,C,2059,Sociedad anónima,280,111894000.0,5.78,4332000.0,399621.0
+932,empresa-0932.example,Madrid,G47,4711,Sociedad cooperativa,255,62306000.0,-0.05,547000.0,244337.0
+933,empresa-0933.example,Barcelona,M,7499,Sociedad anónima,284,39505000.0,18.55,-525000.0,139102.0
+935,empresa-0935.example,Barcelona,G46,4617,Sociedad limitada,279,160947000.0,43.01,11222000.0,576871.0
+936,empresa-0936.example,Madrid,H,4941,Sociedad anónima,259,42224000.0,-22.59,-1945000.0,163027.0
+937,empresa-0937.example,Madrid,G46,4661,Sociedad limitada,256,178525000.0,-41.15,11774000.0,697363.0
+938,empresa-0938.example,Málaga,I,5510,Sociedad anónima unipersonal,271,24313000.0,16.04,339000.0,89716.0
+939,empresa-0939.example,Girona,N,8299,Sociedad limitada,291,15454000.0,4.31,1006000.0,53107.0
+940,empresa-0940.example,Ciudad Real,M,7311,Sociedad anónima unipersonal,295,46451000.0,30.29,407000.0,157461.0
+941,empresa-0941.example,Madrid,H,4939,Sociedad anónima,285,45271000.0,-2.89,1983000.0,158846.0
+942,empresa-0942.example,Valencia/València,C,2120,Sociedad limitada,261,113374000.0,10.25,2266000.0,434383.0
+944,empresa-0944.example,Alicante/Alacant,N,8299,Sociedad limitada,261,12832000.0,-2.17,2663000.0,49165.0
+945,empresa-0945.example,Almería,G46,4649,Sociedad anónima,283,128763000.0,4.95,1810000.0,454993.0
+946,empresa-0946.example,Barcelona,N,8122,Sociedad anónima,288,23639000.0,-0.94,2718000.0,82080.0
+947,empresa-0947.example,Ciudad Real,C,1011,Sociedad limitada,261,117686000.0,2.51,5694000.0,450904.0
+948,empresa-0948.example,Barcelona,C,2059,Sociedad limitada,256,92128000.0,2.29,31209000.0,359875.0
+949,empresa-0949.example,Valencia/València,P,8559,Sociedad anónima unipersonal,276,10868000.0,-6.53,614000.0,39377.0
+950,empresa-0950.example,Barcelona,M,7112,Sociedad limitada,280,22688000.0,3.84,417000.0,81029.0
+951,empresa-0951.example,Lugo,C,1052,Sociedad anónima,273,102218000.0,-1.63,-2289000.0,374425.0
+952,empresa-0952.example,Barcelona,Q,8610,Sociedad anónima,292,24844000.0,2.02,936000.0,85082.0
+953,empresa-0953.example,Burgos,P,8559,Sociedad limitada,259,8792000.0,57.48,102000.0,33946.0
+955,empresa-0955.example,Girona,G47,4755,Sociedad anónima,270,41713000.0,10.98,1867000.0,154493.0
+956,empresa-0956.example,Barcelona,C,2592,Sociedad limitada,267,80036000.0,5.86,342000.0,299760.0
+957,empresa-0957.example,Murcia,G46,4690,Sociedad limitada,265,168556000.0,-1.46,15372000.0,636060.0
+958,empresa-0958.example,Valladolid,N,7911,Sociedad limitada,271,11961000.0,-15.01,-935000.0,44137.0
+959,empresa-0959.example,Barcelona,C,1039,Sociedad anónima unipersonal,287,92298000.0,12.42,7048000.0,321596.0
+960,empresa-0960.example,Barcelona,N,8122,Sociedad anónima unipersonal,296,21433000.0,6.53,1633000.0,72409.0
+961,empresa-0961.example,Murcia,R,9200,Sociedad limitada,252,61764000.0,11.86,-17890000.0,245095.0
+962,empresa-0962.example,Lleida,N,7739,Sociedad anónima unipersonal,284,29228000.0,-5.32,3013000.0,102915.0
+963,empresa-0963.example,Araba/Álava,C,2420,Sociedad anónima,266,160323000.0,-2.36,11178000.0,602718.0
+964,empresa-0964.example,Asturias,G45,4781,Sociedad anónima,276,95007000.0,-1.13,10792000.0,344228.0
+965,empresa-0965.example,Zaragoza,C,1107,Sociedad anónima unipersonal,251,147845000.0,-3.7,11224000.0,589024.0
+966,empresa-0966.example,Madrid,L,6800,Sociedad limitada unipersonal,255,43132000.0,12.43,1889000.0,169145.0
+967,empresa-0967.example,Madrid,E,3821,Sociedad limitada,282,60364000.0,1.39,4719000.0,214057.0
+968,empresa-0968.example,Barcelona,G46,4631,Sociedad limitada unipersonal,254,185390000.0,5.45,31613000.0,729882.0
+969,empresa-0969.example,Toledo,C,2351,Sociedad anónima,296,76325000.0,1.28,4778000.0,257855.0
+970,empresa-0970.example,"Coruña, A",M,7112,Sociedad anónima unipersonal,284,34671000.0,5.33,593000.0,122081.0
+971,empresa-0971.example,Cantabria,N,7911,Sociedad anónima,277,17366000.0,-0.11,982000.0,62693.0
+972,empresa-0972.example,Navarra,J,5812,Sociedad limitada unipersonal,295,74651000.0,57.94,869000.0,253054.0
+973,empresa-0973.example,"Palmas, Las",C,2410,Sociedad limitada unipersonal,297,196365000.0,10.09,15367000.0,661162.0
+974,empresa-0974.example,Alicante/Alacant,N,8210,Sociedad anónima,285,19790000.0,7.51,867000.0,69439.0
+976,empresa-0976.example,Castellón/Castelló,Q,8799,Sociedad limitada,266,17035000.0,10.01,-2087000.0,64041.0
+977,empresa-0977.example,Valladolid,R,9200,Sociedad limitada unipersonal,292,38454000.0,21.43,924000.0,131692.0
+978,empresa-0978.example,Cádiz,Q,8731,Sociedad anónima unipersonal,255,11563000.0,7.69,236000.0,45345.0
+979,empresa-0979.example,Bizkaia,N,7711,Sociedad limitada,275,27621000.0,-1.12,4710000.0,100440.0
+981,empresa-0981.example,Tarragona,S,9525,Sociedad limitada unipersonal,294,14685000.0,-21.53,195000.0,49949.0
+982,empresa-0982.example,Madrid,C,2313,Sociedad limitada unipersonal,271,94479000.0,8.35,6587000.0,348631.0
+983,empresa-0983.example,Madrid,G47,4763,Sociedad limitada unipersonal,255,42392000.0,23.2,-2424000.0,166243.0
+984,empresa-0984.example,Barcelona,Q,8699,Sociedad limitada unipersonal,256,14452000.0,7.9,1764000.0,56453.0
+985,empresa-0985.example,Barcelona,S,9630,Sociedad anónima unipersonal,274,9825000.0,12.57,283000.0,35858.0
+986,empresa-0986.example,"Palmas, Las",G46,4632,Sociedad limitada unipersonal,275,99693000.0,10.86,6553000.0,362520.0
+987,empresa-0987.example,Barcelona,Q,8699,Sociedad anónima,264,16166000.0,5.74,956000.0,61235.0
+988,empresa-0988.example,Valencia/València,C,2016,Sociedad anónima unipersonal,253,119178000.0,15.36,-3211000.0,471059.0
+989,empresa-0989.example,Valencia/València,D,3500,Sociedad anónima,263,684888000.0,0.52,62459000.0,2604137.0
+990,empresa-0990.example,Madrid,C,2822,Sociedad limitada,285,155758000.0,-1.52,-6248000.0,546519.0
+991,empresa-0991.example,Bizkaia,N,7911,Sociedad anónima unipersonal,279,24284000.0,31.87,1054000.0,87039.0
+992,empresa-0992.example,Valencia/València,C,1092,Sociedad limitada,259,87986000.0,64.92,6719000.0,339714.0
+994,empresa-0994.example,Málaga,H,5226,Sociedad anónima unipersonal,298,37514000.0,1.84,2075000.0,125886.0
+995,empresa-0995.example,Barcelona,G46,4682,Sociedad anónima unipersonal,296,121021000.0,34.24,3575000.0,408855.0
+996,empresa-0996.example,Madrid,N,7911,Sociedad limitada unipersonal,277,18703000.0,7.65,6336000.0,67520.0
+997,empresa-0997.example,"Palmas, Las",M,6920,Sociedad limitada unipersonal,266,20253000.0,0.53,-5866000.0,76139.0
+998,empresa-0998.example,Barcelona,G46,4639,Sociedad anónima,284,157131000.0,2.74,191000.0,553278.0
+999,empresa-0999.example,Barcelona,C,2444,Sociedad limitada unipersonal,253,72851000.0,-0.63,2928000.0,287949.0
+1000,empresa-1000.example,León,P,8531,Sociedad anónima,265,8614000.0,0.25,346000.0,32506.0
