@@ -1,0 +1,104 @@
+# Pipeline de seguridad del equipo de Ciberseguridad (Hornet Leads).
+# Es el MISMO fichero para todos los repos: detecta solo si el repo tiene
+# Node (package-lock.json) o Python (requirements*.txt), esté donde esté.
+# Los nombres de los jobs (gitleaks, semgrep, dependencias, trivy) son los
+# "status checks" que la protección de rama exige en verde antes del merge.
+# Todas las actions van fijadas a un commit SHA completo (versión en el comentario):
+# una etiqueta como @v7 la puede mover su autor, un SHA no. Dependabot los actualiza.
+name: security
+
+on:
+  pull_request:
+  push:
+    branches: [main, develop]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: security-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  gitleaks:
+    # Secretos en el código y en TODO el historial de git
+    runs-on: ubuntu-latest
+    container: ghcr.io/gitleaks/gitleaks:v8.30.1
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - name: Buscar secretos
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          gitleaks git --redact --verbose --exit-code 1 .
+
+  semgrep:
+    # SAST: inyecciones, XSS, SSRF, JWT mal validado, etc.
+    # Solo bloquean WARNING y ERROR: las reglas INFO (p. ej. njsscan.good.*,
+    # que avisan de que algo está BIEN hecho) no hacen fallar el pipeline.
+    runs-on: ubuntu-latest
+    container: semgrep/semgrep
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Análisis estático
+        run: |
+          semgrep scan \
+            --config p/owasp-top-ten \
+            --config p/nodejsscan \
+            --config p/react \
+            --config p/python \
+            --severity WARNING --severity ERROR \
+            --error --metrics=off
+
+  dependencias:
+    # SCA: dependencias npm y pip con vulnerabilidades conocidas (altas o críticas)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: npm audit (todos los package-lock.json del repo)
+        shell: bash
+        run: |
+          status=0; found=0
+          while IFS= read -r lock; do
+            found=1; dir=$(dirname "$lock")
+            echo "::group::npm audit $dir"
+            (cd "$dir" && npm audit --audit-level=high --omit=dev) || status=1
+            echo "::endgroup::"
+          done < <(find . -name package-lock.json -not -path '*/node_modules/*' -not -path './.git/*')
+          if [ "$found" -eq 0 ]; then echo "No hay package-lock.json: se omite npm audit"; fi
+          exit $status
+      - name: pip-audit (todos los requirements*.txt del repo)
+        shell: bash
+        run: |
+          status=0; found=0
+          while IFS= read -r req; do
+            if [ "$found" -eq 0 ]; then pip install --quiet pip-audit; fi
+            found=1
+            echo "::group::pip-audit $req"
+            pip-audit -r "$req" --strict || status=1
+            echo "::endgroup::"
+          done < <(find . -name 'requirements*.txt' -not -path '*/.venv/*' -not -path '*/venv/*' -not -path './.git/*')
+          if [ "$found" -eq 0 ]; then echo "No hay requirements*.txt: se omite pip-audit"; fi
+          exit $status
+
+  trivy:
+    # Dockerfiles, docker-compose e IaC mal configurados + vulnerabilidades del sistema de ficheros
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Trivy (vulnerabilidades, secretos y misconfiguración)
+        # Fijada a un commit, no a una etiqueta: protege contra ataques a la cadena de suministro
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          scan-type: fs
+          scanners: vuln,secret,misconfig
+          severity: HIGH,CRITICAL
+          ignore-unfixed: true
+          exit-code: "1"ç
