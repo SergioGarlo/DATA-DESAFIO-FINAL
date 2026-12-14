@@ -1,0 +1,64 @@
+# ---------- Secretos: NUNCA al repo ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+credentials*.json
+secrets*.json
+service-account*.json
+
+# ---------- Datos: ni volcados ni datos reales ----------
+# (los .sql de esquema y migraciones SÍ se suben; los volcados no)
+dumps/
+dump*.sql
+*backup*.sql
+*.dump
+*.bak
+*.sqlite
+*.sqlite3
+*.db
+data/raw/
+data/private/
+*.parquet
+# Los CSV de datos sintéticos pequeños sí pueden subirse: añádelos con
+# git add -f data/synthetic/<fichero>.csv tras revisarlos
+
+# ---------- Modelos pesados ----------
+*.pkl
+*.joblib
+*.h5
+*.onnx
+models/*.bin
+
+# ---------- Node ----------
+node_modules/
+dist/
+build/
+.next/
+coverage/
+npm-debug.log*
+yarn-error.log*
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.mypy_cache/
+
+# ---------- Sistema / IDE ----------
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ---------- Logs ----------
+logs/
+*.log
