@@ -83,3 +83,25 @@ Con datos simulados, el modelo apenas mejora a las reglas de Ciber. Su valor es 
 - Nada de datos reales, claves ni `.env` (ver `.gitignore`). `variables_ocultas` mueve el embudo simulado pero **nunca** entra al modelo.
 - Rama `feature/<tarea>` desde `develop` → PR a `develop` con 1 aprobación de Data → PR `develop → main` con 2 aprobaciones: Data y Ciber.
 - Si cambian las reglas de Ciber, se edita solo `reglas_ciber.py` y se repite desde el paso 2.
+
+## API de Data (`api/`)
+
+API (FastAPI) que sirve al backend de Full Stack las 6 tablas del contrato v1.2 de `data/fullstack/` (5 `GET` de solo lectura) y puntúa con el modelo una empresa nueva a partir de sus señales (`POST /api/v1/predecir`, sin peticiones salientes; el modelo se entrena al arrancar con datos sintéticos, sin `.pkl`). Contrato de la API: [`docs/contrato_api_v1.md`](docs/contrato_api_v1.md).
+
+Arrancar en local:
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r api/requirements-dev.txt   # fastapi, uvicorn, pydantic, pandas, numpy, scikit-learn
+cp .env.example .env          # rellena DATA_API_TOKEN (32 caracteres o más)
+set -a && source .env && set +a
+python -m pytest -q api/tests
+uvicorn api.main:app --port 8000 --no-server-header
+```
+
+Con Docker: `docker build -f api/Dockerfile -t data-api .`
+
+Seguridad (guía de Ciber): token de servicio obligatorio, validación con pydantic y listas blancas, errores genéricos, sin CORS, límite de peticiones, `/docs` cerrado en producción y contenedor sin root. Solo la llama el backend por la red interna de Docker.
+
+Estructura: `api/routers/v1/` (endpoints de la v1, prefijo `/api/v1`), `api/servicios.py` (lógica compartida entre versiones), `api/esquemas.py` (contrato), `api/datos.py` (carga de tablas) y `api/prediccion.py` (reglas de Ciber + modelo). Para una versión nueva se crea `api/routers/v2/` con su prefijo `/api/v2`, se registra en `api/main.py` con una línea y `/api/v1` sigue igual.
+
