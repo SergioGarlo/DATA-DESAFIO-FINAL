@@ -1,0 +1,18 @@
+seccion,cifra_negocios_Meur,personal_ocupado,bloque,eur_por_ocupado_media,factor_250mas,eur_por_ocupado_250mas,fact_min_Meur,fact_max_Meur,fuente
+B Extractivas,6755,19002,ind,355000.0,1.465,520000.0,78.0,218.4,INE Estadística Estructural de Empresas 2023
+C Manufacturera,695857,2144778,ind,324000.0,1.465,475000.0,71.2,199.5,INE Estadística Estructural de Empresas 2023
+D Energía,136868,45066,ind,3037000.0,1.465,4449000.0,667.4,1868.6,INE Estadística Estructural de Empresas 2023
+E Agua y residuos,25248,181834,ind,139000.0,1.465,204000.0,30.6,85.7,INE Estadística Estructural de Empresas 2023
+G45 Venta y reparación vehículos,103893,301344,com,345000.0,1.121,387000.0,58.0,162.5,INE Estadística Estructural de Empresas 2023
+G46 Comercio al por mayor,606258,1129328,com,537000.0,1.121,602000.0,90.3,252.8,INE Estadística Estructural de Empresas 2023
+G47 Comercio al por menor,303018,1709138,com,177000.0,1.121,198000.0,29.7,83.2,INE Estadística Estructural de Empresas 2023
+H Transporte y almacenamiento,145216,973599,ser,149000.0,1.199,179000.0,26.8,75.2,INE Estadística Estructural de Empresas 2023
+I Hostelería,104443,1662157,ser,63000.0,1.199,76000.0,11.4,31.9,INE Estadística Estructural de Empresas 2023
+J Información y comunicaciones,113466,651342,ser,174000.0,1.199,209000.0,31.4,87.8,INE Estadística Estructural de Empresas 2023
+L Inmobiliarias,39203,264556,ser,148000.0,1.199,177000.0,26.6,74.3,INE Estadística Estructural de Empresas 2023
+M Profesionales y técnicas,123709,1150641,ser,108000.0,1.199,129000.0,19.4,54.2,INE Estadística Estructural de Empresas 2023
+N Administrativas y auxiliares,103555,1623862,ser,64000.0,1.199,77000.0,11.6,32.3,INE Estadística Estructural de Empresas 2023
+P Educación,20182,528506,ser,38000.0,1.199,46000.0,6.9,19.3,INE Estadística Estructural de Empresas 2023
+Q Sanidad y servicios sociales,51878,886586,ser,59000.0,1.199,71000.0,10.6,29.8,INE Estadística Estructural de Empresas 2023
+R Artísticas y recreativas,54299,371391,ser,146000.0,1.199,175000.0,26.2,73.5,INE Estadística Estructural de Empresas 2023
+S Otros servicios,11934,334732,ser,36000.0,1.199,43000.0,6.4,18.1,INE Estadística Estructural de Empresas 2023
