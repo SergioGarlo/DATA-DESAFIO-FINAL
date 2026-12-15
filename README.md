@@ -54,6 +54,13 @@ python3 -I puntuar_universo.py ../salida/m_central/empresas_modelo.csv ../salida
 python3 -I exportar_fullstack.py ../data/synthetic/universo ../salida/u_final/universo_puntuado.csv ../data/fullstack
 ```
 
+Opcional, para justificar la elección del modelo (no hace falta para la demo):
+
+```bash
+# Banco de pruebas: 45 modelos x 2 conjuntos de variables x 10 simulaciones del embudo
+python3 -I 08_comparar_modelos.py ../data/synthetic/base ../data/synthetic/universo ../salida/comparacion 10 central
+```
+
 ## Qué hay en cada sitio
 
 | Ruta | Contenido |
@@ -65,7 +72,9 @@ python3 -I exportar_fullstack.py ../data/synthetic/universo ../salida/u_final/un
 | `data/synthetic/` | Datos sintéticos: base (3.000), universo de la demo (904) y tablas del modelo por escenario |
 | `data/fullstack/` | Las 6 tablas que recibe Full Stack (estructura v1.2) |
 | `docs/estructura_datos.json` | Contrato de datos con Full Stack (v1.2) |
-| `docs/diccionario_empresas_modelo.csv` | Cada variable de la tabla del modelo y su rol (feature, objetivo, NO_USAR…) |
+| `docs/diccionario_empresas_modelo.csv` | Cada variable de la tabla del modelo y su rol (feature, feature_amplia, objetivo, NO_USAR…) |
+| `scripts/08_comparar_modelos.py` | Banco de pruebas: 45 modelos de ML sobre 10 simulaciones, con comparación pareada |
+| `docs/comparacion_modelos/` | Resultado del banco de pruebas: ranking, comparación pareada y resumen |
 
 ## Resultados (universo no visto, escenario pesimista para ordenar)
 
@@ -87,6 +96,21 @@ Con una sola simulación el AUC es ruidoso (±0,02). Comparado en 10 simulacione
 | Universo no visto | 0,601 | 0,645 (mejora en 9/10) | 0,649 |
 
 El modelo queda a menos de 0,01 del techo observable: con estos datos no se puede ordenar mejor. Llegar al 0,66 solo sería posible si `canal_msp` fuera observable, y eso es una hipótesis nueva de datos (decisión del equipo con Ciber), no una mejora del modelo. Con datos simulados el núcleo gana casi por construcción (el generador usa esas variables); con llamadas reales hay que volver a comparar núcleo y modelo amplio.
+
+### Por qué una logística y no un modelo más potente
+
+`scripts/08_comparar_modelos.py` compara **45 modelos × 2 conjuntos de variables × 10 simulaciones** (930 evaluaciones) con el mismo protocolo: lineales (L1, L2, ElasticNet, Ridge, SGD), LDA, QDA, Naive Bayes, kNN, SVM (rbf, lineal, polinómico), árbol, Random Forest, Extra Trees, Gradient Boosting, HistGradientBoosting, AdaBoost, XGBoost, LightGBM, bagging, redes neuronales, Voting, Stacking, calibrados y balanceo de clases (`class_weight`, `scale_pos_weight`, SMOTE, over y under sampling). Resultados en `docs/comparacion_modelos/`.
+
+| Resultado | Valor |
+| --- | --- |
+| Modelos mejores que la logística **con significación** (t > 2) | **ninguno** |
+| Mejor diferencia encontrada | +0,0001 (gana en 6 de 10 simulaciones) |
+| Hueco de la logística hasta el techo observable | 0,007 |
+| Ruido entre simulaciones (desviación) | 0,021 |
+
+Tres conclusiones: los 13 primeros del ranking son **todos lineales** (el generador suma efectos de forma lineal, así que no hay curvas que capturar); el **balanceo de clases no cambia el orden** de la lista (corrige el nivel de la probabilidad, no el ranking, que es lo que usa el lead_score); y el conjunto **amplio pierde ~0,035** frente al núcleo en todos los modelos, lo que respalda el rol `feature_amplia`.
+
+CatBoost no se ha podido probar: no tiene versión para Python 3.15. XGBoost, LightGBM e `imbalanced-learn` no están en `requirements.txt`; si no se instalan, el script salta esas familias y lo anota en `resumen.json`.
 
 ## Reglas del repo
 

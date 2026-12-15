@@ -1,0 +1,22 @@
+{
+ "simulaciones": 10,
+ "escenario": "central",
+ "modelos": 45,
+ "conjuntos_de_variables": [
+  "nucleo (3)",
+  "amplio (26)"
+ ],
+ "evaluaciones": 930,
+ "fallos": 0,
+ "familias_sin_instalar": [],
+ "modelo_de_referencia": "01 Logistica L2 C=1 (la del repo)",
+ "auc_base_referencia": 0.6205,
+ "auc_universo_referencia": 0.6446,
+ "techo_observable_auc_base": 0.628,
+ "techo_observable_auc_universo": 0.6492,
+ "hueco_hasta_el_techo": 0.0074,
+ "ruido_entre_simulaciones_sd": 0.0214,
+ "mejor_del_ranking": "05 Logistica class_weight",
+ "modelos_mejores_con_significacion": [],
+ "conclusion": "Ningun modelo supera al de referencia con significacion estadistica (t>2): las diferencias del top son menores que el ruido entre simulaciones."
+}
