@@ -1,0 +1,13 @@
+.git
+.github
+.env
+.env.*
+!.env.example
+salida/
+notebooks/
+tests/
+docs/eda
+docs/importancia
+data/private
+**/__pycache__
+*.pyc
