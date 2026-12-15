@@ -113,6 +113,7 @@ class Pagina(BaseModel):
 
 class PaginaEmpresas(Pagina):
     datos: list[Empresa]
+    empresas: list[Empresa]  # mismo contenido que datos; alias anadido al final para Full Stack
 
 
 class Potencial(BaseModel):
@@ -123,6 +124,7 @@ class Potencial(BaseModel):
 
 class PaginaPotenciales(Pagina):
     datos: list[Potencial]
+    empresas: list[Potencial]  # mismo contenido que datos; alias anadido al final para Full Stack
 
 
 class PaginaAvisos(Pagina):
