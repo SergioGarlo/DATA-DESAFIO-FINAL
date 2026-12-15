@@ -10,6 +10,8 @@ API que sirve al backend de Full Stack las 6 tablas que calcula Data (5 `GET` de
 2. **Lo que añade la API va fuera de las filas**, en un envoltorio: la paginación (`total`, `limit`, `offset`, `datos`), `nota_producto` en potenciales y las cifras del mapa de calor.
 3. **Cambios futuros:** se pueden añadir endpoints, parámetros opcionales y campos al final de un envoltorio. Nunca se renombra ni se quita nada. Si alguna vez hubiera que romper algo, se publica `/api/v2` y `/api/v1` sigue igual.
 
+4. **Alias `empresas`.** `GET /api/v1/empresas` y `GET /api/v1/potenciales` devuelven, al final del envoltorio, el campo `empresas` con **el mismo contenido que `datos`** (así encaja con el formato `{ empresas: [...] }` que usa Full Stack). Es un campo añadido al final, permitido por la regla 3; `datos` sigue igual. Las demás rutas no lo llevan.
+
 ## Autenticación
 
 Todas las rutas de `/api/v1` piden la cabecera:
