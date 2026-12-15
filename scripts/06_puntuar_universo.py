@@ -4,7 +4,7 @@ Uso: python3 -I puntuar_universo.py TABLA_ENTRENAMIENTO.csv DICCIONARIO.csv NOTA
   ningun modelo lo haya visto). NOTAS_*: notas_ciber_y_probabilidades.csv de generar_embudo.py. ESCENARIO: pesimista|central|optimista.
 Pasos: 5 modelos (uno por fold) -> P(reunion) corregida al prior de la tasa del escenario -> p_ajustada = media - desviacion ->
        esperanza = p_ajustada x P(oportunidad) x P(ganar) x importe -> lead_score (percentil) -> segmento (cortes de parametros.json).
-Solo puntuan las empresas en estado 'llamar'. Salida: universo_puntuado.csv, curva_ganancia.csv, auc_solo_nota_ciber.json, estabilidad_p_ajustada.json"""
+Solo se entrena y puntua con las empresas en estado 'llamar'; fuera, P(reunion) = 0. Salida: universo_puntuado.csv, curva_ganancia.csv, auc_solo_nota_ciber.json, estabilidad_p_ajustada.json"""
 import sys, os, json
 import numpy as np, pandas as pd
 from sklearn.compose import ColumnTransformer
@@ -26,9 +26,10 @@ assert not ({"grupo_hornet", "grupo_hornet_spf", "perfil_id", "fold", "reunion_c
 
 def preparar(d):
     X = d[feats].copy()
-    X["facturacion"] = np.log(X.facturacion)
-    X["dmarc_pct"] = X.dmarc_pct.fillna(0)
-    X["resultado_positivo"] = (d.resultado_ejercicio > 0).astype(int); X = X.drop(columns=["resultado_ejercicio"])
+    if "facturacion" in X: X["facturacion"] = np.log(X.facturacion)
+    if "dmarc_pct" in X: X["dmarc_pct"] = X.dmarc_pct.fillna(0)
+    if "resultado_ejercicio" in X:
+        X["resultado_positivo"] = (d.resultado_ejercicio > 0).astype(int); X = X.drop(columns=["resultado_ejercicio"])
     for c in X.columns:
         if X[c].dtype == bool: X[c] = X[c].astype(int)
         elif X[c].dtype == object or str(X[c].dtype).startswith("str"): X[c] = X[c].astype(str)
@@ -38,8 +39,10 @@ assert list(X.columns) == list(Xu.columns)
 cat = [c for c in X.columns if X[c].dtype == object or str(X[c].dtype).startswith("str")]
 num = [c for c in X.columns if c not in cat]
 mk = lambda: Pipeline([("p", ColumnTransformer([("c", OneHotEncoder(handle_unknown="infrequent_if_exist", min_frequency=30, sparse_output=False), cat),
-                                                 ("n", StandardScaler(), num)])), ("m", LogisticRegression(C=0.3, max_iter=2000))])
-tr = ~df.excluir_entrenamiento
+                                                 ("n", StandardScaler(), num)])), ("m", LogisticRegression(C=1.0, max_iter=2000))])
+ev = ~df.excluir_entrenamiento                      # evaluacion: todas las no excluidas
+tr = ev & df.llamar.astype(bool)                    # entrenamiento: solo 'llamar'
+assert (df.llamar.astype(bool).values == (nt.loc[df.empresa_id, "estado"] == "llamar").values).all()
 y = df.reunion_conseguida
 modelos = {k: mk().fit(X[tr & (df.fold != k)], y[tr & (df.fold != k)]) for k in range(5)}
 
@@ -51,7 +54,8 @@ def corregir_prior(p):
     lg = np.log(p / (1 - p)) + np.log(tasa_obj / (1 - tasa_obj)) - np.log(tasa_train / (1 - tasa_train))
     return 1 / (1 + np.exp(-lg))
 
-pk = np.column_stack([corregir_prior(modelos[k].predict_proba(Xu)[:, 1]) for k in range(5)])
+llu_m = u.llamar.astype(bool).values[:, None]   # fuera de 'llamar', P(reunion) = 0
+pk = np.where(llu_m, np.column_stack([corregir_prior(modelos[k].predict_proba(Xu)[:, 1]) for k in range(5)]), 0.0)
 u["p_media"], u["p_std"] = pk.mean(1), pk.std(1, ddof=1)
 u["p_ajustada"] = np.clip(u.p_media - u.p_std, 0, 1)
 u = u.join(ntu[["estado", "plan_regla"]], on="empresa_id")
@@ -100,7 +104,7 @@ oof = np.zeros(len(df))
 for k in range(5):
     te = (df.fold == k).values & tr.values
     oof[te] = modelos[k].predict_proba(X[te])[:, 1]
-m_tr = tr.values
+m_tr = ev.values
 res = {"entrenamiento_fuera_de_muestra": auc_nota(nt, df.empresa_id[m_tr], y[m_tr].values, llt_mask[m_tr], oof[m_tr])}
 mu = ~u.excluir_entrenamiento.values
 llu = ll.values[mu]

@@ -26,7 +26,7 @@ os.makedirs(OUT, exist_ok=True)
 
 FECHA = "2026-12-14"          # escaneo simulado y cálculo
 ESCENARIO = P["universo"]["escenario_para_ordenar"]["valor"]
-VERSION_MODELO = f"logistica-5folds-{P['version']}-sintetico"
+VERSION_MODELO = f"logistica-nucleo-5folds-{P['version']}-sintetico"
 PLANES = {1: "plan_1_business", 3: "plan_3_enterprise_backup", 4: "plan_4_compliance_awareness"}
 
 e = pd.read_csv(os.path.join(UNI, "empresas.csv"), dtype={"cnae": str})

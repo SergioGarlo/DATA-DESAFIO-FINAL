@@ -3,7 +3,8 @@
 Uso: python3 -I entrenar_modelo.py empresas_modelo.csv diccionario_empresas_modelo.csv CARPETA_SALIDA [notas_ciber_y_probabilidades.csv]
   El 4.o argumento (opcional) da el TECHO del generador: AUC/PR-AUC de la probabilidad verdadera con la que se simularon las etiquetas.
 Decisiones del equipo: sin remuestreo, particion por perfil (columna fold), metricas PR-AUC y Brier,
-correccion del prior. Se entrena SOLO con excluir_entrenamiento == False.
+correccion del prior. Se entrena SOLO con excluir_entrenamiento == False y llamar == True: fuera de 'llamar' no hay
+llamada, asi que P(reunion) = 0. Las metricas se dan sobre todas las no excluidas y tambien solo sobre 'llamar'.
 """
 import sys, os, json
 import numpy as np, pandas as pd
@@ -35,8 +36,9 @@ X = df[feats].copy()
 X["facturacion"] = np.log(X.facturacion)
 if "dmarc_pct" in X:                      # vacio = sin DMARC; ya lo recoge dmarc_politica, aqui se pone 0 solo para el ajuste
     X["dmarc_pct"] = X.dmarc_pct.fillna(0)
-X["resultado_positivo"] = (df.resultado_ejercicio > 0).astype(int)
-X = X.drop(columns=["resultado_ejercicio"])
+if "resultado_ejercicio" in X:
+    X["resultado_positivo"] = (df.resultado_ejercicio > 0).astype(int)
+    X = X.drop(columns=["resultado_ejercicio"])
 for c in X.columns:
     if X[c].dtype == bool:
         X[c] = X[c].astype(int)
@@ -47,7 +49,10 @@ for c in cat:
 
 m = ~df.excluir_entrenamiento
 Xt, yt, ft = X[m].reset_index(drop=True), df.loc[m, TARGET].reset_index(drop=True), df.loc[m, "fold"].reset_index(drop=True)
-print(f"entrenamiento: {len(Xt)} empresas, {yt.sum()} reuniones ({yt.mean():.1%}), {Xt.shape[1]} variables")
+ll = df.loc[m, "llamar"].astype(bool).reset_index(drop=True).values
+assert yt[~ll].sum() == 0, "hay reuniones fuera de 'llamar'"
+print(f"evaluacion: {len(Xt)} empresas no excluidas, {yt.sum()} reuniones ({yt.mean():.1%}) | entrenamiento: {ll.sum()} en 'llamar' "
+      f"({yt[ll].mean():.1%}) | variables: {list(Xt.columns)}")
 
 # 3. Modelos
 def pre_lineal():
@@ -66,7 +71,7 @@ def hgb():
                                           l2_regularization=1.0, random_state=0)
 
 MODELOS = {
-    "logistica": lambda: Pipeline([("p", pre_lineal()), ("m", LogisticRegression(C=0.3, max_iter=2000))]),
+    "logistica": lambda: Pipeline([("p", pre_lineal()), ("m", LogisticRegression(C=1.0, max_iter=2000))]),
     "boosting": lambda: Pipeline([("p", pre_arbol()), ("m", hgb())]),
     "boosting_calibrado": lambda: Pipeline([("p", pre_arbol()), ("m", CalibratedClassifierCV(hgb(), method="sigmoid", cv=3))]),
 }
@@ -76,14 +81,15 @@ oof = {k: np.zeros(len(yt)) for k in MODELOS}
 for k in sorted(ft.unique()):
     te = (ft == k).values
     for nombre, mk in MODELOS.items():
-        mod = mk().fit(Xt[~te], yt[~te])
-        oof[nombre][te] = mod.predict_proba(Xt[te])[:, 1]
+        mod = mk().fit(Xt[~te & ll], yt[~te & ll])
+        oof[nombre][te] = np.where(ll[te], mod.predict_proba(Xt[te])[:, 1], 0.0)
 
 filas = [{"modelo": "azar (tasa base)", "roc_auc": 0.5, "pr_auc": yt.mean(), "brier": brier_score_loss(yt, np.full(len(yt), yt.mean()))}]
 for nombre, p in oof.items():
     por_fold = [roc_auc_score(yt[ft == k], p[(ft == k).values]) for k in sorted(ft.unique())]
     filas.append({"modelo": nombre, "roc_auc": roc_auc_score(yt, p), "pr_auc": average_precision_score(yt, p),
-                  "brier": brier_score_loss(yt, p), "roc_auc_min_fold": min(por_fold), "roc_auc_max_fold": max(por_fold)})
+                  "brier": brier_score_loss(yt, p), "roc_auc_min_fold": min(por_fold), "roc_auc_max_fold": max(por_fold),
+                  "roc_auc_solo_llamar": roc_auc_score(yt[ll], p[ll])})
 res = pd.DataFrame(filas).round(4)
 print(res.to_string(index=False))
 res.to_csv(f"{OUT}/metricas_modelo_a.csv", index=False)
@@ -91,13 +97,14 @@ res.to_csv(f"{OUT}/metricas_modelo_a.csv", index=False)
 # 5. Calibracion por deciles del mejor modelo (por PR-AUC)
 mejor = res.iloc[1:].sort_values("pr_auc", ascending=False).modelo.iloc[0]
 p = oof[mejor]
-dec = pd.qcut(p, 10, labels=False, duplicates="drop")
-cal = pd.DataFrame({"decil": dec, "prob_media": p, "tasa_real": yt}).groupby("decil").mean().round(3)
+dec = pd.qcut(p[ll], 10, labels=False, duplicates="drop")          # dentro de 'llamar': fuera, p = 0
+cal = pd.DataFrame({"decil": dec, "prob_media": p[ll], "tasa_real": yt[ll].values}).groupby("decil").mean().round(3)
 cal["n"] = pd.Series(dec).value_counts().sort_index().values
 print(f"\nCalibracion ({mejor}):\n", cal.to_string())
 cal.to_csv(f"{OUT}/calibracion_modelo_a.csv")
-lift_top = yt[p >= np.quantile(p, 0.9)].mean() / yt.mean()
-print(f"lift del decil superior: {lift_top:.2f}x  (tasa top 10 %: {yt[p >= np.quantile(p, 0.9)].mean():.1%} vs base {yt.mean():.1%})")
+pl, yl = p[ll], yt[ll]
+lift_top = yl[pl >= np.quantile(pl, 0.9)].mean() / yl.mean()
+print(f"lift del decil superior en 'llamar': {lift_top:.2f}x  (tasa top 10 %: {yl[pl >= np.quantile(pl, 0.9)].mean():.1%} vs base {yl.mean():.1%})")
 
 # 6. Correccion del prior: ajusta el logit a una tasa objetivo. NO cambia el orden (ranking identico).
 def corregir_prior(p, tasa_train, tasa_real):
@@ -106,7 +113,7 @@ def corregir_prior(p, tasa_train, tasa_real):
     return 1 / (1 + np.exp(-lg))
 esc = {}
 for nombre, tasa in {k: v for k, v in PAR["tasas_embudo"]["reunion"].items() if k in ("pesimista", "central", "optimista")}.items():
-    q = corregir_prior(p, yt.mean(), tasa)
+    q = corregir_prior(p[ll], yt[ll].mean(), tasa)
     esc[nombre] = {"tasa_objetivo": tasa, "prob_media": round(float(q.mean()), 4), "prob_max": round(float(q.max()), 4)}
 print("\nEscenarios (misma ordenacion, distinta escala):", json.dumps(esc))
 with open(f"{OUT}/escenarios_prior.json", "w", encoding="utf-8") as fh:
@@ -114,14 +121,14 @@ with open(f"{OUT}/escenarios_prior.json", "w", encoding="utf-8") as fh:
 
 # 7. Importancia por permutacion (en el fold 0 como prueba, entrenando con el resto)
 te = (ft == 0).values
-mod = MODELOS["boosting"]().fit(Xt[~te], yt[~te])
-imp = permutation_importance(mod, Xt[te], yt[te], scoring="average_precision", n_repeats=10, random_state=0)
+mod = MODELOS["boosting"]().fit(Xt[~te & ll], yt[~te & ll])
+imp = permutation_importance(mod, Xt[te & ll], yt[te & ll], scoring="average_precision", n_repeats=10, random_state=0)
 imp = pd.Series(imp.importances_mean, index=Xt.columns).sort_values(ascending=False)
 print("\nImportancia por permutacion (caida de PR-AUC), top 10:\n", imp.head(10).round(4).to_string())
 imp.round(5).to_csv(f"{OUT}/importancia_variables.csv", header=["caida_pr_auc"])
 
 # 8. Guardar predicciones fuera de muestra
-pd.DataFrame({"empresa_id": df.loc[m, "empresa_id"].values, "fold": ft, "y": yt, "p_oof": p}).to_csv(f"{OUT}/predicciones_oof.csv", index=False)
+pd.DataFrame({"empresa_id": df.loc[m, "empresa_id"].values, "fold": ft, "llamar": ll, "y": yt, "p_oof": p}).to_csv(f"{OUT}/predicciones_oof.csv", index=False)
 
 # 9. Techo del generador: lo mejor que se puede acertar si se conociera la probabilidad verdadera (incluye variables ocultas)
 if TECHO:

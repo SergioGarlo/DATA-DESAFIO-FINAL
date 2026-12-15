@@ -15,6 +15,7 @@ Que hace (y por que es mas fiable que una sola permutacion):
      correlacionadas se reparten la importancia y por separado parecen menos importantes de lo que son.
   5. Coeficientes de la logistica (variables tipificadas): direccion y tamano del efecto, media y desviacion entre folds.
 Salida: importancia_variables.csv, importancia_bloques.csv, coeficientes_logistica.csv, importancia_variables.png, resumen.json
+Analiza todas las candidatas (feature + feature_amplia) entrenando solo con 'llamar'.
 Las etiquetas son SIMULADAS (HIPOTESIS): la importancia refleja lo que se puso en el generador, no un hallazgo del mercado."""
 import sys, os, json
 import numpy as np, pandas as pd
@@ -32,21 +33,22 @@ TARGET, REP, SEED = "reunion_conseguida", 30, 0
 os.makedirs(OUT, exist_ok=True)
 df = pd.read_csv(CSV, dtype={"cnae": str, "cnae_division": str})
 dic = pd.read_csv(DIC)
-feats = dic.loc[dic.rol == "feature", "variable"].tolist()
+feats = dic.loc[dic.rol.isin(["feature", "feature_amplia"]), "variable"].tolist()
 assert not ({"grupo_hornet", "grupo_hornet_spf", "perfil_id", "fold", "excluir_entrenamiento", TARGET} & set(feats))
 
 # --- misma preparacion que entrenar_modelo.py
 X = df[feats].copy()
-X["facturacion"] = np.log(X.facturacion)
-X["dmarc_pct"] = X.dmarc_pct.fillna(0)
-X["resultado_positivo"] = (df.resultado_ejercicio > 0).astype(int)
-X = X.drop(columns=["resultado_ejercicio"])
+if "facturacion" in X: X["facturacion"] = np.log(X.facturacion)
+if "dmarc_pct" in X: X["dmarc_pct"] = X.dmarc_pct.fillna(0)
+if "resultado_ejercicio" in X:
+    X["resultado_positivo"] = (df.resultado_ejercicio > 0).astype(int)
+    X = X.drop(columns=["resultado_ejercicio"])
 for c in X.columns:
     if X[c].dtype == bool:
         X[c] = X[c].astype(int)
     elif X[c].dtype == object or str(X[c].dtype).startswith("str"):
         X[c] = X[c].astype(str)
-m = ~df.excluir_entrenamiento.values
+m = ~df.excluir_entrenamiento.values & df.llamar.astype(bool).values
 Xt = X[m].reset_index(drop=True)
 y = df.loc[m, TARGET].reset_index(drop=True).values
 ft = df.loc[m, "fold"].reset_index(drop=True).values
@@ -65,6 +67,7 @@ BLOQUES = {
     "Competidores en DNS": ["competidor_awareness", "competidor_dmarc"],
     "Datos economicos": ["facturacion", "crecimiento_ventas", "resultado_positivo"],
     "Sector, zona y forma juridica": ["sector_agrupado", "cnae_division", "provincia", "forma_juridica", "obligacion_normativa"],
+    "Reglas de Ciber": ["nota_ciber_nba"],
     "Ruido (aleatorio)": ["ruido_aleatorio", "ruido_categorico"]}
 assert sorted(sum(BLOQUES.values(), [])) == sorted(Xt.columns), "alguna variable no esta en ningun bloque"
 

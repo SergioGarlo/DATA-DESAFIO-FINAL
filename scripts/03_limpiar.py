@@ -11,6 +11,10 @@ Cambios respecto a la v1 (11/12):
   - empleados y facturacion_por_empleado pasan a HIPOTESIS y salen de las variables del modelo.
   - sharepoint_posible sale del modelo (decision del equipo, decisiones.md).
 Para las etiquetas nuevas (reglas de Ciber x tasa, resultados_llamadas simulados) solo cambia el paso 7.
+
+Cambios v3 (14/12):
+  - Columnas nuevas desde notas_ciber_y_probabilidades.csv: nota_ciber_nba y llamar.
+  - rol 'feature' = las 3 del nucleo; las otras senales pasan a 'feature_amplia' (ver README).
 """
 import sys, os
 import numpy as np, pandas as pd
@@ -24,8 +28,11 @@ def reg(paso, detalle, n=""): log.append({"paso": paso, "detalle": detalle, "fil
 e = pd.read_csv(os.path.join(IN, "empresas.csv"), dtype={"cnae": str})
 s = pd.read_csv(os.path.join(IN, "senales.csv"))
 c = pd.read_csv(os.path.join(IN, "embudo.csv"))
-assert e.empresa_id.is_unique and s.empresa_id.is_unique and c.empresa_id.is_unique
-assert set(e.empresa_id) == set(s.empresa_id) == set(c.empresa_id)
+# Solo notas y estado: p_reunion/p_oportunidad/p_ganada son la probabilidad VERDADERA del generador (FUGA).
+nc = pd.read_csv(os.path.join(IN, "notas_ciber_y_probabilidades.csv"))
+nc = nc[["empresa_id", "estado"] + [x for x in nc.columns if x.startswith("nota_")]]
+assert e.empresa_id.is_unique and s.empresa_id.is_unique and c.empresa_id.is_unique and nc.empresa_id.is_unique
+assert set(e.empresa_id) == set(s.empresa_id) == set(c.empresa_id) == set(nc.empresa_id)
 
 # 1. PERFIL TECNICO (sobre las senales originales, antes de limpiar).
 #    Las senales se copian de ~270 empresas reales: muchas filas tienen el MISMO perfil. Si una cae en train y otra en
@@ -95,8 +102,14 @@ e["obligacion_normativa"] = (e.sector.isin(["Q", "P"]) | e.cnae.str.zfill(4).str
 reg("7b obligacion_normativa", "True si sector Q/P o CNAE 64/65/66/69 (HIPOTESIS: NIS2/ENS)", int(e.obligacion_normativa.sum()))
 assert not e.cnae.str.zfill(4).str[:2].isin(["62", "63", "84"]).any(), "el sector IT y la AAPP (CNAE 62/63/84) deben haberse quitado antes (generar_embudo.py)"
 
-# 8. UNION de las tres tablas (una fila por empresa)
-m = e.merge(s, on="empresa_id").merge(c, on="empresa_id")
+# 7c. Nota del NBA (la maxima de las 6) y si Ciber manda llamar.
+notas = [x for x in nc.columns if x.startswith("nota_")]
+nc["nota_ciber_nba"] = nc[notas].max(axis=1).astype(int)
+nc["llamar"] = nc.estado == "llamar"
+reg("7c notas Ciber", "nota_ciber_nba = maxima de las 6 notas (la del NBA); llamar = estado 'llamar'", int(nc.llamar.sum()))
+
+# 8. UNION de las tablas (una fila por empresa)
+m = e.merge(s, on="empresa_id").merge(c, on="empresa_id").merge(nc[["empresa_id", "nota_ciber_nba", "llamar"]], on="empresa_id")
 assert len(m) == len(e)
 
 # 9. VALIDACION POR PERFIL: StratifiedGroupKFold. Un perfil_id va siempre al mismo fold.
@@ -117,7 +130,7 @@ orden = ["empresa_id", "dominio", "perfil_id", "fold", "excluir_entrenamiento", 
          "m365_verificado", "dmarc_politica", "dmarc_pct", "autodiscover", "intune", "teams", "tenant_tipo", "adfs",
          "sharepoint_posible", "spf_n_servicios", "spf_servicios_seguridad", "competidor_awareness", "competidor_dmarc",
          "grupo_hornet", "grupo_hornet_spf",
-         "obligacion_normativa",
+         "obligacion_normativa", "nota_ciber_nba", "llamar",
          "reunion_conseguida", "oportunidad_abierta", "venta_ganada", "plan_vendido", "importe_relativo", "etapa_final"]
 m = m[orden]
 assert m.drop(columns=["motivo_exclusion", "dmarc_pct"]).isna().sum().sum() == 0, "quedan nulos inesperados"
@@ -125,7 +138,8 @@ assert m.dmarc_pct.isna().sum() == (m.dmarc_politica == "sin_dmarc").sum()
 m.to_csv(os.path.join(OUT, "empresas_modelo.csv"), index=False)
 pd.DataFrame(log).to_csv(os.path.join(OUT, "informe_limpieza.csv"), index=False)
 
-# 11. DICCIONARIO (rol: id | validacion | exclusion | feature | feature_alt | hipotesis | NO_USAR | objetivo | auxiliar)
+# 11. DICCIONARIO (rol: id | validacion | exclusion | filtro | feature | feature_amplia | feature_alt | hipotesis |
+#     NO_USAR | objetivo | auxiliar)
 D = [
  ("empresa_id","entero","id","Identificador de fila","-"),
  ("dominio","texto","id","Dominio de la empresa. En el sintetico es ficticio (.example)","-"),
@@ -133,39 +147,41 @@ D = [
  ("fold","entero","validacion","Fold 0-4; -1 = excluida del entrenamiento","NO es variable del modelo"),
  ("excluir_entrenamiento","booleano","exclusion","True si ya usa Hornet/Proofpoint","Filtrar antes de entrenar"),
  ("motivo_exclusion","texto","exclusion","Motivo de la exclusion (vacio si no se excluye)","-"),
- ("provincia","categoria","feature","Provincia de la sede","one-hot o codificacion ordinal con minimo de frecuencia"),
+ ("provincia","categoria","feature_amplia","Provincia de la sede","one-hot o codificacion ordinal con minimo de frecuencia"),
  ("sector","categoria","feature_alt","Seccion CNAE original","Usar sector_agrupado"),
- ("sector_agrupado","categoria","feature","Seccion CNAE; B, D y L agrupados en 'otros'","one-hot"),
+ ("sector_agrupado","categoria","feature_amplia","Seccion CNAE; B, D y L agrupados en 'otros'","one-hot"),
  ("cnae","texto","auxiliar","CNAE de 4 cifras (texto)","Demasiado fino; usar cnae_division"),
- ("cnae_division","texto","feature","2 primeras cifras del CNAE","agrupar las poco frecuentes"),
- ("forma_juridica","categoria","feature","SA, SL, cooperativa...","agrupar las poco frecuentes"),
+ ("cnae_division","texto","feature_amplia","2 primeras cifras del CNAE","agrupar las poco frecuentes"),
+ ("forma_juridica","categoria","feature_amplia","SA, SL, cooperativa...","agrupar las poco frecuentes"),
  ("empleados","entero","hipotesis","HIPOTESIS: uniforme 250-300 en el sintetico (el dato real es de pago)","Fuera del modelo salvo que el generador lo use"),
  ("facturacion","numero","feature","Ventas anuales en euros","aplicar log"),
- ("crecimiento_ventas","numero","feature","% de variacion de ventas","numerica"),
- ("resultado_ejercicio","numero","feature","Beneficio/perdida en euros","usar el signo (resultado_positivo)"),
+ ("crecimiento_ventas","numero","feature_amplia","% de variacion de ventas","numerica"),
+ ("resultado_ejercicio","numero","feature_amplia","Beneficio/perdida en euros","usar el signo (resultado_positivo)"),
  ("facturacion_por_empleado","numero","hipotesis","HIPOTESIS: facturacion / empleados inventados; corr 0,998 con facturacion (en log)","Fuera del modelo: no aporta informacion real"),
- ("proveedor_correo","categoria","feature","m365 / google / pasarela / otro / sin_mx / desconocido","one-hot"),
- ("pasarela","categoria","feature","Filtro de seguridad de correo o 'ninguna'","Las filas proofpoint/hornetsecurity estan excluidas"),
- ("spf_existe","booleano","feature","Tiene registro SPF","-"),
- ("spf_estricto","booleano","feature","SPF termina en -all (False si no hay SPF)","-"),
- ("spf_incluye_m365","booleano","feature","SPF autoriza a Microsoft","-"),
- ("spf_incluye_google","booleano","feature","SPF autoriza a Google","-"),
- ("m365_verificado","booleano","feature","Dominio verificado en Microsoft 365","-"),
- ("dmarc_politica","categoria","feature","sin_dmarc / none / quarantine / reject","one-hot u ordinal"),
- ("dmarc_pct","numero","feature","% de correo al que aplica DMARC; VACIO si sin_dmarc","en el modelo: rellenar con 0 junto a dmarc_politica"),
- ("autodiscover","categoria","feature","m365 / propio / no_existe","one-hot"),
- ("intune","booleano","feature","Gestiona equipos con Intune","-"),
- ("teams","booleano","feature","Usa Teams/Skype empresarial","-"),
- ("tenant_tipo","categoria","feature","managed / federated / unknown","one-hot"),
- ("adfs","booleano","feature","Tiene ADFS (identidad en sus instalaciones)","-"),
+ ("proveedor_correo","categoria","feature_amplia","m365 / google / pasarela / otro / sin_mx / desconocido","one-hot"),
+ ("pasarela","categoria","feature_amplia","Filtro de seguridad de correo o 'ninguna'","Las filas proofpoint/hornetsecurity estan excluidas"),
+ ("spf_existe","booleano","feature_amplia","Tiene registro SPF","-"),
+ ("spf_estricto","booleano","feature_amplia","SPF termina en -all (False si no hay SPF)","-"),
+ ("spf_incluye_m365","booleano","feature_amplia","SPF autoriza a Microsoft","-"),
+ ("spf_incluye_google","booleano","feature_amplia","SPF autoriza a Google","-"),
+ ("m365_verificado","booleano","feature_amplia","Dominio verificado en Microsoft 365","-"),
+ ("dmarc_politica","categoria","feature_amplia","sin_dmarc / none / quarantine / reject","one-hot u ordinal"),
+ ("dmarc_pct","numero","feature_amplia","% de correo al que aplica DMARC; VACIO si sin_dmarc","en el modelo: rellenar con 0 junto a dmarc_politica"),
+ ("autodiscover","categoria","feature_amplia","m365 / propio / no_existe","one-hot"),
+ ("intune","booleano","feature_amplia","Gestiona equipos con Intune","-"),
+ ("teams","booleano","feature_amplia","Usa Teams/Skype empresarial","-"),
+ ("tenant_tipo","categoria","feature_amplia","managed / federated / unknown","one-hot"),
+ ("adfs","booleano","feature_amplia","Tiene ADFS (identidad en sus instalaciones)","-"),
  ("sharepoint_posible","booleano","NO_USAR","Posible sitio SharePoint (aproximado)","Descartada del modelo (decisiones.md)"),
- ("spf_n_servicios","entero","feature","N de servicios autorizados en el SPF","-"),
+ ("spf_n_servicios","entero","feature_amplia","N de servicios autorizados en el SPF","-"),
  ("spf_servicios_seguridad","texto","feature_alt","Proveedor de seguridad en el SPF o 'ninguno'","Derivar una booleana 'usa_otro_proveedor_seguridad'"),
- ("competidor_awareness","booleano","feature","Usa KnowBe4 (pocos casos)","-"),
- ("competidor_dmarc","booleano","feature","Usa Valimail/OnDMARC (pocos casos)","-"),
+ ("competidor_awareness","booleano","feature_amplia","Usa KnowBe4 (pocos casos)","-"),
+ ("competidor_dmarc","booleano","feature_amplia","Usa Valimail/OnDMARC (pocos casos)","-"),
  ("grupo_hornet","booleano","NO_USAR","MX por Hornet/Proofpoint (ya cliente)","FUGA: define la exclusion"),
  ("grupo_hornet_spf","booleano","NO_USAR","Hornet/Proofpoint en el SPF","FUGA: define la exclusion"),
  ("obligacion_normativa","booleano","feature","Sector con obligacion normativa (NIS2/ENS): Q, P o CNAE 64/65/66/69","HIPOTESIS derivada del sector; observable"),
+ ("nota_ciber_nba","entero","feature","Nota de Ciber (0-100) del producto recomendado (NBA) = la maxima de las 6 (reglas_ciber.py)","numerica; nucleo del modelo"),
+ ("llamar","booleano","filtro","True si Ciber manda llamar (estado = llamar)","Se entrena y se puntua SOLO con llamar = True; fuera, P(reunion) = 0"),
  ("reunion_conseguida","0/1","objetivo","1 si la llamada consigue reunion (objetivo del modelo). SIMULADA","HIPOTESIS: reglas de Ciber x tasa; con llamadas reales = resultado real"),
  ("oportunidad_abierta","0/1","auxiliar","1 si tras la reunion se abre oportunidad. SIMULADA","Para prob_venta; NO es variable del modelo"),
  ("venta_ganada","0/1","auxiliar","1 si la oportunidad se gana. SIMULADA","Para prob_venta; NO es variable del modelo"),
@@ -180,4 +196,4 @@ pd.DataFrame(D, columns=["variable", "tipo", "rol", "descripcion", "tratamiento"
 print(pd.DataFrame(log).to_string())
 print(m.shape)
 print("embudo (no excluidas):", m[ok][["reunion_conseguida", "oportunidad_abierta", "venta_ganada"]].sum().to_dict(), "de", int(ok.sum()))
-print("variables del modelo (rol=feature):", sum(1 for d in D if d[2] == "feature"))
+print("variables del modelo (rol=feature):", [d[0] for d in D if d[2] == "feature"], "| feature_amplia:", sum(1 for d in D if d[2] == "feature_amplia"))

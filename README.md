@@ -72,11 +72,21 @@ python3 -I exportar_fullstack.py ../data/synthetic/universo ../salida/u_final/un
 | Métrica | Valor |
 | --- | --- |
 | ROC-AUC ordenando solo por la nota de Ciber | 0,620 |
-| ROC-AUC del modelo | 0,624 |
-| Techo del generador (probabilidad verdadera) | 0,66 |
+| ROC-AUC del modelo (núcleo, v3) | 0,634 (antes 0,624) |
+| Techo observable (fórmula del generador sin la variable oculta `canal_msp`) | 0,638 |
+| Techo del generador (probabilidad verdadera, incluye `canal_msp`) | 0,66 |
 | Reuniones en el 20 % superior de la lista | 28,6 % (con solo 70 reuniones: dato ruidoso) |
 
-Con datos simulados, el modelo apenas mejora a las reglas de Ciber. Su valor es que está listo para aprender de las llamadas reales.
+**Modelo núcleo (v3).** Logística con 3 variables (`nota_ciber_nba`, `facturacion`, `obligacion_normativa`), entrenada solo con las empresas que Ciber manda llamar (fuera de «llamar», P(reunión) = 0). Las otras 23 señales siguen en la tabla con rol `feature_amplia` para reentrenar el modelo amplio cuando haya llamadas reales.
+
+Con una sola simulación el AUC es ruidoso (±0,02). Comparado en 10 simulaciones del embudo con semillas distintas:
+
+| ROC-AUC (media de 10) | Modelo anterior (25 variables) | Modelo núcleo | Techo observable |
+| --- | --- | --- | --- |
+| Base, validación cruzada | 0,573 | 0,621 (mejora en 10/10) | 0,628 |
+| Universo no visto | 0,601 | 0,645 (mejora en 9/10) | 0,649 |
+
+El modelo queda a menos de 0,01 del techo observable: con estos datos no se puede ordenar mejor. Llegar al 0,66 solo sería posible si `canal_msp` fuera observable, y eso es una hipótesis nueva de datos (decisión del equipo con Ciber), no una mejora del modelo. Con datos simulados el núcleo gana casi por construcción (el generador usa esas variables); con llamadas reales hay que volver a comparar núcleo y modelo amplio.
 
 ## Reglas del repo
 

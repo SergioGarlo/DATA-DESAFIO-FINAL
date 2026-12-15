@@ -5,39 +5,41 @@ perfil_id,entero,validacion,Id del perfil tecnico (empresas con las mismas senal
 fold,entero,validacion,Fold 0-4; -1 = excluida del entrenamiento,NO es variable del modelo
 excluir_entrenamiento,booleano,exclusion,True si ya usa Hornet/Proofpoint,Filtrar antes de entrenar
 motivo_exclusion,texto,exclusion,Motivo de la exclusion (vacio si no se excluye),-
-provincia,categoria,feature,Provincia de la sede,one-hot o codificacion ordinal con minimo de frecuencia
+provincia,categoria,feature_amplia,Provincia de la sede,one-hot o codificacion ordinal con minimo de frecuencia
 sector,categoria,feature_alt,Seccion CNAE original,Usar sector_agrupado
-sector_agrupado,categoria,feature,"Seccion CNAE; B, D y L agrupados en 'otros'",one-hot
+sector_agrupado,categoria,feature_amplia,"Seccion CNAE; B, D y L agrupados en 'otros'",one-hot
 cnae,texto,auxiliar,CNAE de 4 cifras (texto),Demasiado fino; usar cnae_division
-cnae_division,texto,feature,2 primeras cifras del CNAE,agrupar las poco frecuentes
-forma_juridica,categoria,feature,"SA, SL, cooperativa...",agrupar las poco frecuentes
+cnae_division,texto,feature_amplia,2 primeras cifras del CNAE,agrupar las poco frecuentes
+forma_juridica,categoria,feature_amplia,"SA, SL, cooperativa...",agrupar las poco frecuentes
 empleados,entero,hipotesis,HIPOTESIS: uniforme 250-300 en el sintetico (el dato real es de pago),Fuera del modelo salvo que el generador lo use
 facturacion,numero,feature,Ventas anuales en euros,aplicar log
-crecimiento_ventas,numero,feature,% de variacion de ventas,numerica
-resultado_ejercicio,numero,feature,Beneficio/perdida en euros,usar el signo (resultado_positivo)
+crecimiento_ventas,numero,feature_amplia,% de variacion de ventas,numerica
+resultado_ejercicio,numero,feature_amplia,Beneficio/perdida en euros,usar el signo (resultado_positivo)
 facturacion_por_empleado,numero,hipotesis,"HIPOTESIS: facturacion / empleados inventados; corr 0,998 con facturacion (en log)",Fuera del modelo: no aporta informacion real
-proveedor_correo,categoria,feature,m365 / google / pasarela / otro / sin_mx / desconocido,one-hot
-pasarela,categoria,feature,Filtro de seguridad de correo o 'ninguna',Las filas proofpoint/hornetsecurity estan excluidas
-spf_existe,booleano,feature,Tiene registro SPF,-
-spf_estricto,booleano,feature,SPF termina en -all (False si no hay SPF),-
-spf_incluye_m365,booleano,feature,SPF autoriza a Microsoft,-
-spf_incluye_google,booleano,feature,SPF autoriza a Google,-
-m365_verificado,booleano,feature,Dominio verificado en Microsoft 365,-
-dmarc_politica,categoria,feature,sin_dmarc / none / quarantine / reject,one-hot u ordinal
-dmarc_pct,numero,feature,% de correo al que aplica DMARC; VACIO si sin_dmarc,en el modelo: rellenar con 0 junto a dmarc_politica
-autodiscover,categoria,feature,m365 / propio / no_existe,one-hot
-intune,booleano,feature,Gestiona equipos con Intune,-
-teams,booleano,feature,Usa Teams/Skype empresarial,-
-tenant_tipo,categoria,feature,managed / federated / unknown,one-hot
-adfs,booleano,feature,Tiene ADFS (identidad en sus instalaciones),-
+proveedor_correo,categoria,feature_amplia,m365 / google / pasarela / otro / sin_mx / desconocido,one-hot
+pasarela,categoria,feature_amplia,Filtro de seguridad de correo o 'ninguna',Las filas proofpoint/hornetsecurity estan excluidas
+spf_existe,booleano,feature_amplia,Tiene registro SPF,-
+spf_estricto,booleano,feature_amplia,SPF termina en -all (False si no hay SPF),-
+spf_incluye_m365,booleano,feature_amplia,SPF autoriza a Microsoft,-
+spf_incluye_google,booleano,feature_amplia,SPF autoriza a Google,-
+m365_verificado,booleano,feature_amplia,Dominio verificado en Microsoft 365,-
+dmarc_politica,categoria,feature_amplia,sin_dmarc / none / quarantine / reject,one-hot u ordinal
+dmarc_pct,numero,feature_amplia,% de correo al que aplica DMARC; VACIO si sin_dmarc,en el modelo: rellenar con 0 junto a dmarc_politica
+autodiscover,categoria,feature_amplia,m365 / propio / no_existe,one-hot
+intune,booleano,feature_amplia,Gestiona equipos con Intune,-
+teams,booleano,feature_amplia,Usa Teams/Skype empresarial,-
+tenant_tipo,categoria,feature_amplia,managed / federated / unknown,one-hot
+adfs,booleano,feature_amplia,Tiene ADFS (identidad en sus instalaciones),-
 sharepoint_posible,booleano,NO_USAR,Posible sitio SharePoint (aproximado),Descartada del modelo (decisiones.md)
-spf_n_servicios,entero,feature,N de servicios autorizados en el SPF,-
+spf_n_servicios,entero,feature_amplia,N de servicios autorizados en el SPF,-
 spf_servicios_seguridad,texto,feature_alt,Proveedor de seguridad en el SPF o 'ninguno',Derivar una booleana 'usa_otro_proveedor_seguridad'
-competidor_awareness,booleano,feature,Usa KnowBe4 (pocos casos),-
-competidor_dmarc,booleano,feature,Usa Valimail/OnDMARC (pocos casos),-
+competidor_awareness,booleano,feature_amplia,Usa KnowBe4 (pocos casos),-
+competidor_dmarc,booleano,feature_amplia,Usa Valimail/OnDMARC (pocos casos),-
 grupo_hornet,booleano,NO_USAR,MX por Hornet/Proofpoint (ya cliente),FUGA: define la exclusion
 grupo_hornet_spf,booleano,NO_USAR,Hornet/Proofpoint en el SPF,FUGA: define la exclusion
 obligacion_normativa,booleano,feature,"Sector con obligacion normativa (NIS2/ENS): Q, P o CNAE 64/65/66/69",HIPOTESIS derivada del sector; observable
+nota_ciber_nba,entero,feature,Nota de Ciber (0-100) del producto recomendado (NBA) = la maxima de las 6 (reglas_ciber.py),numerica; nucleo del modelo
+llamar,booleano,filtro,True si Ciber manda llamar (estado = llamar),"Se entrena y se puntua SOLO con llamar = True; fuera, P(reunion) = 0"
 reunion_conseguida,0/1,objetivo,1 si la llamada consigue reunion (objetivo del modelo). SIMULADA,HIPOTESIS: reglas de Ciber x tasa; con llamadas reales = resultado real
 oportunidad_abierta,0/1,auxiliar,1 si tras la reunion se abre oportunidad. SIMULADA,Para prob_venta; NO es variable del modelo
 venta_ganada,0/1,auxiliar,1 si la oportunidad se gana. SIMULADA,Para prob_venta; NO es variable del modelo
