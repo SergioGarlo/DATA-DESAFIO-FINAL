@@ -1,13 +1,11 @@
-.git
-.github
-.env
-.env.*
-!.env.example
-salida/
-notebooks/
-tests/
-docs/eda
-docs/importancia
-data/private
+# Solo entra en la imagen lo que la API necesita
+*
+!api/
+!data/fullstack/
+# Para puntuar con el modelo (/api/v1/predecir): reglas de Ciber, parametros y datos SINTETICOS de entrenamiento
+!scripts/reglas_ciber.py
+!scripts/parametros.json
+!data/synthetic/modelo/empresas_modelo_central.csv
+!docs/diccionario_empresas_modelo.csv
+api/tests/
 **/__pycache__
-*.pyc

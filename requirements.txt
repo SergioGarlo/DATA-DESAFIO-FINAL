@@ -3,6 +3,3 @@ numpy==2.5.5
 scikit-learn==1.9.1
 dnspython==2.9.2
 requests==2.34.2
-fastapi==0.168.1
-uvicorn==0.54.0
-pydantic==2.13.5

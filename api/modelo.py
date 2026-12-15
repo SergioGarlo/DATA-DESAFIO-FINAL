@@ -10,7 +10,6 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-from . import config as C
 from .features import Referencia
 
 PLANES = {1: "plan_1_business", 3: "plan_3_enterprise_backup", 4: "plan_4_compliance_awareness"}
@@ -31,9 +30,10 @@ def preparar(d: pd.DataFrame, feats: list) -> pd.DataFrame:
 
 
 class Modelo:
-    def __init__(self):
-        df = pd.read_csv(C.TABLA_ENTRENAMIENTO, dtype={"cnae": str, "cnae_division": str})
-        dic = pd.read_csv(C.DICCIONARIO)
+    def __init__(self, cfg):
+        self.cfg = cfg
+        df = pd.read_csv(cfg.tabla_entrenamiento, dtype={"cnae": str, "cnae_division": str})
+        dic = pd.read_csv(cfg.diccionario)
         self.feats = dic.loc[dic.rol == "feature", "variable"].tolist()
         prohibidas = {"grupo_hornet", "grupo_hornet_spf", "perfil_id", "fold", "reunion_conseguida", "oportunidad_abierta", "venta_ganada"}
         assert not (prohibidas & set(self.feats))
@@ -53,7 +53,7 @@ class Modelo:
         llamar = df.etapa_final != "no_llamar"
         self.tasa_train = float(y[tr & llamar].mean())
         self.columnas = list(X.columns)
-        self.version = f"logistica-5folds-{C.PARAMS['version']}-sintetico"
+        self.version = f"logistica-5folds-{cfg.params['version']}-sintetico"
 
     def _prior(self, p, tasa_obj):
         p = np.clip(p, 1e-6, 1 - 1e-6)
@@ -62,7 +62,7 @@ class Modelo:
 
     def predecir(self, filas: pd.DataFrame, escenario: str):
         """Devuelve p_media, p_std y p_ajustada (= media - desviacion entre los 5 modelos), ya corregidas al prior del escenario."""
-        tasa_obj = C.PARAMS["tasas_embudo"]["reunion"][escenario]
+        tasa_obj = self.cfg.params["tasas_embudo"]["reunion"][escenario]
         X = preparar(filas, self.feats)[self.columnas]
         pk = np.column_stack([self._prior(m.predict_proba(X)[:, 1], tasa_obj) for m in self.modelos])
         media, std = pk.mean(1), pk.std(1, ddof=1)
@@ -73,10 +73,10 @@ class Distribucion:
     """Esperanza de valor del universo ya puntuado (data/fullstack): sirve para dar el lead_score de una empresa nueva
     como percentil frente a esa lista, con los mismos cortes de segmento que el resto del pipeline."""
 
-    def __init__(self):
-        with open(C.RECOMENDACIONES, encoding="utf-8") as fh:
+    def __init__(self, cfg):
+        with open(cfg.carpeta_datos / "recomendaciones.json", encoding="utf-8") as fh:
             rec = json.load(fh)
-        imp = C.PARAMS["importe_relativo_plan"]
+        imp = cfg.params["importe_relativo_plan"]
         valores = []
         for r in rec:
             if r["estado"] != "llamar":
@@ -86,7 +86,7 @@ class Distribucion:
             valores.append(r["prob_venta"] * plan)
         self.valores = np.sort(np.array(valores))
         self.recomendaciones = rec
-        seg = C.PARAMS["segmentos"]
+        seg = cfg.params["segmentos"]
         self.corte_alta = 100 * (1 - seg["alta"])
         self.corte_media = 100 * (1 - seg["alta"] - seg["media"])
 
