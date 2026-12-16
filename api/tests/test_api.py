@@ -60,9 +60,21 @@ def test_empresas_formato_contrato(c):
     r = c.get("/api/v1/empresas", params={"limit": 3}, headers=OK)
     assert r.status_code == 200
     cuerpo = r.json()
-    assert list(cuerpo) == ["total", "limit", "offset", "datos"]
+    assert list(cuerpo) == ["total", "limit", "offset", "datos", "empresas"]  # empresas = alias de datos, al final
     assert cuerpo["total"] == 904
     assert list(cuerpo["datos"][0]) == columnas("empresas")
+    assert cuerpo["empresas"] == cuerpo["datos"]
+
+
+def test_potenciales_alias_empresas(c):
+    cuerpo = c.get("/api/v1/potenciales", params={"limit": 3}, headers=OK).json()
+    assert list(cuerpo) == ["total", "limit", "offset", "datos", "empresas"]
+    assert cuerpo["empresas"] == cuerpo["datos"] and len(cuerpo["empresas"]) == 3
+
+
+def test_alias_empresas_solo_en_listas_de_empresas(c):
+    assert "empresas" not in c.get("/api/v1/avisos", headers=OK).json()
+    assert "empresas" not in c.get("/api/v1/mapa-calor", headers=OK).json()
 
 
 def test_ficha(c):
