@@ -50,7 +50,9 @@ def listar_empresas(almacen, provincia, sector, estado, limit, offset):
         if estado and (reco is None or reco.estado != estado):
             continue
         filas.append(e)
-    return pagina(filas, limit, offset)
+    pag = pagina(filas, limit, offset)
+    pag["empresas"] = pag["datos"]  # alias para Full Stack: mismo contenido, anadido al final
+    return pag
 
 
 def ficha(almacen, dominio):
@@ -95,7 +97,7 @@ def potenciales(almacen, producto, provincia, sector, segmento, nota_min, limit,
     en_lista(provincia, almacen.provincias())
     filas = sorted(_filtrar_potenciales(almacen, producto, provincia, sector, segmento, nota_min), key=_orden_potencial)
     datos = [Potencial(empresa=e, recomendacion=r, nota_producto=n) for e, r, n in filas[offset:offset + limit]]
-    return {"total": len(filas), "limit": limit, "offset": offset, "datos": datos}
+    return {"total": len(filas), "limit": limit, "offset": offset, "datos": datos, "empresas": datos}
 
 
 def mapa_calor(almacen, producto):
