@@ -1,4 +1,4 @@
-# Hornet Leads · Data
+# WaspGuard · Data
 
 ![Arquitectura de Hornet Leads](docs/img/horizontal_positivo.webp)
 
