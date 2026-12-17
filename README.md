@@ -1,5 +1,7 @@
 # Hornet Leads · Data
 
+![Arquitectura de Hornet Leads](docs/img/arquitectura.png)
+
 Este es el trabajo de la vertical de Data en el reto de Hornetsecurity (Desafío de Tripulaciones). Partimos de las señales DNS de una empresa para decidir en qué lugar de la lista de llamadas debe aparecer, y ofrecemos una API para que Full Stack pueda mostrar esos resultados.
 
 > «Gana la decisión con mejor esperanza matemática ajustada al riesgo.»
