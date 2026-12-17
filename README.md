@@ -69,9 +69,14 @@ Conviene tener esto claro antes de leer cualquier cifra:
 │   ├── synthetic/               Sintéticos: base (3.000), universo de la demo (904) y tablas del modelo por escenario
 │   └── fullstack/               Las 6 tablas que sirve la API (estructura v1.2)
 ├── docs/
-│   ├── contrato_api_v1.md       Contrato de la API (endpoints, errores, cifras de referencia)
-│   ├── estructura_datos.json    Contrato de datos con Full Stack (v1.2)
-│   └── diccionario_empresas_modelo.csv   Cada variable de la tabla del modelo y su rol (feature, objetivo, NO_USAR…)
+│   ├── documentacion_tecnica_data.md          Documentación técnica de Data: arquitectura, pipeline, modelo, API, coste y ROI
+│   ├── informe_uso_ia.md                      Informe de uso de la IA: qué hizo la IA, qué hicimos nosotros y qué corregimos
+│   ├── informe_datos_reales_y_sinteticos.md   Qué datos son reales, cuáles sintéticos y cuáles son hipótesis
+│   ├── roi_herramienta_leads.xlsx             Hoja del ROI: costes, supuestos y tres escenarios
+│   ├── contrato_api_v1.md                     Contrato de la API (endpoints, errores, cifras de referencia)
+│   ├── estructura_datos.json                  Contrato de datos con Full Stack (v1.2)
+│   ├── diccionario_empresas_modelo.csv        Cada variable de la tabla del modelo y su rol (feature, objetivo, NO_USAR…)
+│   └── img/                                   Imágenes del README y de los documentos
 ├── notebooks/01_eda.ipynb       Análisis exploratorio
 ├── .github/                     Pipeline de seguridad de Ciber, CODEOWNERS, plantilla de PR, Dependabot
 ├── .env.example                 Variables de entorno (sin valores)
