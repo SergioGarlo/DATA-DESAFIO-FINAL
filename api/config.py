@@ -21,7 +21,7 @@ class Config:
             raise RuntimeError("APP_ENV debe ser production o development")
         self.desarrollo = self.entorno == "development"
         self.carpeta_datos = Path(os.environ.get("DATA_DIR", str(RAIZ / "data" / "fullstack")))
-        self.limite_por_minuto = int(os.environ.get("RATE_LIMIT_POR_MINUTO", "5000"))
+        self.limite_por_minuto = int(os.environ.get("RATE_LIMIT_POR_MINUTO", "120"))
         self.escenario = os.environ.get("ESCENARIO", "pesimista")
         if self.escenario not in ESCENARIOS:
             raise RuntimeError("ESCENARIO no valido")
